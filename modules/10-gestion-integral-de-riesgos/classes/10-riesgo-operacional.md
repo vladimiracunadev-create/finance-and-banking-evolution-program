@@ -69,6 +69,9 @@ Los tres primeros términos son los eventos y su registro; los cinco siguientes,
 | `autoevaluación de riesgos y controles` | Ejercicio estructurado de identificación por proceso. |
 | `indicador clave de riesgo` | Métrica que anticipa el deterioro de un control. |
 | `distribución de severidad` | Cómo se reparten las pérdidas por tamaño. Cola muy pesada. |
+| `amenaza interna (insider threat)` | Daño causado por quien tiene acceso legítimo, por malicia o por descuido. |
+| `separación de funciones (segregation of duties)` | Ninguna persona completa sola una acción crítica. |
+| `mínimo privilegio (least privilege)` | Cada persona tiene solo el acceso que su función exige. |
 
 ## 🧠 Modelo mental
 
@@ -239,6 +242,36 @@ PRINCIPIO DE PROPORCIONALIDAD
   → destruye 280 de valor, salvo que exista una razón
     normativa o reputacional que lo justifique explícitamente
 ```
+
+### Caso en desarrollo · Amenazas internas y separación de funciones: Barings y Société Générale
+
+El riesgo operacional incluye el fraude interno, y los dos casos más estudiados lo muestran con
+claridad. En Barings (1995) la Junta de Supervisión Bancaria concluyó que los fallos eran
+principalmente de personas y que la separación clara de funciones es la base del control
+**[H]**. En Société Générale (2008) la pérdida de unos 4 900 millones de euros se reconstruye
+con dos cifras que el propio banco dio: 6 300 de costo de cierre menos 1 400 de ganancia
+ocultada **[H]**. Ambos comparten el rasgo que enseña la clase: un interno que conocía las
+excepciones de los controles.
+
+La amenaza interna se gestiona con cuatro piezas que se refuerzan entre sí:
+
+| Pieza | Qué impide | Cómo se rompe |
+|---|---|---|
+| Separación de funciones | Que una persona negocie y liquide | Por colusión o por atajos |
+| Mínimo privilegio | Acceso superior al necesario | Por acumulación de permisos |
+| Rotación y vacaciones | Que un fraude dependa de estar presente | Por excepciones |
+| Registro de accesos | Que nadie borre su rastro | Por permisos de administrador |
+
+La tabla se lee de izquierda a derecha: cada control impide algo y tiene un modo típico de
+romperse. El ejercicio I1 muestra el segundo punto con números: una colusión de apenas 5 %
+reduce el beneficio de la doble aprobación de 0,9 a 0,405 m.u. y, tras el costo, lo deja casi
+en cero.
+
+**Práctica con el caso.** Para un proceso sintético de tesorería, identifica dónde una sola
+persona completa una acción crítica y propone la separación mínima que lo evita.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la amenaza interna y la separación de funciones.
 
 ## 🧮 Ejemplo guiado
 
@@ -430,6 +463,7 @@ Los síntomas de la tabla describen bases de eventos que no sirven para medir. L
 3. ¿Qué logra la forma cóncava del multiplicador de pérdidas internas?
 4. ¿Por qué el indicador de vacaciones no tomadas es predictivo del fraude interno?
 5. ¿Qué significa que un control sea proporcional al riesgo?
+6. ¿Por qué dos aprobaciones no protegen si los aprobadores no son independientes, y cómo lo muestra el ejercicio I1?
 
 ## 📥 Entregable
 
@@ -439,6 +473,7 @@ Guarda en `portfolio/parte-11/clase-10/`:
 - el cálculo de capital por el enfoque estandarizado, con su sensibilidad;
 - la autoevaluación de riesgos y controles del proceso elegido;
 - la comparación de dos diseños de control con su beneficio neto.
+- la tabla de separación de funciones y mínimo privilegio para un proceso sintético de tesorería (caso Barings y Société Générale).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -459,6 +494,9 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Chapelle, A. (2019). *Operational Risk Management: Best Practices in the Financial Services Industry*. Wiley. Práctica de indicadores, incidentes y autoevaluaciones.
 - COSO (2013). *Internal Control — Integrated Framework*. COSO. Diseño de controles y responsabilidades sobre ellos.
 - Verificación local: revisa el enfoque de capital operacional aplicable, el umbral de registro exigido y las obligaciones de reporte de eventos de tu supervisor.
+- Cámara de los Lores (1995). *Barings, declaración del 18 de julio de 1995*. Hansard. Conclusiones del informe de la Junta de Supervisión Bancaria sobre separación de funciones. <https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings>
+- Reserve Bank of Australia (1995). *Implications of the Barings Collapse for Bank Supervisors*. RBA Bulletin. Lecciones de supervisión del caso Barings. <https://www.rba.gov.au/publications/bulletin/1995/nov/1.html>
+- Société Générale (2008). *Informe del comité especial de febrero de 2008*. Société Générale. Versión del banco sobre la pérdida de la posición no autorizada. <https://www.societegenerale.com/sites/default/files/pressrelase/comiteSpecialFevrier08.pdf>
 
 <!-- gen:footer:start -->
 ---

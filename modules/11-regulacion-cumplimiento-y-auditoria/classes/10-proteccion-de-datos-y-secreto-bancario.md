@@ -69,6 +69,7 @@ Los tres primeros términos son los regímenes y las categorías de dato; los ci
 | `encargado` | Quien trata datos por cuenta del responsable. |
 | `minimización` | Tratar solo los datos necesarios para el fin declarado. |
 | `brecha de datos` | Incidente que compromete confidencialidad, integridad o disponibilidad. |
+| `secreto comercial (trade secret)` | Información reservada que vale por ser secreta y que su titular protege con medidas razonables. |
 
 ## 🧠 Modelo mental
 
@@ -222,6 +223,31 @@ EL PLAZO CORRE DESDE EL CONOCIMIENTO, NO DESDE LA RESOLUCIÓN
   no se espera a tener el diagnóstico completo:
   se notifica con lo que se sabe y se complementa después
 ```
+
+### Caso en desarrollo · Secreto bancario y secreto comercial: dos cosas que se protegen
+
+La clase protege los datos de los clientes. El sector financiero protege además un segundo tipo
+de secreto, que no es de clientes sino **de la propia institución**: sus modelos, su código, sus
+estrategias. El caso Goldman Sachs / Aleynikov es el ejemplo documentado. **[H]** Un programador
+fue condenado en 2010 por copiar código de negociación de alta frecuencia; **[H]** la condena fue
+revertida en apelación en 2012 porque la norma aplicada no cubría el código como se había
+argumentado. La sentencia se consultó a través de resúmenes; su texto queda pendiente.
+
+| Tipo de secreto | Qué protege | Quién lo exige | Control principal |
+|---|---|---|---|
+| Secreto bancario | Datos del cliente | La ley | Mínimo privilegio y registro |
+| Secreto comercial | Modelos, código, estrategia | El titular | Clasificación y control de salida |
+
+Lo que muestra la tabla es que **la protección legal no sustituye a la protección práctica**: un
+secreto que se puede copiar a un servidor externo sin que nadie lo vea no está protegido, aunque
+la ley lo cubra. Y a la inversa, la revocación de una condena no vuelve lícita la conducta; solo
+dice que esa norma no la alcanzaba.
+
+**Práctica con el caso.** Para un banco sintético, enumera tres activos que serían secreto
+comercial y el control de salida de datos que aplicarías a cada uno.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja el secreto comercial como activo a proteger.
 
 ## 🧮 Ejemplo guiado
 
@@ -453,6 +479,7 @@ Los síntomas de la tabla describen entregas o negativas indebidas de informaci�
 3. ¿Por qué la respuesta a una solicitud sobre un reporte debe ser idéntica en todos los casos?
 4. ¿Cuándo un conjunto sin nombres sigue siendo dato personal?
 5. ¿Desde qué momento corre el plazo de notificación de una brecha?
+6. ¿Por qué la revocación de la condena de Aleynikov no convierte en lícita la copia de código, y qué muestra eso sobre la protección práctica del secreto comercial?
 
 ## 📥 Entregable
 
@@ -462,6 +489,7 @@ Guarda en `portfolio/parte-12/clase-10/`:
 - las cinco solicitudes resueltas con su fundamento;
 - la evaluación de reidentificación y la propuesta de anonimización;
 - las dos notificaciones de brecha redactadas.
+- la lista de tres activos de secreto comercial con su control de salida de datos (caso Goldman Sachs).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -482,6 +510,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Basel Committee on Banking Supervision (2020). *Sound management of risks related to money laundering and financing of terrorism*, sección sobre intercambio de información. BIS.
 - NIST (2015). *NISTIR 8053: De-Identification of Personal Information*. NIST. Técnicas de anonimización y sus límites reales. <https://csrc.nist.gov/publications/detail/nistir/8053/final>
 - Verificación local: revisa la ley de protección de datos de tu país, la norma sobre secreto bancario, sus excepciones, los plazos de conservación y el régimen de notificación de brechas.
+- FBI (2010). *Former Goldman Sachs Computer Programmer Found Guilty in Manhattan Federal Court of Theft of Trade Secrets*. FBI. Veredicto del caso de código de negociación de alta frecuencia. <https://www.fbi.gov/newyork/press-releases/2010/nyfo121010.htm>
 
 <!-- gen:footer:start -->
 ---

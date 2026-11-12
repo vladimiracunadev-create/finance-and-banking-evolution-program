@@ -69,6 +69,7 @@ Los tres primeros términos son las etapas del lavado; los cinco siguientes, el 
 | `persona expuesta políticamente` | Quien ejerce o ejerció función pública relevante. |
 | `operación sospechosa` | Aquella sin justificación económica o legal aparente. |
 | `soplo` | Advertir al cliente que se le está investigando. Está prohibido. |
+| `inteligencia financiera (financial intelligence)` | Información sobre flujos de dinero producida por una unidad oficial a partir de reportes de operaciones; es un mandato legal, no espionaje. |
 
 ## 🧠 Modelo mental
 
@@ -259,6 +260,33 @@ artículo 18 autoriza al SII a cruzar datos nominados con todos los órganos de 
 **Para la entidad financiera.** Más declaraciones significan más solicitudes de información sobre clientes; la entidad debe conservar y entregar la información
 que se le pida «sin más trámite», manteniendo el secreto bancario que corresponda. **Riesgo de interpretación:** una regularización tributaria no borra por sí sola las obligaciones de
 debida diligencia sobre el origen de los fondos. Ver [expediente](../../../case-studies/chile/ley-21850-reconstruccion-nacional.md) y [guía](../../../docs/ejercicios-ley-21850.md).
+
+### Caso en desarrollo · Inteligencia financiera regulatoria: qué es y qué no es espionaje
+
+La prevención del lavado de activos produce **inteligencia financiera**: los reportes de
+operaciones sospechosas que un banco envía a la unidad oficial y el análisis que esa unidad
+hace. Es el tramo del currículo donde conviene dejar clara una distinción que la prensa mezcla:
+la inteligencia financiera regulatoria **no es espionaje económico**.
+
+La diferencia no está en la técnica sino en cuatro condiciones:
+
+| Condición | Inteligencia financiera regulatoria | Espionaje económico |
+|---|---|---|
+| Base legal | Mandato de una ley | Ninguna |
+| Control | Supervisión y uso limitado | Encubierta |
+| Fin | Prevenir delitos | Beneficiar a un Estado o competidor |
+| Garantías | Reserva, plazos, uso acotado | Ninguna |
+
+La tabla se lee fila a fila como una lista de preguntas de legitimidad. Un reporte de operación
+sospechosa tiene respuesta afirmativa en las cuatro del lado izquierdo; el espionaje, en las del
+derecho. Y, como en el caso NVIDIA, **sospecha no es prueba**: el reporte comunica una sospecha
+fundada, no una acusación.
+
+**Práctica con el caso.** Para un banco sintético, clasifica cuatro actividades como inteligencia
+financiera regulatoria, análisis económico o actividad ilícita usando las cuatro condiciones.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la distinción entre inteligencia financiera regulatoria y espionaje.
 
 ## 🧮 Ejemplo guiado
 
@@ -451,6 +479,7 @@ Los síntomas de la tabla describen programas que fallan por exceso o por defect
 4. ¿Por qué la exclusión masiva es una respuesta incorrecta al enfoque basado en riesgo?
 5. ¿Qué debe documentarse al recalibrar una regla de monitoreo y por qué?
 6. ¿Por qué una declaración voluntaria de bienes en el extranjero no reemplaza la debida diligencia de un banco sobre el origen de los fondos?
+7. ¿Qué cuatro condiciones separan la inteligencia financiera regulatoria del espionaje económico, y por qué un reporte de operación sospechosa no es una acusación?
 
 ## 📥 Entregable
 
@@ -461,6 +490,7 @@ Guarda en `portfolio/parte-12/clase-03/`:
 - el análisis de conversión por regla con la recalibración propuesta y sus controles compensatorios;
 - el expediente completo de un caso desde la alerta hasta la decisión.
 - un protocolo de respuesta a solicitudes de información del SII y la UAF para una entidad sintética (Ley 21.850).
+- la clasificación de cuatro actividades según las cuatro condiciones de legitimidad (inteligencia económica).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites

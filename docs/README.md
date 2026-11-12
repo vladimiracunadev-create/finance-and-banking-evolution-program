@@ -29,7 +29,7 @@ sustituye. El número exacto de partes y clases está en
 |---|---|
 | 🗺️ **[Ruta de aprendizaje](ruta-aprendizaje.md)** | Por dónde entrar según tu perfil, cadenas de dependencia entre partes y método de estudio |
 | 🎯 **[Mapa de competencias](mapa-competencias.md)** | Qué sabes hacer en cada nivel, con listas de verificación para autoevaluarte |
-| 📖 **[Glosario maestro](glosario-maestro.md)** | Los 2 208 conceptos de las 356 clases, alfabéticos, con dónde se estudia cada uno |
+| 📖 **[Glosario maestro](glosario-maestro.md)** | Los 2 232 conceptos de las 356 clases, alfabéticos, con dónde se estudia cada uno |
 | 📗 **[Glosario general](glosario.md)** | Definición operativa de los términos base, agrupados por tema |
 | 🧮 **[Formulario](formulas.md)** | Las fórmulas del programa con su trampa habitual |
 | 🌐 **[Etapa 5 — finanzas digitales](etapa-5-finanzas-digitales.md)** | Qué es y qué no es la etapa de infraestructura financiera digital, con sus seis criterios |
@@ -61,7 +61,10 @@ sustituye. El número exacto de partes y clases está en
 | 🧮 **[Ejercicios y evaluación: Ueno Bank](ejercicios-ueno-bank.md)** | Dos ejemplos guiados, doce ejercicios resueltos, cinco preguntas abiertas, actividad de comité y rúbrica |
 | 🧾 **[Ley 21.850: auditoría, mapa curricular e itinerario](ley-21850-matriz-e-itinerario.md)** | Cómo la reforma tributaria se reparte en 18 clases, con perspectivas por actor, evidencia y los instrumentos pendientes |
 | 📐 **[Ejercicios y evaluación: Ley 21.850](ejercicios-ley-21850.md)** | Dos ejemplos guiados, once ejercicios resueltos, cinco preguntas abiertas, laboratorio con datos sintéticos y rúbrica |
-| 🗃️ **[Biblioteca de casos](../case-studies/README.md)** | Treinta y siete casos con hechos, actores, decisiones, regulación, controles y preguntas |
+| 🕵️ **[Espionaje económico e inteligencia financiera](espionaje-economico-e-inteligencia-financiera.md)** | Guía transversal: diagnóstico, mapa conceptual, distinción entre espionaje, corrupción, fraude e información privilegiada, amenazas humanas y glosario bilingüe |
+| 🧭 **[Inteligencia económica: matriz e itinerario](inteligencia-economica-matriz-e-itinerario.md)** | Cómo el tema se reparte en 15 clases existentes, de las diez clases propuestas a la matriz de cobertura |
+| 🧮 **[Ejercicios y evaluación: inteligencia económica](ejercicios-inteligencia-economica.md)** | Dos ejemplos guiados, doce ejercicios resueltos, cinco preguntas abiertas, actividad de comité y rúbrica |
+| 🗃️ **[Biblioteca de casos](../case-studies/README.md)** | Treinta y nueve casos con hechos, actores, decisiones, regulación, controles y preguntas |
 
 ## Para todos
 

@@ -282,6 +282,29 @@ Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye
 
 **Para seguir.** El expediente del caso está en [Ueno Bank Paraguay](../../../case-studies/bank-resolution/ueno-bank-paraguay.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-ueno-bank.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/ueno-bank-matriz-e-itinerario.md). Aquí solo se trabaja la secuencia de decisiones de crisis.
 
+### Caso en desarrollo · NVIDIA 2026: las primeras cuatro jornadas de una alegación
+
+Gestionar una crisis es decidir en orden con información incompleta. La secuencia pública del
+caso NVIDIA permite estudiar ese orden como **hechos y declaraciones** y no como valoración de si
+fue el mejor posible.
+
+| Momento | Hito | Nivel |
+|---|---|---|
+| 8 nov | Anuncio de investigación; nota del directivo al personal | [D] |
+| 9 nov | Caída de 4,3 % de la acción; negativa de China | [D] |
+| 11 nov | Renuncia aceptada; interina; presidencia del directorio | [H] |
+| 12 nov | Apertura con caída de ≈ 10 % | [D] |
+
+La tabla se lee de arriba abajo: del anuncio a la sucesión pasaron tres días. Lo que **no** consta
+son las alternativas descartadas y el consejo recibido, y la lección es no llenar ese vacío con
+suposiciones.
+
+**Práctica con el caso.** Para una empresa sintética, ordena cinco medidas de las primeras 72
+horas ante una alegación sobre un directivo y explica qué cambia si una se retrasa un día.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** El expediente del caso está en [NVIDIA 2026](../../../case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la secuencia de decisiones ante una alegación sobre un directivo.
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo recorre las decisiones de los primeros días de una crisis de liquidez. Conviene evaluar cada decisión por su efecto directo y por su señal: en dos casos la señal domina.
@@ -557,6 +580,7 @@ Los síntomas de la tabla describen crisis agravadas por su gestión. La causa e
 4. ¿Cuál es la función más olvidada durante una crisis?
 5. ¿Por qué la revisión posterior no debe buscar culpables?
 6. ¿Qué problema atiende cada una de las cinco medidas comunicadas en las primeras 72 horas y qué alternativas descartadas no conocemos?
+7. ¿Qué hechos y qué declaraciones componen la secuencia pública de las primeras cuatro jornadas de una alegación, y qué alternativas descartadas no conocemos?
 
 ## 📥 Entregable
 
@@ -567,6 +591,7 @@ Guarda en `portfolio/parte-15/clase-13/`:
 - las acciones ordenadas por efecto directo y de señal;
 - la revisión posterior con las cinco preguntas y los cambios comprometidos.
 - el orden de las cinco medidas de las primeras 72 horas, con el problema que atiende cada una (caso Ueno).
+- el orden de cinco medidas de las primeras 72 horas ante una alegación sobre un directivo (caso NVIDIA).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites

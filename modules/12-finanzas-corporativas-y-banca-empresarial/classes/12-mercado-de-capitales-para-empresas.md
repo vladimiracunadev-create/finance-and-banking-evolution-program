@@ -69,6 +69,7 @@ Los cuatro primeros términos son la operación y sus modalidades; los cuatro si
 | `diferencial de emisión` | Sobretasa respecto de la referencia libre de riesgo. |
 | `libro de órdenes` | Registro de la demanda durante la colocación. |
 | `mercado primario y secundario` | Emisión inicial y negociación posterior. |
+| `formulario 8-K (Form 8-K)` | Comunicación a la SEC de EE. UU. de un evento material, como la salida de un director ejecutivo (Ítem 5.02). |
 
 ## 🧠 Modelo mental
 
@@ -256,6 +257,34 @@ Con `t_f` = 40 % **[S]**, la carga pasa de 49,45 % de la renta en 2026 a 40,00 %
 **Cliente y banco.** La empresa que emite acciones ve un mercado más atractivo; el banco, que asesora u opera como corredor, debe explicar
 que la exención de ganancias de capital depende de las condiciones del artículo 107. **Riesgo de interpretación:** aplicarla a
 cualquier venta. Ver [expediente](../../../case-studies/chile/ley-21850-reconstruccion-nacional.md) y ejemplo guiado 1 de la [guía](../../../docs/ejercicios-ley-21850.md).
+
+### Caso en desarrollo · Divulgar lo material sin explicar lo que no se sabe: el 8-K de NVIDIA
+
+Una empresa cotizada debe comunicar los eventos materiales. El 11 de noviembre de 2026 NVIDIA
+presentó un 8-K, Ítem 5.02, que acepta la renuncia de su director ejecutivo, nombra a una
+directora ejecutiva interina y a un presidente del directorio, y anuncia la búsqueda de un
+sucesor **[H]**. Es un documento breve. **No indica el motivo de la renuncia ni menciona la
+investigación**.
+
+Esa omisión es un buen ejemplo de la regla de divulgación: se comunica el **hecho material** (quién
+dirige la empresa) y no se está obligado a explicar toda circunstancia. Lo que el mercado no sabe,
+lo suple con prensa y especulación, y por eso la divulgación debe leerse junto con lo que
+**no** dice.
+
+| Documento | Qué cubre | Qué no cubre |
+|---|---|---|
+| 8-K, Ítem 5.02 | Salida y nombramientos | Motivos |
+| Comunicado del directorio | Apertura de investigación | Resultado |
+| Prensa | Alegaciones y reacciones | Prueba |
+
+La tabla ordena las fuentes por fuerza probatoria: el documento primario es el más breve y el
+más sólido; la prensa es más rica y menos firme.
+
+**Práctica con el caso.** Redacta, para una empresa sintética, un párrafo de 80 palabras que
+comunique una salida directiva sin afirmar motivos que no consten.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** El expediente del caso está en [NVIDIA 2026](../../../case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la divulgación de eventos materiales y sus límites.
 
 ## 🧮 Ejemplo guiado
 
@@ -496,6 +525,7 @@ Los síntomas de la tabla describen emisiones mal aconsejadas. Las causas son co
 4. ¿Qué conflictos enfrenta un banco que es a la vez prestamista y colocador?
 5. ¿Por qué conviene no sustituir toda la deuda bancaria?
 6. ¿Por qué, para quien reparte utilidades, importa más el fin de la restitución que la rebaja de la tasa corporativa?
+7. ¿Por qué el 8-K de NVIDIA no menciona la investigación y qué papel juega la prensa en lo que el mercado supone?
 
 ## 📥 Entregable
 
@@ -506,6 +536,7 @@ Guarda en `portfolio/parte-13/clase-12/`:
 - el efecto de un cambio de calificación sobre el costo total;
 - los conflictos identificados con sus mitigantes.
 - la tabla de carga total por año con restitución decreciente y su lectura (Ley 21.850, ejemplo guiado 1).
+- el párrafo de 80 palabras que comunica una salida directiva sin afirmar motivos (caso NVIDIA).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -527,6 +558,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Basel Committee on Banking Supervision (2015). *Corporate governance principles for banks*, gestión de conflictos. BIS.
 - Verificación local: revisa los requisitos de emisión y registro del regulador de valores de tu país, los umbrales de tamaño y las obligaciones de información permanente.
 - Biblioteca del Congreso Nacional (2026). *Ley 21.850, para la reconstrucción nacional y el desarrollo económico y social* (publicada el 17 de octubre de 2026; vigencia escalonada hasta 2029). <https://www.bcn.cl/leychile/navegar?idNorma=1229250>. Fecha de verificación: 2026-11-05. Las instrucciones del SII que la ley ordena no se confirmaron como dictadas a esa fecha.
+- NVIDIA Corporation (2026). *Form 8-K, Item 5.02 (11 de noviembre de 2026)*. SEC. Documento primario de la salida del director ejecutivo, sin motivos ni mención de la investigación. <https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm>
 
 <!-- gen:footer:start -->
 ---

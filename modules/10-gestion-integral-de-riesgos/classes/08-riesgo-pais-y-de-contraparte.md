@@ -69,6 +69,7 @@ Los dos primeros términos son las capas del riesgo país; los seis siguientes, 
 | `compensación contractual` | Acuerdo que permite netear posiciones con una misma contraparte. |
 | `ajuste de valoración por crédito` | Descuento al valor del derivado por el riesgo de la contraparte. |
 | `correlación adversa` | La exposición crece justo cuando la contraparte empeora. |
+| `alerta reputacional de contraparte (counterparty reputational alert)` | Señal pública, no verificada, que obliga a revisar el riesgo de una contraparte sin presumir su culpa. |
 
 ## 🧠 Modelo mental
 
@@ -228,6 +229,34 @@ CORRELACIÓN ADVERSA ESPECÍFICA
 | Protección sobre un emisor comprada a su filial | Específica | Exposición sin beneficio de la cobertura |
 | Garantía en acciones del propio deudor | Específica | No reconocer la garantía |
 | Repo con colateral emitido por la contraparte | Específica | Prohibido o sin reconocimiento |
+
+### Caso en desarrollo · La contraparte bajo alerta: precio del riesgo sin presumir culpa
+
+El riesgo de contraparte mide qué se pierde si la otra parte incumple. El caso NVIDIA 2026 añade
+una variante: la prensa informó de que una empresa de nube, **cliente** de un proveedor de chips,
+estaba bajo sospecha de intermediar con compradores restringidos **[D]/[P]**. El banco que
+financiara a esa empresa no sabe si la sospecha es cierta; sabe que **el precio ya no es el
+mismo**.
+
+El tratamiento correcto separa tres preguntas: ¿qué se sabe? (nada probado), ¿qué cambia en la
+probabilidad de incumplimiento o de sanción? (se revisa) y ¿qué se hace con el contrato? (se
+ajusta el precio o el límite, sin romper la relación por una sospecha).
+
+| Paso | Qué se hace | Qué no se hace |
+|---|---|---|
+| Registrar la alerta | Fuente, fecha, nivel de confianza | Darla por cierta |
+| Revisar la probabilidad de incumplimiento | Escenarios con y sin sanción | Cortar el crédito sin análisis |
+| Ajustar límite o precio | Con comité y acta | Ajustar solo por presión |
+
+El ejercicio I3 de la guía de ejercicios calcula la pérdida esperada antes y después de la
+alerta: pasa de 0,90 a 1,575 m.u. y deja el margen en negativo, es decir, **la alerta cambia el
+resultado sin probar nada**.
+
+**Práctica con el caso.** Para una contraparte sintética con una alerta reputacional, define la
+decisión con tres columnas: hecho, declaración y acción proporcional.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** El expediente del caso está en [NVIDIA 2026](../../../case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja el efecto de una alerta sobre el precio del riesgo de contraparte.
 
 ## 🧮 Ejemplo guiado
 
@@ -432,6 +461,7 @@ Los síntomas de la tabla describen pérdidas con contrapartes garantizadas. La 
 3. ¿De qué depende que un acuerdo de compensación reduzca realmente la exposición?
 4. ¿Qué es la correlación adversa específica y cómo debe tratarse?
 5. ¿Por qué una garantía puede dejar de serlo en un escenario de riesgo país?
+6. ¿Qué cambia en la pérdida esperada de una contraparte cuando aparece una alerta no verificada, y por qué eso no equivale a presumir culpa?
 
 ## 📥 Entregable
 
@@ -441,6 +471,7 @@ Guarda en `portfolio/parte-11/clase-08/`:
 - los casos de correlación adversa identificados y su tratamiento;
 - la exposición agregada a una jurisdicción por todos los canales;
 - la porción sujeta a riesgo de transferencia con su justificación.
+- el registro de una alerta reputacional con hecho, declaración y acción proporcional (caso NVIDIA).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites

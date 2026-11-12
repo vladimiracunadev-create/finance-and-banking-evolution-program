@@ -70,6 +70,7 @@ Los cuatro primeros términos son la construcción del programa; los cuatro sigu
 | `formación` | Capacitación diferenciada por rol y riesgo. |
 | `efectividad` | Que el programa prevenga y detecte, no solo que exista. |
 | `tono desde arriba` | Comportamiento del directorio y la alta gerencia. |
+| `soborno (bribery)` | Ventaja indebida ofrecida o recibida a cambio de una decisión. |
 
 ## 🧠 Modelo mental
 
@@ -245,6 +246,31 @@ BENEFICIO
   menos carga sobre las áreas, más cobertura,
   y ningún proceso revisado tres veces mientras otro no se revisa nunca
 ```
+
+### Caso en desarrollo · Qué enlaza el programa integrado: de la alerta al control
+
+El programa de cumplimiento integra las áreas que se vieron por separado. El tema de inteligencia
+económica obliga a ver cómo una misma conducta atraviesa varios dominios: un empleado sobornado
+que copia información para un competidor es **corrupción**, **robo de secreto comercial** y, si
+el beneficiario es un Estado, **espionaje económico**. Un programa que trate cada dominio por
+separado verá tres incidentes donde hay uno.
+
+| Conducta | Dominio de cumplimiento | Control del programa |
+|---|---|---|
+| Soborno | Anticorrupción | Doble aprobación; registro de regalos |
+| Copia de información | Seguridad de la información | Control de salida |
+| Operar con información no pública | Abuso de mercado | Barreras de información |
+| Relación no declarada | Conflicto de interés | Registro y abstención |
+
+La tabla debe leerse en columna: el programa integrado es el que asigna **un solo responsable
+del caso** aunque participen cuatro áreas. La estrategia de investigación respeta la
+proporcionalidad: se investigan conductas, no personas.
+
+**Práctica con el caso.** Para un incidente sintético, enumera los cuatro dominios involucrados
+y define quién coordina la respuesta.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la integración de dominios ante un solo incidente.
 
 ## 🧮 Ejemplo guiado
 
@@ -477,6 +503,7 @@ Los síntomas de la tabla describen programas que fallan pese a existir. Las cau
 3. ¿Por qué un canal de denuncia sin denuncias es una señal de alerta?
 4. ¿Qué revela que un programa nunca haya detenido un negocio rentable?
 5. ¿Qué se gana al integrar los ciclos de riesgo, cumplimiento y auditoría?
+6. ¿Por qué un empleado sobornado que copia información para un competidor es un solo incidente con varios dominios y qué consecuencia tiene para el programa?
 
 ## 📥 Entregable
 
@@ -486,6 +513,7 @@ Guarda en `portfolio/parte-12/clase-16/`:
 - la desduplicación de controles y pruebas;
 - la evaluación del programa con las tres preguntas y los ocho indicadores;
 - el diseño de integración de los tres ciclos.
+- la tabla de cuatro dominios y el responsable coordinador para un incidente sintético (inteligencia económica).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites

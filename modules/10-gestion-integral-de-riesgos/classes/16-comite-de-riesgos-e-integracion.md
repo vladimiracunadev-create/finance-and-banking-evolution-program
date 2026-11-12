@@ -249,6 +249,31 @@ Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye
 
 **Para seguir.** El expediente del caso está en [Ueno Bank Paraguay](../../../case-studies/bank-resolution/ueno-bank-paraguay.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-ueno-bank.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/ueno-bank-matriz-e-itinerario.md). Aquí solo se trabaja la decisión conjunta del comité.
 
+### Caso en desarrollo · Comité de riesgos ante una alerta sobre un directivo
+
+El comité integra todas las familias de riesgo para decidir. La actividad siguiente usa el caso
+NVIDIA 2026 como **método**, no como veredicto: dada una alerta de inteligencia sobre un directivo,
+el comité debe decidir con información incompleta.
+
+Hay cuatro familias en juego. El riesgo **operacional** (acceso del directivo a información), el
+de **contraparte** (clientes y proveedores vinculados), el **reputacional** (confianza del
+mercado) y el **legal** (investigación y demanda). Cada una se lee con la misma regla de la
+Parte 11: qué se sabe, qué se supone y qué falta.
+
+| Familia | Pregunta del comité | Evidencia que pediría |
+|---|---|---|
+| Operacional | ¿Qué información puede alcanzar la persona? | Registro de accesos |
+| Contraparte | ¿Qué clientes o proveedores están vinculados? | Mapa de relaciones |
+| Reputacional | ¿Qué sabe ya el mercado? | Comunicados y prensa |
+| Legal | ¿Hay investigación formal? | Comunicación de la autoridad |
+
+**Práctica con el caso.** Con el banco sintético *Acme Capital*, completa la tabla, ordena tres
+medidas y redacta dos preguntas que el comité **no** hará porque invaden la vida privada sin
+necesidad. La actividad completa está en la parte F de la guía de ejercicios.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** El expediente del caso está en [NVIDIA 2026](../../../case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la integración de familias de riesgo ante una alerta.
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo somete todos los riesgos de un banco a un escenario único. Conviene mirar qué métricas se activan a la vez: eso es lo que ninguna medición individual mostraba.
@@ -461,6 +486,7 @@ Los síntomas de la tabla describen crisis en bancos que cumplían sus límites.
 4. ¿Qué se pierde al estresar cada riesgo por separado?
 5. ¿Cómo se comprueba que el ajuste por riesgo de la remuneración es real?
 6. En el comité de riesgos sintético, ¿qué dato obliga a no esperar al primer tramo de capitalización, y qué criterio explícito justifica tu decisión?
+7. ¿Qué evidencia necesita un comité de riesgos antes de pasar de «hay una alerta» a «hay una medida», y qué preguntas no debe hacer?
 
 ## 📥 Entregable
 
@@ -471,6 +497,7 @@ Guarda en `portfolio/parte-11/clase-16/`:
 - la evaluación de una propuesta contra todo el tablero, con la decisión y su fundamento;
 - el escenario integrado con las interacciones entre riesgos trazadas.
 - el informe de comité de dos páginas del caso Ueno (versión para principiantes: secciones 1, 3 y 4).
+- la tabla de cuatro familias de riesgo y las tres medidas ordenadas para el banco sintético (actividad de comité, caso NVIDIA).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites

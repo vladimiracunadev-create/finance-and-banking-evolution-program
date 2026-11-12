@@ -4,6 +4,25 @@
   "policy": "Toda afirmación del programa se apoya en una entrada de este registro. Ninguna entrada se acepta sin localizador verificable: ISBN-13 para libros, DOI para artículos y URL oficial con fecha de acceso para normas y documentación. Lo que no se pudo resolver queda como pendiente, con el motivo escrito; no se borra. El ISBN-13 identifica la obra tal como la resuelve Open Library: se prefiere la edición del año citado y, cuando esa edición no declara ISBN, se registra el de otra edición de la misma obra, por lo que el campo published sigue siendo el año que cita la clase.",
   "entries": [
     {
+      "id": "18-u-s-c-1831-economic-espionage-2024",
+      "type": "reference",
+      "authors": [
+        "Congreso de EE. UU"
+      ],
+      "title": "18 U.S.C. § 1831, Economic espionage",
+      "published": "2024",
+      "publisher": "U.S",
+      "authority": "U.S",
+      "amendable": false,
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap90-sec1831.htm",
+      "used_in": [
+        "modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
+      "locator": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap90-sec1831.htm"
+    },
+    {
       "id": "a-digital-signature-based-on-a-conventional-encryption-function-1988",
       "type": "book",
       "authors": [
@@ -192,6 +211,27 @@
       "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.nist.gov/itl/ai-risk-management-framework",
       "accessed": "2026-08-19",
+      "http_status": 200
+    },
+    {
+      "id": "ai-titan-jensen-huang-out-as-nvidia-ceo-2026",
+      "type": "reference",
+      "authors": [
+        "Al Jazeera"
+      ],
+      "title": "AI titan Jensen Huang out as Nvidia CEO",
+      "published": "2026",
+      "publisher": "Al Jazeera",
+      "authority": "Al Jazeera",
+      "amendable": false,
+      "cited_url": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo",
+      "used_in": [
+        "modules/12-finanzas-corporativas-y-banca-empresarial/classes/10-valoracion-de-empresas.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "locator": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo",
+      "accessed": "2026-11-12",
       "http_status": 200
     },
     {
@@ -796,6 +836,25 @@
       "locator": "https://www.bcp.gov.py/web/institucional/w/banco-central-inicia-el-procedimiento-de-resolucion-de-ueno-bank"
     },
     {
+      "id": "bangladesh-swift-bank-heist-2016",
+      "type": "reference",
+      "authors": [
+        "Fortune"
+      ],
+      "title": "Bangladesh SWIFT bank heist",
+      "published": "2016",
+      "publisher": "Fortune",
+      "authority": "Fortune",
+      "amendable": false,
+      "cited_url": "https://fortune.com/2016/05/09/bangladesh-swift-bank-heist",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/11-riesgo-tecnologico-y-ciberseguridad.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
+      "locator": "https://fortune.com/2016/05/09/bangladesh-swift-bank-heist"
+    },
+    {
       "id": "bank-management-and-financial-services-2013",
       "type": "book",
       "authors": [
@@ -904,6 +963,25 @@
       "doi": "10.2139/ssrn.2612050",
       "locator": "https://doi.org/10.2139/ssrn.2612050",
       "accessed": "2026-08-19"
+    },
+    {
+      "id": "barings-declaracion-del-18-de-julio-de-1995-1995",
+      "type": "reference",
+      "authors": [
+        "Cámara de los Lores"
+      ],
+      "title": "Barings, declaración del 18 de julio de 1995",
+      "published": "1995",
+      "publisher": "Hansard",
+      "authority": "Hansard",
+      "amendable": false,
+      "cited_url": "https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
+      "locator": "https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings"
     },
     {
       "id": "basel-iii-a-global-regulatory-framework-for-more-resilient-banks-and-banking-2011",
@@ -1546,6 +1624,25 @@
       "locator": "https://www.bis.org/publ/othp33.htm",
       "accessed": "2026-08-19",
       "http_status": 200
+    },
+    {
+      "id": "chinese-born-engineer-gets-15-years-for-spying-2010",
+      "type": "reference",
+      "authors": [
+        "NBC News"
+      ],
+      "title": "Chinese-born engineer gets 15 years for spying",
+      "published": "2010",
+      "publisher": "NBC News",
+      "authority": "NBC News",
+      "amendable": false,
+      "cited_url": "https://www.nbcnews.com/id/wbna35300466",
+      "used_in": [
+        "modules/14-estrategia-y-direccion-bancaria/classes/10-personas-cultura-e-incentivos.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
+      "locator": "https://www.nbcnews.com/id/wbna35300466"
     },
     {
       "id": "circular-n-o-53-2025",
@@ -2230,6 +2327,21 @@
       "isbn13": "9781611974553",
       "locator": "https://openlibrary.org/isbn/9781611974553",
       "accessed": "2026-08-19"
+    },
+    {
+      "id": "criminal-resource-manual-1122-introduction-to-the-economic-espionage-act",
+      "type": "reference",
+      "title": "Criminal Resource Manual 1122: Introduction to the Economic Espionage Act",
+      "publisher": "DOJ",
+      "authority": "DOJ",
+      "amendable": false,
+      "cited_url": "https://www.justice.gov/jm/criminal-resource-manual-1122-introduction-economic-espionage-act",
+      "used_in": [
+        "modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
+      "locator": "https://www.justice.gov/jm/criminal-resource-manual-1122-introduction-economic-espionage-act"
     },
     {
       "id": "cross-border-retail-payments-2018",
@@ -4249,6 +4361,67 @@
       "accessed": "2026-08-19"
     },
     {
+      "id": "form-8-k-item-5-02-11-de-noviembre-de-2026-2026",
+      "type": "standard",
+      "authors": [
+        "NVIDIA Corporation"
+      ],
+      "title": "Form 8-K, Item 5.02 (11 de noviembre de 2026)",
+      "published": "2026",
+      "publisher": "SEC",
+      "authority": "Securities and Exchange Commission (SEC)",
+      "amendable": false,
+      "cited_url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+      "used_in": [
+        "modules/12-finanzas-corporativas-y-banca-empresarial/classes/12-mercado-de-capitales-para-empresas.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "locator": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+      "accessed": "2026-11-12",
+      "http_status": 200
+    },
+    {
+      "id": "form-8-k-item-5-02-11-de-noviembre-de-2026-nombramientos-y-sucesion-2026",
+      "type": "standard",
+      "authors": [
+        "NVIDIA Corporation"
+      ],
+      "title": "Form 8-K, Item 5.02 (11 de noviembre de 2026), nombramientos y sucesión",
+      "published": "2026",
+      "publisher": "SEC",
+      "authority": "Securities and Exchange Commission (SEC)",
+      "amendable": false,
+      "cited_url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+      "used_in": [
+        "modules/14-estrategia-y-direccion-bancaria/classes/09-gobierno-corporativo.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "locator": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+      "accessed": "2026-11-12",
+      "http_status": 200
+    },
+    {
+      "id": "former-goldman-sachs-computer-programmer-found-guilty-in-manhattan-federal-c-2010",
+      "type": "reference",
+      "authors": [
+        "FBI"
+      ],
+      "title": "Former Goldman Sachs Computer Programmer Found Guilty in Manhattan Federal Court of Theft of Trade Secrets",
+      "published": "2010",
+      "publisher": "FBI",
+      "authority": "FBI",
+      "amendable": false,
+      "cited_url": "https://www.fbi.gov/newyork/press-releases/2010/nyfo121010.htm",
+      "used_in": [
+        "modules/11-regulacion-cumplimiento-y-auditoria/classes/10-proteccion-de-datos-y-secreto-bancario.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
+      "locator": "https://www.fbi.gov/newyork/press-releases/2010/nyfo121010.htm"
+    },
+    {
       "id": "foundations-of-technical-analysis-2000",
       "type": "paper",
       "authors": [
@@ -5920,6 +6093,25 @@
       "http_status": 200
     },
     {
+      "id": "implications-of-the-barings-collapse-for-bank-supervisors-1995",
+      "type": "reference",
+      "authors": [
+        "Reserve Bank of Australia"
+      ],
+      "title": "Implications of the Barings Collapse for Bank Supervisors",
+      "published": "1995",
+      "publisher": "RBA Bulletin",
+      "authority": "RBA Bulletin",
+      "amendable": false,
+      "cited_url": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
+      "locator": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html"
+    },
+    {
       "id": "incoterms-2020-2019",
       "type": "standard",
       "authors": [
@@ -5998,6 +6190,25 @@
       "locator": "https://www.bcentral.cl/es/areas/politica-financiera/informe-de-estabilidad-financiera",
       "accessed": "2026-10-14",
       "http_status": 200
+    },
+    {
+      "id": "informe-del-comite-especial-de-febrero-de-2008-2008",
+      "type": "reference",
+      "authors": [
+        "Société Générale"
+      ],
+      "title": "Informe del comité especial de febrero de 2008",
+      "published": "2008",
+      "publisher": "Société Générale",
+      "authority": "Société Générale",
+      "amendable": false,
+      "cited_url": "https://www.societegenerale.com/sites/default/files/pressrelase/comiteSpecialFevrier08.pdf",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
+      "locator": "https://www.societegenerale.com/sites/default/files/pressrelase/comiteSpecialFevrier08.pdf"
     },
     {
       "id": "informes-anuales-sobre-transformacion-de-redes-de-sucursales",

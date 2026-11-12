@@ -77,7 +77,7 @@ No es una colección de apuntes ni de tablas sueltas. Cada clase es un archivo c
 
 | 📘 Clases | 📗 Fuentes citadas | 🧪 Laboratorios | 📝 Evaluaciones | 🎓 Proyectos | 📖 Términos |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **356** | <!-- gen:fuentes-citas:start -->**1 757**<!-- gen:fuentes-citas:end --> | **152** | **46** | **23** | **2 208** |
+| **356** | <!-- gen:fuentes-citas:start -->**1 768**<!-- gen:fuentes-citas:end --> | **152** | **46** | **23** | **2 232** |
 
 </div>
 
@@ -238,7 +238,7 @@ Leer el programa seguido no es solo comodidad — es la única forma de comproba
 
 | Documento | Qué contiene |
 |---|---|
-| 📖 **[Glosario maestro](docs/glosario-maestro.md)** | Los **2 208 conceptos** de las 356 clases, alfabéticos, con definición, dónde se estudian y —los 75 transversales— ejemplo y advertencia de uso |
+| 📖 **[Glosario maestro](docs/glosario-maestro.md)** | Los **2 232 conceptos** de las 356 clases, alfabéticos, con definición, dónde se estudian y —los 75 transversales— ejemplo y advertencia de uso |
 | 📗 **[Glosario general](docs/glosario.md)** | Los términos base del programa, agrupados por tema |
 | 📘 **[Glosario de finanzas digitales](docs/glosario-finanzas-digitales.md)** | Los términos de la Etapa 5, cada uno con su «qué NO significa» |
 | 🧮 **[Formulario](docs/formulas.md)** | Las fórmulas del programa, cada una con su trampa habitual |
@@ -433,7 +433,7 @@ pytest -q && npx markdownlint-cli2 "**/*.md"
 
 - 📚 un currículo **secuencial y completo** de 356 clases, de la aritmética a la dirección bancaria;
 - 🧮 un curso con **cálculo real**: cada clase resuelve un caso numérico paso a paso y 12 aplicaciones ejecutables sostienen 152 laboratorios;
-- 📗 material con **bibliografía verificable**: <!-- gen:fuentes-obras:start -->**710** obras registradas<!-- gen:fuentes-obras:end -->, cada una con su localizador, y cada norma con su fecha de verificación;
+- 📗 material con **bibliografía verificable**: <!-- gen:fuentes-obras:start -->**721** obras registradas<!-- gen:fuentes-obras:end -->, cada una con su localizador, y cada norma con su fecha de verificación;
 - 🏦 un puente **cliente ↔ banco**: la misma clase sirve a quien lee su estado de cuenta y a quien decide ese cobro;
 - 🌐 material **abierto y offline-friendly** (manual PDF de más de 3 500 páginas + portal en Pages), en español.
 

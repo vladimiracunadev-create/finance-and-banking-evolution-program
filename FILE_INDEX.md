@@ -5,7 +5,7 @@
 
 **Todo el texto versionado del repositorio, en un listado plano y ordenado.**
 
-[![archivos](https://img.shields.io/badge/archivos-984-7c5cff?style=flat-square)](FILE_INDEX.md)
+[![archivos](https://img.shields.io/badge/archivos-990-7c5cff?style=flat-square)](FILE_INDEX.md)
 [![generado por](https://img.shields.io/badge/generado%20por-build__file__index.py-007c83?style=flat-square)](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/tools/build_file_index.py)
 [![se edita](https://img.shields.io/badge/se%20edita-nunca%20a%20mano-8b0000?style=flat-square)](MANIFEST.md)
 
@@ -179,6 +179,8 @@
 - `case-studies/custody/custodia-andina-digital.md`
 - `case-studies/custody/ftx-alameda.md`
 - `case-studies/cyber-incidents/proveedor-critico-comun.md`
+- `case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md`
+- `case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md`
 - `case-studies/el-salvador/bitcoin-chivo-y-activos-digitales.md`
 - `case-studies/european-union/mica-transicion.md`
 - `case-studies/fx-onchain/deslizamiento-y-mev.md`
@@ -239,8 +241,10 @@
 - `docs/custodia-conciliacion-y-gobernanza.md`
 - `docs/economias-virtuales-y-bienes-digitales.md`
 - `docs/ejercicios-crisis-financiera-digital.md`
+- `docs/ejercicios-inteligencia-economica.md`
 - `docs/ejercicios-ley-21850.md`
 - `docs/ejercicios-ueno-bank.md`
+- `docs/espionaje-economico-e-inteligencia-financiera.md`
 - `docs/etapa-5-finanzas-digitales.md`
 - `docs/etica-y-limitaciones.md`
 - `docs/formulas.md`
@@ -252,6 +256,7 @@
 - `docs/guia-docente-etapa-5.md`
 - `docs/guia-docente.md`
 - `docs/guia-laboratorios-digitales.md`
+- `docs/inteligencia-economica-matriz-e-itinerario.md`
 - `docs/ley-21850-matriz-e-itinerario.md`
 - `docs/mapa-activos-digitales.md`
 - `docs/mapa-blockchain-dlt.md`
@@ -974,6 +979,7 @@
 - `tests/test_digital_assets_risk_lab.py`
 - `tests/test_digital_bank_capstone.py`
 - `tests/test_dlt_financial_lab.py`
+- `tests/test_inteligencia_economica_ejercicios.py`
 - `tests/test_ley_21850_ejercicios.py`
 - `tests/test_onchain_fx_lab.py`
 - `tests/test_open_finance_sandbox.py`

@@ -69,6 +69,7 @@ Los tres primeros términos miden el problema y los cuatro últimos son las resp
 | `control detectivo` | Avisa que ocurrió: notificaciones, revisión de cartola. |
 | `control correctivo` | Reduce el daño después: bloqueo, desconocimiento, denuncia. |
 | `ingeniería social` | Manipulación de la persona en lugar del sistema. Es el vector dominante en fraude financiero. |
+| `ingeniería social dirigida (targeted social engineering)` | Manipulación preparada de una persona concreta, usando datos públicos sobre su cargo, para obtener acceso o información. |
 
 ## 🧠 Modelo mental
 
@@ -174,6 +175,34 @@ Ejemplo de reducción en una tarde:
 | Servicios con tarjeta guardada | 14 | 3 | Menos filtraciones posibles |
 | Cuentas con la misma contraseña | 11 | 0 | Elimina el efecto dominó |
 | Límite diario de transferencia | Sin límite | 500 000 | Acota la pérdida |
+
+### Caso en desarrollo · La ingeniería social contra la institución, no solo contra el cliente
+
+Hasta aquí la clase ha tratado la ingeniería social como una amenaza al **cliente**: la llamada
+urgente, el falso funcionario. El mismo mecanismo se usa contra la **institución**, y entonces
+cambia el objetivo (un empleado con acceso), la preparación (se estudia a la persona antes de
+contactarla) y el daño (un acceso, no un fraude de cuenta). El episodio del Banco de Bangladés
+(2016) es el ejemplo documentado: **[H]** se enviaron órdenes fraudulentas por unos 951 millones
+de dólares; **[D]** se atribuyen a un grupo ligado a un Estado; y **[D]/[P]** el papel de
+personas internas fue discutido, sin que el programa tome partido.
+
+| Rasgo | Contra el cliente | Contra la institución |
+|---|---|---|
+| Objetivo | Su dinero | Un acceso o un dato |
+| Preparación | Mínima | Estudio previo del cargo y de la rutina |
+| Señal de alerta | Urgencia | Urgencia y autoridad fingida |
+| Defensa del individuo | Regla de los 10 minutos | Canal de verificación independiente |
+
+La tabla muestra que la defensa del cliente (frenar y verificar) es la **misma defensa
+institucional** a otra escala: ningún pedido fuera de procedimiento se atiende sin un segundo
+canal. Lo que cambia es quién diseña ese canal.
+
+**Práctica con el caso.** Para una sucursal sintética, escribe tres frases que un empleado
+nunca debería aceptar como justificación suficiente para entregar información, y el canal con
+que las verificaría.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la ingeniería social como técnica de acceso.
 
 ## 🧮 Ejemplo guiado
 
@@ -282,6 +311,7 @@ La tabla se usa buscando el síntoma. En esta clase, casi todos los síntomas in
 3. ¿Cuáles son los siete controles de mayor impacto y cuánto cuestan?
 4. Identifica tres principios de manipulación en un mensaje de fraude real.
 5. ¿Por qué el segundo factor no protege si se entrega el código?
+6. ¿Por qué la defensa del cliente frente a la ingeniería social y la defensa del empleado frente a un pedido fuera de procedimiento son la misma regla a distinta escala?
 
 ## 📥 Entregable
 
@@ -291,6 +321,7 @@ Guarda en `portfolio/parte-04/clase-01/`:
 - la medición de tu superficie de exposición antes y después;
 - la evidencia de configuración de los siete controles;
 - el análisis de tres mensajes sospechosos con los principios identificados.
+- la tabla «contra el cliente / contra la institución» completada para una sucursal sintética (inteligencia económica).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites

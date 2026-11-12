@@ -69,6 +69,7 @@ Los cuatro primeros términos son la remuneración y sus ajustes; los cuatro sig
 | `recuperación` | Devolución de remuneración ya pagada. |
 | `personal identificado` | Quienes pueden afectar materialmente el perfil de riesgo. |
 | `incentivo perverso` | El que produce el comportamiento opuesto al deseado. |
+| `canal confidencial de ayuda (confidential support channel)` | Vía por la que un empleado pide ayuda ante presión o vulnerabilidad sin riesgo de represalia. |
 
 ## 🧠 Modelo mental
 
@@ -246,6 +247,33 @@ CAPACIDADES CRÍTICAS
   y verifica: ¿las tenemos? ¿en cuántas personas?
   ¿qué pasa si esas personas se van?
 ```
+
+### Caso en desarrollo · Cultura que previene: la amenaza interna se gestiona con personas
+
+Las amenazas internas se enfrentan con controles, pero se previenen con **cultura**. Los casos
+revisados (Barings, Société Générale, Boeing) comparten un rasgo humano: el interno actuó durante
+años sin que nadie preguntara, y el control más económico —un colega que nota algo y puede
+decirlo— no existió o no se usó.
+
+El diseño que propone el programa descansa en tres piezas: **incentivos** que no premien
+resultados sin mirar el cómo, **rotación** que haga visible lo que cada uno hace, y un **canal
+confidencial de ayuda** al que acudir ante una presión externa sin riesgo de represalia.
+
+| Pieza | Qué previene | Qué la debilita |
+|---|---|---|
+| Incentivos equilibrados | Resultados a cualquier costo | Bonos sin límite ni diferimiento |
+| Rotación | Opacidad de un puesto | Cargos «insustituibles» |
+| Canal confidencial | Presión sin salida | Miedo a la represalia |
+
+La tabla no es una lista de vigilancia: ninguna fila pide indagar la vida privada de nadie. El
+límite ético del tema es exactamente ese, y el ejercicio A1 pone cifras al costo y beneficio de
+un programa que se limita a estas piezas.
+
+**Práctica con el caso.** Para un banco sintético, diseña las tres piezas y escribe una regla
+que prohíba preguntar por la vida privada del empleado.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la cultura como control de la amenaza interna.
 
 ## 🧮 Ejemplo guiado
 
@@ -498,6 +526,7 @@ Los síntomas de la tabla describen problemas de conducta generalizados. La caus
 3. ¿Qué corrige cada uno de los cinco mecanismos de la remuneración variable?
 4. ¿Cuál es la prueba que debe pasar un indicador de desempeño?
 5. ¿Por qué el diferimiento responde a la objeción del plazo de la calidad?
+6. ¿Por qué un programa de amenaza interna proporcionado no debe indagar en la vida privada de los empleados y qué lo reemplaza?
 
 ## 📥 Entregable
 
@@ -507,6 +536,7 @@ Guarda en `portfolio/parte-15/clase-10/`:
 - la prueba aplicada a diez métricas de desempeño;
 - el esquema de remuneración rediseñado con sus mecanismos;
 - la simulación del efecto y los indicadores de verificación.
+- el diseño de las tres piezas y la regla que prohíbe indagar en la vida privada (cultura y amenaza interna).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -527,6 +557,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - European Banking Authority (2021). *Guidelines on sound remuneration policies*. EBA. Diferimiento, ajuste por riesgo y recuperación de la remuneración variable. <https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/remuneration/guidelines-sound-remuneration-policies-under-crd>
 - Schein, E. (2016). *Organizational Culture and Leadership* (5.ª ed.). Wiley. Modelo de los tres niveles de cultura organizacional.
 - Verificación local: revisa los requisitos de política de remuneraciones, personal identificado, diferimiento y ajuste ex post que exige tu supervisor.
+- NBC News (2010). *Chinese-born engineer gets 15 years for spying*. NBC News. Sentencia del primer juicio de espionaje económico en EE. UU. <https://www.nbcnews.com/id/wbna35300466>
 
 <!-- gen:footer:start -->
 ---

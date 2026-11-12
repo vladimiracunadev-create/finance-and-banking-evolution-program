@@ -69,6 +69,7 @@ Los dos primeros términos separan el fallo del ataque; los seis siguientes, la 
 | `deuda técnica` | Costo acumulado de decisiones técnicas postergadas. |
 | `tiempo de permanencia` | Días entre el compromiso y su detección. |
 | `resiliencia cibernética` | Capacidad de operar y recuperarse durante un ataque. |
+| `inteligencia de fuentes abiertas (OSINT, open-source intelligence)` | Información obtenida de fuentes públicas; es lícita y es también el primer paso de un ataque dirigido. |
 
 ## 🧠 Modelo mental
 
@@ -210,6 +211,34 @@ RIESGO DE CONCENTRACIÓN SISTÉMICA
 | Portabilidad de datos y salida ordenada | No quedar cautivo |
 | Plan de salida probado | Que la alternativa exista de verdad |
 | Segmentación del acceso del proveedor | Que su compromiso no sea el tuyo |
+
+### Caso en desarrollo · La ciberseguridad empieza en las personas: Bangladés 2016
+
+La clase ya distingue tres riesgos y ubica las «personas» entre las superficies de ataque. El
+robo al Banco de Bangladés permite ver cómo un ataque técnico se apoya en una preparación humana.
+**[H]** Las órdenes fraudulentas sumaron unos 951 millones de dólares; la mayoría se detuvo; unos
+81 millones llegaron a Filipinas; 20 millones dirigidos a Sri Lanka se frenaron porque un dato
+manual del beneficiario no coincidía. **[D]** Se informó de debilidades de la red y de que la
+impresora de respaldo estaba inactiva. **[D]/[P]** La autoría y el papel de internos son objeto de
+atribución, no de sentencia en este expediente.
+
+Tres lecciones de control salen de ahí. La primera: el **monitoreo** debe poder verse fuera del
+sistema que se ataca. La segunda: un control humano mínimo (verificar un nombre) detuvo 20
+millones, y esa es la razón de conservarlo. La tercera: la información pública sobre cargos y
+rutinas (**OSINT**) es legítima y es la materia prima del ataque dirigido.
+
+| Eslabón | Control útil |
+|---|---|
+| Reconocimiento con fuentes abiertas | Reducir lo que se publica sobre cargos y accesos |
+| Primer acceso por persona | Verificación fuera de banda |
+| Movimiento dentro de la red | Segmentación y monitoreo independiente |
+| Orden de pago | Doble control con beneficiario verificado |
+
+**Práctica con el caso.** Para un banco sintético, ordena los cuatro eslabones y marca en cuál
+de ellos un control humano habría tenido más efecto.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja el eslabón humano del riesgo tecnológico.
 
 ## 🧮 Ejemplo guiado
 
@@ -413,6 +442,7 @@ Los síntomas de la tabla describen incidentes detectados tarde. Las causas son 
 3. ¿Por qué la autenticación multifactor tiene el mejor retorno del catálogo de controles?
 4. ¿Qué mide el tiempo de permanencia y por qué es el indicador central?
 5. ¿Por qué evaluar controles por separado lleva a una arquitectura frágil?
+6. ¿Por qué un control humano mínimo, como verificar el nombre del beneficiario, puede ser más eficaz que un control técnico sofisticado en la última etapa de un ataque?
 
 ## 📥 Entregable
 
@@ -422,6 +452,7 @@ Guarda en `portfolio/parte-11/clase-11/`:
 - el mapa de superficie de ataque con las reducciones priorizadas;
 - la evaluación de controles individual y combinada;
 - el plan de respuesta con decisiones, plazos y responsables.
+- la cadena de cuatro eslabones ordenada para un banco sintético, con el control humano más efectivo marcado (caso Bangladés).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -442,6 +473,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Committee on Payments and Market Infrastructures e IOSCO (2016). *Guidance on cyber resilience for financial market infrastructures*. BIS. Expectativas de ciberresiliencia para infraestructuras de mercado.
 - ISO/IEC (2022). *ISO/IEC 27001: Information security management systems*. ISO. Requisitos del sistema de gestión de seguridad de la información.
 - Verificación local: revisa los plazos de notificación de incidentes, los requisitos de gestión de proveedores tecnológicos y la normativa de protección de datos personales de tu país.
+- Fortune (2016). *Bangladesh SWIFT bank heist*. Fortune. Cobertura periodística del robo de 2016 al banco central de Bangladés. <https://fortune.com/2016/05/09/bangladesh-swift-bank-heist/>
 
 <!-- gen:footer:start -->
 ---

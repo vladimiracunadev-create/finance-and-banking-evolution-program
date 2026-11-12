@@ -69,6 +69,8 @@ Los cuatro primeros términos son los órganos y sus deberes; los cuatro siguien
 | `idoneidad` | Aptitud, honorabilidad y experiencia exigidas al cargo. |
 | `conflicto de interés` | Situación en que el interés propio puede afectar la decisión. |
 | `autoevaluación del directorio` | Revisión periódica de su propio funcionamiento. |
+| `coerción (coercion)` | Forzar una decisión mediante una amenaza. |
+| `kompromat (kompromat)` | Material comprometedor reunido sobre una persona para presionarla; en defensa se trata como vulnerabilidad a mitigar. |
 
 ## 🧠 Modelo mental
 
@@ -283,6 +285,37 @@ pedirías, y distingue en tu texto una pregunta de una acusación.
 Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
 
 **Para seguir.** El expediente del caso está en [Ueno Bank Paraguay](../../../case-studies/bank-resolution/ueno-bank-paraguay.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-ueno-bank.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/ueno-bank-matriz-e-itinerario.md). Aquí solo se trabaja el control de las partes relacionadas por el directorio.
+
+### Caso en desarrollo · NVIDIA 2026: cuando la alegación recae sobre quien dirige
+
+El gobierno corporativo es el conjunto de reglas con que un directorio dirige y controla. El caso
+NVIDIA 2026 plantea su prueba más difícil: **qué hace el directorio cuando la alegación recae
+sobre el director ejecutivo**. Según la prensa, el directorio anunció una investigación el 8 de
+noviembre **[D]**, y el 11 de noviembre aceptó la renuncia, creó la presidencia del directorio
+y nombró una interina **[H]**. El 8-K no explica el motivo.
+
+El riesgo de fondo se llama **coerción** o, en el vocabulario del oficio, **kompromat**: material
+comprometedor que alguien reúne para presionar a una persona con poder de decisión. El programa
+lo trata **desde la defensa**: una vulnerabilidad personal conocida por terceros es un riesgo
+que la institución debe poder mitigar, y por eso una cultura que castiga la confesión convierte
+la presión en un riesgo sin salida.
+
+| Mecanismo | Pregunta de control | Evidencia |
+|---|---|---|
+| Presidencia separada del ejecutivo | ¿Quién vigila a quien dirige? | Estatutos; 8-K [H] |
+| Investigación independiente | ¿La conduce alguien sin conflicto? | Mandato publicado |
+| Canal confidencial de ayuda | ¿Puede pedir ayuda sin ser sancionado? | Política y uso |
+| Plan de sucesión | ¿Funciona sin la persona clave? | Directora interina [H] |
+
+La tabla evita acusar: cada fila es una pregunta. Y el ejercicio I2 pone un número a la persona
+clave: con cuotas de decisión de 60-10-10-10-10 la empresa se comporta como si tuviera 2,5
+decisores y no 5.
+
+**Práctica con el caso.** Para un banco sintético, completa la tabla con la evidencia que
+pedirías y distingue una pregunta de una acusación.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** El expediente del caso está en [NVIDIA 2026](../../../case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la respuesta del directorio a una alegación sobre un directivo.
 
 ## 🧮 Ejemplo guiado
 
@@ -544,6 +577,7 @@ Los síntomas de la tabla describen fallos de gobierno. Las causas son independe
 4. ¿Qué distingue un directorio que gobierna de uno que acompaña?
 5. ¿Qué competencia falta con más frecuencia en los directorios bancarios?
 6. ¿Qué cuatro preguntas de gobierno corporativo harías sobre créditos a partes relacionadas sin afirmar que los controles faltaran?
+7. ¿Por qué una política que castiga al empleado que confiesa una vulnerabilidad personal aumenta el riesgo de coerción, y qué diseño alternativo propone el programa?
 
 ## 📥 Entregable
 
@@ -554,6 +588,7 @@ Guarda en `portfolio/parte-15/clase-09/`:
 - los cinco conflictos identificados con su nivel de gestión;
 - la medición con los ocho indicadores y el plan de corrección con su verificación.
 - la tabla de mecanismos de control sobre partes relacionadas completada para el banco sintético (caso Ueno).
+- la tabla de mecanismos de gobierno ante una alegación sobre un directivo, completada para el banco sintético (caso NVIDIA).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -574,6 +609,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - European Banking Authority (2021). *Guidelines on internal governance*. EBA. Requisitos europeos de gobierno interno y comités. <https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-internal-governance-under-crd>
 - Institute of Internal Auditors (2020). *The IIA's Three Lines Model*. IIA. Reparto de responsabilidades de control entre las tres líneas.
 - Verificación local: revisa las exigencias de composición del directorio, independencia y comités obligatorios que aplica tu supervisor.
+- NVIDIA Corporation (2026). *Form 8-K, Item 5.02 (11 de noviembre de 2026), nombramientos y sucesión*. SEC. Hecho documentado sobre la presidencia del directorio y la directora ejecutiva interina. <https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm>
 
 <!-- gen:footer:start -->
 ---

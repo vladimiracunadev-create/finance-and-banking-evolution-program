@@ -26,6 +26,24 @@ versionado sigue [SemVer](https://semver.org/lang/es/).
 
 ### ✨ Añadido
 
+- **Espionaje económico, inteligencia financiera y riesgos humanos integrados en
+  15 clases existentes** (sin añadir ni renumerar clases): [guía](docs/espionaje-economico-e-inteligencia-financiera.md)
+  con el diagnóstico del currículo, el mapa conceptual, la tabla que distingue
+  espionaje, corrupción, fraude, información privilegiada y competencia lícita, las
+  amenazas humanas explicadas desde la defensa y un glosario bilingüe; dos
+  expedientes en [`case-studies/economic-intelligence/`](case-studies/economic-intelligence/)
+  ([NVIDIA 2026](case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md),
+  con fecha de corte 2026-11-12 y separación de alegación, decisión e impacto
+  financiero, y [seis episodios comparados](case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md));
+  [matriz e itinerario](docs/inteligencia-economica-matriz-e-itinerario.md) con la
+  asignación de las diez clases propuestas a clases existentes y la matriz de
+  cobertura; y [ejercicios y evaluación](docs/ejercicios-inteligencia-economica.md)
+  con dos ejemplos guiados, doce ejercicios resueltos y rúbrica 20-30-30-20. Una
+  prueba recalcula las cifras. El único documento primario del caso NVIDIA es el
+  8-K del 11 de noviembre; los reportajes originales del NYT y el FT quedan como
+  pendientes, y no se atribuye causalidad entre la alegación y la caída de la
+  acción. No se creó una Parte nueva ni se enseña ningún procedimiento de
+  obtención clandestina de información.
 - **Ley 21.850 integrada en 18 clases existentes** (sin añadir ni renumerar
   clases): [expediente](case-studies/chile/ley-21850-reconstruccion-nacional.md)
   con cada dato etiquetado (hecho, declaración de terceros, pendiente,

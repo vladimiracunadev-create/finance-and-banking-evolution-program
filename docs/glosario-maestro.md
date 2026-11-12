@@ -5,7 +5,7 @@
 
 **Todos los conceptos centrales del programa en un solo documento, con su definicion y la clase donde se estudian.**
 
-[![terminos](https://img.shields.io/badge/t%C3%A9rminos-2215-7c5cff?style=flat-square)](glosario-maestro.md)
+[![terminos](https://img.shields.io/badge/t%C3%A9rminos-2232-7c5cff?style=flat-square)](glosario-maestro.md)
 [![transversales](https://img.shields.io/badge/transversales-75%20con%20ejemplo-2e8b57?style=flat-square)](glosario-maestro.md)
 [![generado por](https://img.shields.io/badge/generado%20por-build__glossary.py-007c83?style=flat-square)](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/tools/build_glossary.py)
 
@@ -48,9 +48,9 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 ## 🔤 Índice alfabético
 
-[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
 
-**2215 términos** de las 356 clases del programa. **75** son transversales y llevan entrada ampliada.
+**2232 términos** de las 356 clases del programa. **75** son transversales y llevan entrada ampliada.
 
 <h2 id="a">A</h2>
 
@@ -371,6 +371,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Aviso cuando una entidad consulta tu historial. Detecta intentos antes de que se concreten.
 - **Dónde se estudia.** [4.3](../modules/03-seguridad-y-consumo-financiero/classes/03-robo-de-identidad.md)
 
+### alerta reputacional de contraparte (counterparty reputational alert)
+
+- **Definición.** Señal pública, no verificada, que obliga a revisar el riesgo de una contraparte sin presumir su culpa.
+- **Dónde se estudia.** [11.8](../modules/10-gestion-integral-de-riesgos/classes/08-riesgo-pais-y-de-contraparte.md)
+
 ### alerta temprana
 
 - **Definición.** Señal de deterioro anterior al incumplimiento.
@@ -423,6 +428,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** La que viene de dentro
 - **Dónde se estudia.** [23.14](../modules/22-proyecto-banco-digital-y-mercado-tokenizado/classes/14-modelo-de-amenazas-priorizado.md)
+
+### amenaza interna (insider threat)
+
+- **Definición.** Daño causado por quien tiene acceso legítimo, por malicia o por descuido.
+- **Dónde se estudia.** [11.10](../modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md)
 
 ### amortización
 
@@ -1264,6 +1274,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Solicitud de cancelación de un pago
 - **Dónde se estudia.** [18.6](../modules/17-pagos-transfronterizos-remesas-y-liquidacion/classes/06-swift-cbpr-e-iso-20022.md)
 
+### canal confidencial de ayuda (confidential support channel)
+
+- **Definición.** Vía por la que un empleado pide ayuda ante presión o vulnerabilidad sin riesgo de represalia.
+- **Dónde se estudia.** [15.10](../modules/14-estrategia-y-direccion-bancaria/classes/10-personas-cultura-e-incentivos.md)
+
 ### canal de autoservicio
 
 - **Definición.** Aquel donde el cliente ejecuta la operación sin intervención del banco.
@@ -1887,6 +1902,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** `desviación estándar / promedio`. Mide la irregularidad del ingreso en un número comparable.
 - **Dónde se estudia.** [2.2](../modules/01-finanzas-personales/classes/02-ingresos-fijos-variables-y-extraordinarios.md)
+
+### coerción (coercion)
+
+- **Definición.** Forzar una decisión mediante una amenaza.
+- **Dónde se estudia.** [15.9](../modules/14-estrategia-y-direccion-bancaria/classes/09-gobierno-corporativo.md)
 
 ### coherencia
 
@@ -4566,6 +4586,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **También.** Representación que sigue a otro registro
 - **Dónde se estudia.** [21.2](../modules/20-tokenizacion-fx-onchain-y-mercados-programables/classes/02-el-registro-de-referencia.md) · [23.7](../modules/22-proyecto-banco-digital-y-mercado-tokenizado/classes/07-el-registro-de-referencia-del-sistema.md)
 
+### espionaje económico (economic espionage)
+
+- **Definición.** Obtención ilícita de información secreta para beneficiar a un gobierno extranjero.
+- **Dónde se estudia.** [22.11](../modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md)
+
 ### espiral
 
 - **Definición.** Cada paso del mecanismo empeora la condición inicial
@@ -4698,6 +4723,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Diseño de áreas, dependencias y separaciones.
 - **Dónde se estudia.** [16.3](../modules/15-proyecto-banco-virtual/classes/03-constitucion-y-gobierno.md)
+
+### estudio de eventos (event study)
+
+- **Definición.** Método para medir el efecto de una noticia sobre el precio comparando con el retorno esperado.
+- **Dónde se estudia.** [13.10](../modules/12-finanzas-corporativas-y-banca-empresarial/classes/10-valoracion-de-empresas.md)
 
 ### etapa 1
 
@@ -5293,6 +5323,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** `(1 + i₁)^n₁ = (1 + i₂)^n₂` para el mismo plazo.
 - **Dónde se estudia.** [7.2](../modules/06-matematica-financiera-avanzada/classes/02-tasas-equivalentes.md)
+
+### formulario 8-K (Form 8-K)
+
+- **Definición.** Comunicación a la SEC de EE. UU. de un evento material, como la salida de un director ejecutivo (Ítem 5.02).
+- **Dónde se estudia.** [13.12](../modules/12-finanzas-corporativas-y-banca-empresarial/classes/12-mercado-de-capitales-para-empresas.md)
 
 ### forward
 
@@ -6048,6 +6083,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Manipulación de la persona en lugar del sistema. Es el vector dominante en fraude financiero.
 - **Dónde se estudia.** [4.1](../modules/03-seguridad-y-consumo-financiero/classes/01-amenazas-y-habitos-seguros.md)
 
+### ingeniería social dirigida (targeted social engineering)
+
+- **Definición.** Manipulación preparada de una persona concreta, usando datos públicos sobre su cargo, para obtener acceso o información.
+- **Dónde se estudia.** [4.1](../modules/03-seguridad-y-consumo-financiero/classes/01-amenazas-y-habitos-seguros.md)
+
 ### ingreso base
 
 - **Definición.** Nivel de ingreso que se puede sostener con alta probabilidad. Es la base para comprometer obligaciones.
@@ -6131,6 +6171,21 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 ### integración
 
 - **Definición.** Reingreso del dinero a la economía con apariencia legítima.
+- **Dónde se estudia.** [12.3](../modules/11-regulacion-cumplimiento-y-auditoria/classes/03-prevencion-de-lavado-de-activos.md)
+
+### inteligencia competitiva (competitive intelligence)
+
+- **Definición.** Análisis sistemático y ético de competidores y entorno con fuentes legítimas.
+- **Dónde se estudia.** [13.11](../modules/12-finanzas-corporativas-y-banca-empresarial/classes/11-fusiones-y-adquisiciones.md)
+
+### inteligencia de fuentes abiertas (OSINT, open-source intelligence)
+
+- **Definición.** Información obtenida de fuentes públicas; es lícita y es también el primer paso de un ataque dirigido.
+- **Dónde se estudia.** [11.11](../modules/10-gestion-integral-de-riesgos/classes/11-riesgo-tecnologico-y-ciberseguridad.md)
+
+### inteligencia financiera (financial intelligence)
+
+- **Definición.** Información sobre flujos de dinero producida por una unidad oficial a partir de reportes de operaciones; es un mandato legal, no espionaje.
 - **Dónde se estudia.** [12.3](../modules/11-regulacion-cumplimiento-y-auditoria/classes/03-prevencion-de-lavado-de-activos.md)
 
 ### interacción de riesgos
@@ -6283,6 +6338,13 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Firma de un contenido en formato JSON Web Signature
 - **Dónde se estudia.** [17.7](../modules/16-finanzas-abiertas-apis-y-economia-de-datos/classes/07-financial-grade-apis-y-firma.md)
+
+<h2 id="k">K</h2>
+
+### kompromat (kompromat)
+
+- **Definición.** Material comprometedor reunido sobre una persona para presionarla; en defensa se trata como vulnerabilidad a mitigar.
+- **Dónde se estudia.** [15.9](../modules/14-estrategia-y-direccion-bancaria/classes/09-gobierno-corporativo.md)
 
 <h2 id="l">L</h2>
 
@@ -6932,6 +6994,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Ejemplo.** Pedir el saldo de una cuenta cuando basta con saber si supera un importe.
 - **A considerar.** Es exigible y auditable por alcance. Pedir mas dato del necesario no es prudencia, es un incumplimiento.
 - **Dónde se estudia.** [4.7](../modules/03-seguridad-y-consumo-financiero/classes/07-proteccion-de-datos-financieros.md) · [12.10](../modules/11-regulacion-cumplimiento-y-auditoria/classes/10-proteccion-de-datos-y-secreto-bancario.md) · [17.4](../modules/16-finanzas-abiertas-apis-y-economia-de-datos/classes/04-clasificacion-calidad-y-gobierno-de-datos.md) · [17.12](../modules/16-finanzas-abiertas-apis-y-economia-de-datos/classes/12-privacidad-finalidad-y-portabilidad.md) · [22.13](../modules/21-regulacion-de-mercados-financieros-digitales/classes/13-proteccion-de-datos-y-economia-de-la-informacion.md)
+
+### mínimo privilegio (least privilege)
+
+- **Definición.** Cada persona tiene solo el acceso que su función exige.
+- **Dónde se estudia.** [11.10](../modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md)
 
 ### minorista
 
@@ -9755,6 +9822,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Resultado sobre el capital que consume la actividad.
 - **Dónde se estudia.** [11.14](../modules/10-gestion-integral-de-riesgos/classes/14-capital-economico-y-asignacion.md)
 
+### retorno anormal (abnormal return)
+
+- **Definición.** Retorno observado menos el que el mercado y el comportamiento normal de la acción explicaban.
+- **Dónde se estudia.** [13.10](../modules/12-finanzas-corporativas-y-banca-empresarial/classes/10-valoracion-de-empresas.md)
+
 ### retorno de rolado
 
 - **Definición.** Ganancia o pérdida al renovar un contrato de futuros. Puede dominar el retorno total.
@@ -10265,6 +10337,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Deber de reserva sobre las operaciones de los clientes.
 - **Dónde se estudia.** [12.10](../modules/11-regulacion-cumplimiento-y-auditoria/classes/10-proteccion-de-datos-y-secreto-bancario.md)
 
+### secreto comercial (trade secret)
+
+- **Definición.** Información reservada que vale por ser secreta y que su titular protege con medidas razonables.
+- **Dónde se estudia.** [12.10](../modules/11-regulacion-cumplimiento-y-auditoria/classes/10-proteccion-de-datos-y-secreto-bancario.md)
+
 ### secuencia de decisiones
 
 - **Definición.** Orden en que se toman, con dependencias.
@@ -10414,6 +10491,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Entradas, cálculo y salidas en zonas o módulos distintos. Ninguna fórmula contiene números.
 - **Dónde se estudia.** [7.14](../modules/06-matematica-financiera-avanzada/classes/14-modelamiento-con-excel-y-python.md)
+
+### separación de funciones (segregation of duties)
+
+- **Definición.** Ninguna persona completa sola una acción crítica.
+- **Dónde se estudia.** [11.10](../modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md)
 
 ### separación de propósitos
 
@@ -10644,6 +10726,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Phishing por mensaje de texto. Aprovecha la brevedad y la falta de contexto visual.
 - **Dónde se estudia.** [4.2](../modules/03-seguridad-y-consumo-financiero/classes/02-phishing-y-suplantacion.md)
+
+### soborno (bribery)
+
+- **Definición.** Ventaja indebida ofrecida o recibida a cambio de una decisión.
+- **Dónde se estudia.** [12.16](../modules/11-regulacion-cumplimiento-y-auditoria/classes/16-programa-de-cumplimiento-integrado.md)
 
 ### sobreajuste
 

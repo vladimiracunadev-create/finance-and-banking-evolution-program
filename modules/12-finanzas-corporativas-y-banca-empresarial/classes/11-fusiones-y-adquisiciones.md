@@ -69,6 +69,7 @@ Los dos primeros términos son las formas jurídicas de la operación; los seis 
 | `precio de compra ajustado` | Precio final tras ajustes por deuda y capital de trabajo. |
 | `retención de precio` | Parte del precio retenida como garantía de las declaraciones. |
 | `adquisición apalancada` | Compra financiada mayoritariamente con deuda del objetivo. |
+| `inteligencia competitiva (competitive intelligence)` | Análisis sistemático y ético de competidores y entorno con fuentes legítimas. |
 
 ## 🧠 Modelo mental
 
@@ -240,6 +241,32 @@ ADQUISICIÓN APALANCADA — la estructura extrema
   para el banco: el análisis es de financiamiento
   de proyectos aplicado a una empresa en marcha
 ```
+
+### Caso en desarrollo · Debida diligencia: inteligencia competitiva lícita y fuga de información
+
+Una operación de fusión concentra información valiosa: cifras, clientes, modelos. Quien la estudia
+hace **inteligencia competitiva**, que es lícita si usa fuentes legítimas, y debe evitar caer en
+la obtención indebida. La regla práctica son cuatro preguntas: ¿la fuente es pública?, ¿hubo
+consentimiento?, ¿hubo engaño?, ¿se rompió un deber de confidencialidad? Dos «sí» a las dos
+últimas convierten la conducta en ilícita.
+
+| Escenario | Resultado |
+|---|---|
+| Analizar memorias anuales del objetivo | Lícita |
+| Preguntar en una feria al vendedor | Lícita |
+| Fingir ser cliente para obtener tarifas internas | Ilícita |
+| Pedir a un ex empleado la base de clientes | Ilícita |
+
+La tabla enlaza con el ejercicio A3. Su valor es doble: protege al comprador de adquirir un
+problema legal junto con la empresa, y protege al vendedor, que debe controlar qué entra en la
+sala de datos y quién la ve. Una fuga de información de una transacción es también un riesgo
+de **información privilegiada**, tratado en la Parte 22.
+
+**Práctica con el caso.** Clasifica cuatro escenarios sintéticos con las cuatro preguntas y
+propón la regla de acceso a la sala de datos que habrías aplicado.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la frontera entre inteligencia competitiva y obtención indebida.
 
 ## 🧮 Ejemplo guiado
 
@@ -498,6 +525,7 @@ Los síntomas de la tabla describen adquisiciones que destruyeron valor. La caus
 3. ¿Qué problema resuelve un pago contingente?
 4. ¿Por qué la diversificación es una lógica débil de adquisición?
 5. ¿Qué protege más al banco en una adquisición apalancada?
+6. ¿Qué cuatro preguntas separan la inteligencia competitiva lícita de la obtención indebida de información en una operación de adquisición?
 
 ## 📥 Entregable
 
@@ -507,6 +535,7 @@ Guarda en `portfolio/parte-13/clase-11/`:
 - el cálculo del valor creado y del precio máximo pagable;
 - los usos y fuentes con la evaluación de capacidad de pago;
 - las protecciones de estructura diseñadas con su justificación.
+- la clasificación de cuatro escenarios con las cuatro preguntas y la regla de acceso a la sala de datos (inteligencia competitiva).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites

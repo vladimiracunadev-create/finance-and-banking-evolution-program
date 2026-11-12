@@ -81,6 +81,7 @@ Los cuatro primeros términos son las conductas prohibidas; los cuatro siguiente
 | `mejor ejecución` | Obligación de obtener el mejor resultado para el cliente |
 | `vigilancia` | Sistema de detección de conducta anómala |
 | `reporte de sospecha` | Comunicación obligatoria a la autoridad |
+| `espionaje económico (economic espionage)` | Obtención ilícita de información secreta para beneficiar a un gobierno extranjero. |
 
 ## 🧠 Modelo mental
 
@@ -234,6 +235,32 @@ A UN RÉGIMEN DE MERCADO, SIGUEN APLICANDO
 «NO ESTAMOS REGULADOS COMO MERCADO»
 NO SIGNIFICA QUE MANIPULAR SEA LÍCITO.
 ```
+
+### Caso en desarrollo · Información privilegiada, espionaje y competencia lícita
+
+La integridad de mercado protege la igualdad de acceso a la información. El tema de inteligencia
+económica obliga a distinguir cuatro conductas que se parecen desde fuera: el **uso de
+información privilegiada**, el **espionaje económico**, el **robo de secretos comerciales** y la
+**inteligencia competitiva lícita**.
+
+| Conducta | Quién se beneficia | Qué la hace ilícita |
+|---|---|---|
+| Información privilegiada | Quien opera | Ventaja informativa en el mercado |
+| Espionaje económico | Un gobierno extranjero | Beneficio estatal y medio ilícito |
+| Robo de secreto comercial | Un competidor o el autor | Apropiación del secreto |
+| Inteligencia competitiva | La propia empresa | Nada, con fuentes legítimas |
+
+El ejercicio B3 pone números a la primera: comprar 10 000 títulos a 100 antes de una noticia que
+los lleva a 120 da una ganancia de 200 000, y con un múltiplo supuesto de 3 la exposición es
+800 000, es decir, cuatro veces la ganancia. En EE. UU. el espionaje económico (18 U.S.C. § 1831)
+exige un beneficio extranjero; el robo de secretos (§ 1832), un fin de lucro. **Verifíquese la
+norma vigente de cada país.**
+
+**Práctica con el caso.** Clasifica seis conductas sintéticas con la tabla y calcula la
+exposición de un caso de información privilegiada con un múltiplo dado.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** Los seis episodios comparados están en [el expediente](../../../case-studies/economic-intelligence/casos-comparados-espionaje-y-fraude-interno.md), con cada dato etiquetado; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la distinción entre cuatro conductas informativas.
 
 ## 🧮 Ejemplo guiado
 
@@ -442,6 +469,7 @@ Los síntomas de la tabla describen mercados con integridad comprometida. La cau
 3. ¿Por qué la anticipación de órdenes es aquí una propiedad del sistema?
 4. ¿Con qué criterio se decide añadir un indicador de detección?
 5. ¿Qué sigue aplicando aunque no haya régimen de mercado?
+6. ¿Qué elemento distingue el espionaje económico del robo de secretos comerciales en la ley estadounidense, y qué consecuencia tiene para la calificación de un caso?
 
 ## 📥 Entregable
 
@@ -457,6 +485,7 @@ Guarda en `portfolio/parte-22/clase-11/`:
 - **Viene de:** clases 3 y 6; Parte 19, clase 12; Parte 20, clase 13.
 - **Continúa en:** clases 12 y 15 de esta parte.
 - **Se aplica en:** clase 22 de esta parte; Parte 23, clase 11.
+- la clasificación de seis conductas y el cálculo de exposición de un caso de información privilegiada (inteligencia económica).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -476,6 +505,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - IOSCO (2009). *Objectives and Principles of Securities Regulation*. IOSCO. Definición de manipulación e información privilegiada. <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD323.pdf>
 - Financial Stability Board (2023). *The Financial Stability Implications of Multifunction Crypto-asset Intermediaries*. FSB. Conflictos de interés en intermediarios multifunción. <https://www.fsb.org/2023/11/the-financial-stability-implications-of-multifunction-crypto-asset-intermediaries/>
 - Verificación local: comprueba qué régimen de abuso de mercado aplica en tu jurisdicción a estas plataformas y qué obligaciones de vigilancia y reporte impone. Esta clase no constituye asesoría legal. **Fecha de verificación de esta clase: 2026-09-22.**
+- Congreso de EE. UU. (2024). *18 U.S.C. § 1831, Economic espionage*. U.S. Government Publishing Office. Texto de la figura de espionaje económico en beneficio de un gobierno extranjero. <https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap90-sec1831.htm>
+- Departamento de Justicia de EE. UU. (s. f.). *Criminal Resource Manual 1122: Introduction to the Economic Espionage Act*. DOJ. Política de cargos y diferencia entre los §§ 1831 y 1832. <https://www.justice.gov/jm/criminal-resource-manual-1122-introduction-economic-espionage-act>
 
 <!-- gen:footer:start -->
 ---

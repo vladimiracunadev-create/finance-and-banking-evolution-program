@@ -221,6 +221,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Oxford University Press | 3 | 2 | 7, 8, 9, 16 |
 | Quarterly Journal of Economics | 3 | 3 | 2, 3, 6, 10 |
 | Review of Financial Studies | 3 | 3 | 2, 8, 14 |
+| Securities and Exchange Commission (SEC) | 3 | 3 | 4, 13, 15 |
 | Unidad de Análisis Financiero (UAF, Chile) | 3 | 3 | 17, 18, 22 |
 | Academic Press | 2 | 1 | 7, 13 |
 | Asociación Internacional de Supervisores de Seguros (IAIS) | 2 | 2 | 2, 3, 17 |
@@ -230,6 +231,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | COSO | 2 | 1 | 5, 10, 11, 12 |
 | Comisión Europea | 2 | 1 | 4, 22 |
 | Comité Europeo de Protección de Datos (EDPB) | 2 | 2 | 17 |
+| DOJ | 2 | 2 | 12, 22 |
 | Federal Trade Commission (FTC) | 2 | 1 | 4, 6 |
 | Harvard Business School Press | 2 | 0 | 15, 16 |
 | Institute of Internal Auditors (IIA) | 2 | 2 | 9, 11, 12, 15, 16 |
@@ -251,6 +253,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | ACTEX | 1 | 1 | 1, 3, 7 |
 | APWG | 1 | 1 | 4 |
 | Addison-Wesley | 1 | 1 | 14 |
+| Al Jazeera | 1 | 1 | 13 |
 | American Psychologist | 1 | 1 | 2 |
 | Asamblea Legislativa de El Salvador | 1 | 1 | 22 |
 | Ashgate | 1 | 0 | 4 |
@@ -271,7 +274,6 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Corporación Financiera Internacional (IFC) | 1 | 1 | 13 |
 | Crown | 1 | 0 | 6 |
 | DAMA International | 1 | 0 | 14, 16 |
-| DOJ | 1 | 1 | 12 |
 | Dalbar | 1 | 0 | 8 |
 | Debate | 1 | 0 | 1, 8 |
 | Deloitte | 1 | 0 | 10 |
@@ -284,15 +286,18 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | European Journal of Operational Research | 1 | 1 | 15 |
 | European Spreadsheet Risks Interest Group | 1 | 1 | 7 |
 | Europol | 1 | 0 | 4, 10 |
+| FBI | 1 | 1 | 12 |
 | FIDA | 1 | 1 | 18 |
 | FIDO Alliance | 1 | 1 | 4 |
 | FT Press | 1 | 1 | 2 |
 | Farrar, Straus and Giroux | 1 | 1 | 16 |
 | Financial Services Review | 1 | 1 | 8 |
+| Fortune | 1 | 1 | 11 |
 | Global Foreign Exchange Committee | 1 | 1 | 18, 21 |
 | Google Play | 1 | 1 | 20 |
 | Grupo Egmont | 1 | 0 | 9 |
 | Handbook of Macroeconomics | 1 | 1 | 6 |
+| Hansard | 1 | 1 | 11 |
 | Harper Business | 1 | 0 | 4 |
 | HarperCollins | 1 | 1 | 2 |
 | Harvard Business Review Press | 1 | 0 | 10 |
@@ -323,6 +328,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | McKinsey & Company | 1 | 0 | 1, 7, 8, 11, 13 |
 | Merkle, R. | 1 | 0 | 19 |
 | Moody's Investors Service | 1 | 0 | 8 |
+| NBC News | 1 | 1 | 15 |
 | NBER | 1 | 0 | 7 |
 | NBER Working Paper 22476 | 1 | 0 | 14 |
 | NGFS | 1 | 1 | 11, 15 |
@@ -337,11 +343,12 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Paraguay | 1 | 0 | 12 |
 | Portfolio | 1 | 1 | 8 |
 | RAND Journal of Economics | 1 | 1 | 10, 14 |
+| RBA Bulletin | 1 | 1 | 11 |
 | Random House | 1 | 1 | 8 |
 | Retirement Researcher Media | 1 | 1 | 2 |
 | Risk | 1 | 0 | 11 |
 | SIAM | 1 | 1 | 9 |
-| Securities and Exchange Commission (SEC) | 1 | 1 | 4 |
+| Société Générale | 1 | 1 | 11 |
 | Statistical Science | 1 | 1 | 14 |
 | Steamworks | 1 | 1 | 20 |
 | Stochastic Solutions | 1 | 0 | 14 |
@@ -350,6 +357,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Technics Publications | 1 | 0 | 14 |
 | The New Press | 1 | 0 | 6 |
 | Times Books | 1 | 0 | 2, 4 |
+| U.S | 1 | 1 | 22 |
 | UBS/LBS | 1 | 0 | 8 |
 | UNEP FI | 1 | 0 | 15 |
 | USENIX Security | 1 | 0 | 4 |
@@ -369,6 +377,7 @@ Una fuente pendiente no se borra ni se disimula: se declara. Estas son las razon
 | Open Library no devuelve ninguna obra con ese título y autor | 27 |
 | Open Library no respondió a la consulta | 20 |
 | Open Library no devuelve ediciones de la obra encontrada | 10 |
+| consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12) | 8 |
 | la obra existe en Open Library pero ninguna edición declara ISBN-13 | 2 |
 | no se pudo abrir el enlace desde el equipo que revalidó (red o TLS) | 2 |
 | el sitio del BCP respondió HTTP 403 a la lectura automática; contenido contrastado vía prensa (2026-11-05) | 1 |

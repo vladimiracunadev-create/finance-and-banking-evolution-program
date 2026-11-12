@@ -69,6 +69,8 @@ Los cuatro primeros términos son las medidas de valor; los cuatro siguientes, l
 | `prima de control` | Sobreprecio por adquirir el control. |
 | `descuento por iliquidez` | Menor valor por no poder vender fácilmente. |
 | `sinergia` | Valor adicional que solo existe con la combinación. |
+| `retorno anormal (abnormal return)` | Retorno observado menos el que el mercado y el comportamiento normal de la acción explicaban. |
+| `estudio de eventos (event study)` | Método para medir el efecto de una noticia sobre el precio comparando con el retorno esperado. |
 
 ## 🧠 Modelo mental
 
@@ -235,6 +237,33 @@ valoración previa a la ley y separa el efecto del impuesto del efecto de otras 
 **Cliente y banco.** Una garantía de acciones o prenda sobre la empresa se revalúa con este método. **Riesgo de
 interpretación:** mezclar el efecto de la ley con un cambio de expectativas de crecimiento. Ver [expediente](../../../case-studies/chile/ley-21850-reconstruccion-nacional.md) y
 ejemplo guiado 2 de la [guía](../../../docs/ejercicios-ley-21850.md).
+
+### Caso en desarrollo · NVIDIA 2026: cuánto del precio se explica y cuánto no
+
+La valoración distingue el valor de una empresa de su precio de mercado, y el caso permite una
+lección que los titulares evitan: **un movimiento de precio no es el efecto de una noticia**. Según
+la prensa, la acción cayó 4,3 % el 9 de noviembre de 2026 (casi 200 000 millones de dólares) y
+alrededor de 10 % el 12 de noviembre, con el Nasdaq en −0,6 % **[D]**. La renuncia del director
+ejecutivo consta en el 8-K del 11 de noviembre, sin motivos **[H]**.
+
+El método para separar lo explicable de lo no explicable es el **estudio de eventos**: se calcula
+el retorno esperado con la sensibilidad de la acción al mercado (`β`) y se resta del observado.
+El resultado es el retorno anormal. En el ejercicio B1 se obtiene −9,4 % con `β = 1` y −9,1 % con
+`β = 1,5`: casi no depende de `β`, y **eso no resuelve la causa**, porque ese día coincidieron
+la renuncia, la búsqueda de sucesor y la investigación.
+
+| Pregunta | Qué responde el estudio de eventos | Qué no responde |
+|---|---|---|
+| ¿Fue inusual el movimiento? | Sí, con un estadístico | — |
+| ¿Cuánto fue anormal? | El retorno anormal | — |
+| ¿Cuál fue la causa? | Nada | Hay noticias concurrentes |
+| ¿Fue permanente? | Solo con ventanas más largas | — |
+
+**Práctica con el caso.** Con el ejemplo guiado 1 y el ejercicio I4, calcula el retorno anormal
+de una empresa sintética y redacta una frase que **no** afirme causalidad.
+Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
+
+**Para seguir.** El expediente del caso está en [NVIDIA 2026](../../../case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja el cálculo del retorno anormal y su límite de interpretación.
 
 ## 🧮 Ejemplo guiado
 
@@ -459,6 +488,7 @@ Los síntomas de la tabla describen valoraciones que no se sostuvieron. Las caus
 4. ¿Qué ajustes exige usar comparables cotizados para valorar una empresa no cotizada?
 5. ¿Qué separa el valor de empresa del valor del patrimonio?
 6. ¿Qué error comete quien valora una empresa aplicando desde el primer año la tasa que regirá en 2029?
+7. ¿Por qué un retorno anormal de −9,4 % no permite atribuir la caída a la alegación de inteligencia y no a la renuncia?
 
 ## 📥 Entregable
 
@@ -469,6 +499,7 @@ Guarda en `portfolio/parte-13/clase-10/`:
 - la valoración por múltiplos con todos sus ajustes;
 - la conversión a valor del patrimonio y las tres palancas de valor identificadas.
 - una valoración con tasa por año y su comparación con la valoración a tasa constante (Ley 21.850).
+- el cálculo del retorno anormal de una empresa sintética con una frase que no afirme causalidad (caso NVIDIA).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -490,6 +521,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - IFRS Foundation. *NIIF 13 Medición del Valor Razonable*. Jerarquía de insumos de la medición a valor razonable. <https://www.ifrs.org/>
 - Verificación local: revisa las normas de valoración aceptadas en tu jurisdicción para efectos tributarios y societarios.
 - Biblioteca del Congreso Nacional (2026). *Ley 21.850, para la reconstrucción nacional y el desarrollo económico y social* (publicada el 17 de octubre de 2026; vigencia escalonada hasta 2029). <https://www.bcn.cl/leychile/navegar?idNorma=1229250>. Fecha de verificación: 2026-11-05. Las instrucciones del SII que la ley ordena no se confirmaron como dictadas a esa fecha.
+- Al Jazeera (2026). *AI titan Jensen Huang out as Nvidia CEO*. Al Jazeera. Cifras bursátiles del 12 de noviembre de 2026, atribuidas a Reuters. <https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo>
 
 <!-- gen:footer:start -->
 ---
