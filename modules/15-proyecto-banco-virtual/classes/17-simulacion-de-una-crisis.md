@@ -70,6 +70,7 @@ Los cuatro primeros términos son la estructura de crisis; los cuatro siguientes
 | `revisión posterior` | Análisis del evento sin atribuir culpa. |
 | `capacidad de respuesta` | Lo que existe antes, no lo que se improvisa. |
 | `activador previo` | Umbral acordado antes de la crisis, ligado a una acción y a un responsable. |
+| `acta de comité` | Registro de la decisión, su activador, el responsable y lo que la evidencia no permite concluir. |
 
 ## 🧠 Modelo mental
 
@@ -248,6 +249,26 @@ ver el dato; comunicar un escenario como pronóstico. **Límite:** las crisis pu
 salte, por ejemplo por un fraude o una corrida repentina.
 
 **Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
+
+### Deuda en riesgo · El comité lee la deuda en riesgo del país donde opera
+
+El Banco Austral ficticio mantiene bonos soberanos. El comité recibe tres colas: crecimiento (GaR 5 % de −3,52 % en el
+severo), deuda (DaR de 71,4) y spread (alza de 297 puntos base). Salen de **paneles sintéticos distintos** y no forman
+una probabilidad conjunta.
+
+**Ejercicio resuelto.** El DaR no entra directo en el capital. Hace falta un supuesto de spread y duración: con el
+adverso (139 puntos base), 60 000 en bonos y duración 4, la pérdida es **3 336**, cerca de **0,98 puntos** de la razón
+de capital sobre 342 107 de activos ponderados.
+
+```text
+activador observado → acción → responsable → evidencia que la revierte
+```
+
+**Interpretación:** el DaR sirve para fijar vigilancia y límites; la pérdida sale del balance. **Errores:** decir «el
+país no pagará porque el DaR subió»; sumar pérdidas de modelos distintos sin evitar duplicidades. **Límite:** el
+ejercicio no calibra ningún país. Genera el informe con `cli.py dar --salida dar.md`.
+
+**Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
 
 ## 🧮 Ejemplo guiado
 
@@ -554,6 +575,7 @@ Los síntomas de la tabla describen crisis agravadas por su gestión. Las causas
 5. ¿Qué debe existir para cada vulnerabilidad conocida?
 6. En la simulación de resolución, ¿qué dato habría cambiado tu decisión como autoridad y por qué?
 7. ¿Qué se pierde si los activadores se definen cuando la crisis ya empezó?
+8. ¿Qué supuestos adicionales necesitas para pasar de un DaR a una pérdida en el capital del banco?
 
 ## 📥 Entregable
 
@@ -565,6 +587,7 @@ Guarda en `portfolio/parte-16/clase-17/`:
 - el mensaje público redactado y la revisión posterior con sus compromisos.
 - las decisiones de los tres turnos de la simulación de resolución, con supuestos e incertidumbres (caso Ueno).
 - la tabla de activadores aplicada a los tres escenarios y el mensaje al directorio sin pronósticos.
+- un dictamen de una página: tres cifras, dos decisiones con activador y una inferencia que el comité rechaza.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -586,6 +609,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Financial Stability Board (2020). *Effective Practices for Cyber Incident Response and Recovery*. FSB. Secuencia de respuesta y comunicación ante el incidente.
 - Adrian, T., Boyarchenko, N. y Giannone, D. (2019). *Vulnerable Growth*. American Economic Review. Cuantil de crecimiento como activador de revisión, no como predicción. <https://doi.org/10.1257/aer.20161923>
 - Reinhart, C. y Rogoff, K. (2011). *From Financial Crash to Debt Crisis*. American Economic Review. Encadenamiento histórico entre crisis bancaria y crisis de deuda. <https://doi.org/10.1257/aer.101.5.1676>
+- Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Uso de la deuda en riesgo como señal de alerta para la supervisión fiscal. <https://doi.org/10.5089/9798229010122.001>
 - Verificación local: revisa las obligaciones de notificación al supervisor en situaciones de tensión y los plazos aplicables.
 
 <!-- gen:footer:start -->

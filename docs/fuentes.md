@@ -189,8 +189,8 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Autoridad Bancaria Europea (EBA) | 21 | 21 | 4, 9, 10, 11, 12, 13, 14, 15, 16, 17, 22 |
 | McGraw-Hill | 21 | 20 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16 |
 | Unión Europea (EUR-Lex) | 20 | 16 | 3, 4, 9, 12, 14, 17, 19, 20, 21, 22, 23 |
+| Fondo Monetario Internacional (FMI) | 17 | 8 | 1, 6, 9, 11, 12, 13, 16, 22 |
 | Organización Internacional de Normalización (ISO) | 17 | 9 | 4, 10, 11, 12, 14, 17, 18, 19, 21 |
-| Fondo Monetario Internacional (FMI) | 16 | 7 | 1, 6, 9, 11, 12, 13, 16, 22 |
 | Organización Internacional de Comisiones de Valores (IOSCO) | 16 | 14 | 3, 4, 8, 13, 14, 15, 19, 20, 21, 22, 23 |
 | NIST (Estados Unidos) | 15 | 13 | 4, 11, 12, 14, 17, 19, 20, 23 |
 | Journal of Finance | 14 | 10 | 3, 6, 8, 9, 11, 13, 15, 16 |
@@ -379,7 +379,7 @@ Una fuente pendiente no se borra ni se disimula: se declara. Estas son las razon
 | Open Library no devuelve ninguna obra con ese título y autor | 33 |
 | ningún registro de Crossref coincide en título y autores | 27 |
 | la obra existe en Open Library pero ninguna edición declara ISBN-13 | 5 |
-| no se pudo abrir el enlace desde el equipo que revalidó (red o TLS) | 3 |
+| no se pudo abrir el enlace desde el equipo que revalidó (red o TLS) | 2 |
 
 Última revalidación en red: **2026-12-03**. La ejecuta `scripts/refresh_sources.py`, que resuelve ISBN contra Open Library, DOI contra Crossref y consulta cada URL oficial. Esa capa **no bloquea el CI**: si un organismo reorganiza su sitio, el programa no se rompe, se entera.
 <!-- gen:registro:end -->

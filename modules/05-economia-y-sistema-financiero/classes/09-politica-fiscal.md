@@ -70,6 +70,7 @@ Los tres primeros términos son la postura fiscal y su medición; los cuatro sig
 | `efecto desplazamiento` | El endeudamiento público eleva las tasas y reduce la inversión privada. |
 | `sostenibilidad de la deuda` | Condición bajo la cual la deuda sobre PIB no crece indefinidamente. |
 | `vínculo banca-soberano` | Transmisión en dos direcciones entre la salud de los bancos y la de las finanzas públicas. |
+| `Debt-at-Risk (DaR)` | Percentil 95 de la deuda/PIB futura condicionado al estado actual; es un nivel, no una brecha. |
 
 ## 🧠 Modelo mental
 
@@ -228,6 +229,34 @@ identidad contable; no fija el nivel de deuda a partir del cual un país deja de
 
 **Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
+### Deuda en riesgo · La razón deuda/PIB y su distribución futura
+
+**Deuda, déficit, sostenibilidad e incumplimiento no son sinónimos.** La deuda es un saldo; el déficit, un flujo del
+año; la sostenibilidad pregunta si la trayectoria puede mantenerse sin un ajuste inverosímil; el incumplimiento es no
+pagar. Un país puede tener déficit y bajar su razón de deuda, o tener poca deuda y no lograr refinanciarla.
+
+La **deuda bruta** suma los pasivos; la **neta** les resta activos financieros. La razón se mueve así:
+
+```text
+d_t = d_(t−1) × (1 + i) / (1 + gn) − pb + sf        1 + gn = (1 + g) × (1 + π)
+
+d deuda/PIB (puntos) · i tasa nominal efectiva · gn crecimiento nominal
+g crecimiento real · π inflación · pb balance primario · sf ajuste stock-flujo
+```
+
+**Ejercicio resuelto.** `d = 60`, `i = 6 %`, `g = 2 %`, `π = 3 %`, `pb = 0,5`. El crecimiento nominal es 5,06 % y la
+deuda cierra en **60,04**. Estabilizarla exige un superávit primario de **0,54**. Si además se asume una garantía
+bancaria de 4 puntos (`sf = 4`), cierra en **64,04** sin que cambie el presupuesto ordinario. El `sf` también recoge
+valoración en moneda extranjera y compra de activos. Esta forma usa tasas nominales; la fórmula anterior de la clase,
+tasas reales: no se deben mezclar.
+
+**De un número a una distribución.** La identidad da una trayectoria si se fijan los supuestos. **Debt-at-Risk** (DaR)
+pregunta cuánto podría llegar a ser la deuda: es el percentil 95 de la deuda/PIB futura, condicionado a lo que se
+sabe hoy. Si el percentil 50 es 57,8 y el 95 es 62,5, el DaR es **62,5** y el **riesgo al alza** (`P95 − P50`) es
+**4,7**. **Error habitual:** llamar DaR a los 4,7 puntos. **Límite:** el DaR no es un tope ni un umbral de impago.
+
+**Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo estima el efecto de un paquete fiscal sobre el producto y sobre las tasas. Conviene seguir las dos direcciones: el efecto neto sobre un banco depende de cuál domine.
@@ -360,6 +389,7 @@ Los síntomas de la tabla describen juicios equivocados sobre la política fisca
 4. ¿Qué es el vínculo soberano-bancario y por qué preocupa?
 5. Un paquete fiscal expansivo: nombra dos efectos positivos y dos negativos para un banco.
 6. ¿Por qué una crisis bancaria puede subir la deuda pública sin que cambie el presupuesto ordinario?
+7. Si el DaR es 62,5 y el percentil 50 es 57,8, ¿cuál es el riesgo al alza y por qué no es el DaR?
 
 ## 📥 Entregable
 
@@ -370,6 +400,7 @@ Guarda en `portfolio/parte-06/clase-09/`:
 - la estimación del multiplicador de un paquete real con su justificación;
 - la evaluación línea por línea del efecto sobre un banco.
 - la dinámica de deuda con y sin apoyo a la banca, con sus supuestos.
+- una proyección de deuda con su ajuste stock-flujo, y la distinción escrita entre déficit, deuda, sostenibilidad e impago.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -390,6 +421,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Acharya, V., Drechsler, I. y Schnabl, P. (2014). "A Pyrrhic Victory? Bank Bailouts and Sovereign Credit Risk". *Journal of Finance*. Vínculo soberano-bancario.
 - Bank for International Settlements (2023). *Annual Economic Report*, capítulo sobre política fiscal y estabilidad financiera.
 - Reinhart, C. y Rogoff, K. (2011). *From Financial Crash to Debt Crisis*. American Economic Review. Evidencia histórica sobre el aumento de la deuda tras crisis bancarias. <https://doi.org/10.1257/aer.101.5.1676>
+- Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Definición de DaR y de riesgo al alza; identidad de la deuda. <https://doi.org/10.5089/9798229010122.001>
 - Verificación local: descarga el informe de finanzas públicas de tu país, su balance estructural y la trayectoria proyectada de deuda sobre PIB.
 
 <!-- gen:footer:start -->

@@ -6,6 +6,8 @@ Uso:
     python apps/macrofinancial_risk_lab/cli.py panel
     python apps/macrofinancial_risk_lab/cli.py informe --salida informe.md
     python apps/macrofinancial_risk_lab/cli.py datos
+    python apps/macrofinancial_risk_lab/cli.py dar --salida dar.md
+    python apps/macrofinancial_risk_lab/cli.py deuda --deuda 60 --tasa 6 --crecimiento 2 --inflacion 3 --primario 0.5
 """
 
 from __future__ import annotations
@@ -16,7 +18,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from apps.macrofinancial_risk_lab import analisis, datos, escenarios, informe, merton  # noqa: E402
+from apps.macrofinancial_risk_lab import (  # noqa: E402
+    analisis, dar, datos, deuda, escenarios, informe, merton,
+)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -32,6 +36,15 @@ def main(argv: list[str] | None = None) -> int:
     i = sub.add_parser("informe")
     i.add_argument("--salida", type=Path)
     sub.add_parser("datos")
+    r = sub.add_parser("dar")
+    r.add_argument("--salida", type=Path)
+    d = sub.add_parser("deuda")
+    d.add_argument("--deuda", type=float, required=True)
+    d.add_argument("--tasa", type=float, required=True)
+    d.add_argument("--crecimiento", type=float, required=True)
+    d.add_argument("--inflacion", type=float, required=True)
+    d.add_argument("--primario", type=float, required=True)
+    d.add_argument("--ajuste", type=float, default=0.0)
     args = parser.parse_args(argv)
 
     if args.orden == "merton":
@@ -42,6 +55,20 @@ def main(argv: list[str] | None = None) -> int:
         print(f"PD neutral al riesgo {e.probabilidad:12.4%}")
     elif args.orden == "datos":
         print(f"escrito {datos.escribir()}")
+        print(f"escrito {deuda.escribir()}")
+    elif args.orden == "deuda":
+        base = (args.deuda, args.tasa, args.crecimiento, args.inflacion)
+        nueva = deuda.siguiente(*base, args.primario, args.ajuste)
+        print(f"deuda/PIB al cierre   {nueva:8.2f}")
+        print(f"cambio                {nueva - args.deuda:+8.2f}")
+        print(f"primario estabilizador {deuda.balance_que_estabiliza(*base, args.ajuste):7.2f}")
+    elif args.orden == "dar":
+        texto = dar.informe(deuda.cargar())
+        if args.salida:
+            args.salida.write_text(texto, encoding="utf-8", newline=chr(10))
+            print(f"escrito {args.salida}")
+        else:
+            print(texto)
     else:
         filas = datos.cargar()
         if args.orden == "escenarios":

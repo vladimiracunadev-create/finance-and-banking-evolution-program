@@ -48,3 +48,18 @@ def test_backtest_y_prueba_inversa():
     menos_de_cinco = sum(comb(40, k) * 0.05**k * 0.95 ** (40 - k) for k in range(5))
     assert 1 - menos_de_cinco == pytest.approx(0.048, abs=1e-3)
     assert (42_740 - 0.1134 * 264_100) / (60_000 * 4) * 10_000 == pytest.approx(533, abs=1)
+
+
+def test_deuda_en_riesgo():
+    gn = 1.02 * 1.03 - 1
+    assert (720 / 1200, (720 - 180) / 1200) == (0.60, 0.45)
+    assert 60 * 1.06 / (1 + gn) - 0.5 == pytest.approx(60.04, abs=0.005)
+    assert 60 * 1.06 / (1 + gn) - 60 == pytest.approx(0.54, abs=0.005)
+    assert 62.5 - 57.8 == pytest.approx(4.7)
+    assert (62.7 - 57.8, 71.4 - 62.5, 71.4 - 62.7) == pytest.approx((4.9, 8.9, 8.7))
+    assert (6 + 0.2 * 3, 6.6 + 0.2 * 2.4) == pytest.approx((6.6, 7.08))
+    assert 60 * 0.006 / (1 + gn) == pytest.approx(0.34, abs=0.005)
+    assert 100 * 3336 / 342_107 == pytest.approx(0.98, abs=0.005)
+    assert 85.0 - 71.4 == pytest.approx(13.6)
+    assert (3 * 0.95, -3 * (0.95 - 1)) == pytest.approx((2.85, 0.15))
+    assert (58 - 0.1 * 2, 58 + 2.1 * 2, 60 + 2.1 * 3) == pytest.approx((57.8, 62.2, 66.3))

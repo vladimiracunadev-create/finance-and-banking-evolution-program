@@ -19,9 +19,10 @@
         "modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap90-sec1831.htm",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "a-digital-signature-based-on-a-conventional-encryption-function-1988",
@@ -857,9 +858,10 @@
         "modules/10-gestion-integral-de-riesgos/classes/11-riesgo-tecnologico-y-ciberseguridad.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://fortune.com/2016/05/09/bangladesh-swift-bank-heist",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "bank-management-and-financial-services-2013",
@@ -987,9 +989,10 @@
         "modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "basel-iii-a-global-regulatory-framework-for-more-resilient-banks-and-banking-2011",
@@ -1670,9 +1673,10 @@
         "modules/14-estrategia-y-direccion-bancaria/classes/10-personas-cultura-e-incentivos.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.nbcnews.com/id/wbna35300466",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "circular-n-o-53-2025",
@@ -1689,9 +1693,10 @@
         "modules/08-analisis-y-gestion-de-credito/classes/13-credito-comercial-y-pyme.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.sii.cl/normativa_legislacion/circulares/2025/circu53.pdf",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "climate-related-risk-drivers-and-their-transmission-channels-2021",
@@ -2370,10 +2375,10 @@
       "used_in": [
         "modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "no se pudo abrir el enlace desde el equipo que revalidó (red o TLS)",
+      "status": "verificada",
       "locator": "https://www.justice.gov/jm/criminal-resource-manual-1122-introduction-economic-espionage-act",
-      "http_status": 0
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "cross-border-retail-payments-2018",
@@ -2619,6 +2624,35 @@
       ],
       "status": "pendiente",
       "pending_reason": "la clase cita la norma sin enlace a la fuente primaria"
+    },
+    {
+      "id": "debt-at-risk-2025",
+      "type": "standard",
+      "authors": [
+        "Furceri, D.",
+        "Giannone, D.",
+        "Kisat, F.",
+        "Lam, W. R.",
+        "Li, H."
+      ],
+      "title": "Debt-at-Risk",
+      "published": "2025",
+      "publisher": "IMF Working Paper WP/25/86",
+      "authority": "Fondo Monetario Internacional (FMI)",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.5089/9798229010122.001",
+      "used_in": [
+        "modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md",
+        "modules/10-gestion-integral-de-riesgos/classes/06-riesgo-de-mercado-y-valor-en-riesgo.md",
+        "modules/10-gestion-integral-de-riesgos/classes/08-riesgo-pais-y-de-contraparte.md",
+        "modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md",
+        "modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md",
+        "modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md"
+      ],
+      "status": "verificada",
+      "locator": "https://doi.org/10.5089/9798229010122.001",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "debt-collection-rule-regulation-f",
@@ -3240,9 +3274,10 @@
         "modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://doi.org/10.2307/2648877",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "economia-2019",
@@ -3451,6 +3486,7 @@
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/06-decisiones-de-inversion.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780070620933",
       "locator": "https://openlibrary.org/isbn/9780070620933",
       "accessed": "2026-12-03"
@@ -4472,9 +4508,10 @@
         "modules/11-regulacion-cumplimiento-y-auditoria/classes/10-proteccion-de-datos-y-secreto-bancario.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.fbi.gov/newyork/press-releases/2010/nyfo121010.htm",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "foundations-of-technical-analysis-2000",
@@ -4618,6 +4655,7 @@
         "modules/06-matematica-financiera-avanzada/classes/05-anualidades-anticipadas.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9786071502988",
       "locator": "https://openlibrary.org/isbn/9786071502988",
       "accessed": "2026-12-03"
@@ -5992,6 +6030,7 @@
         "modules/09-operaciones-bancarias/classes/07-compensacion-y-liquidacion.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780691148854",
       "locator": "https://openlibrary.org/isbn/9780691148854",
       "accessed": "2026-12-03"
@@ -6673,6 +6712,7 @@
         "modules/10-gestion-integral-de-riesgos/classes/07-riesgo-de-moneda.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9781405883405",
       "locator": "https://openlibrary.org/isbn/9781405883405",
       "accessed": "2026-12-03"
@@ -7361,9 +7401,10 @@
         "modules/14-estrategia-y-direccion-bancaria/classes/05-planificacion-estrategica-y-de-capital.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1229250",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "ley-bitcoin-y-sus-reformas",
@@ -7549,6 +7590,7 @@
         "modules/05-economia-y-sistema-financiero/classes/11-bancos-centrales.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9781725029118",
       "locator": "https://openlibrary.org/isbn/9781725029118",
       "accessed": "2026-12-03"
@@ -8089,6 +8131,7 @@
         "modules/06-matematica-financiera-avanzada/classes/13-escenarios-y-simulacion.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780387216171",
       "locator": "https://openlibrary.org/isbn/9780387216171",
       "accessed": "2026-12-03"
@@ -8173,9 +8216,10 @@
         "modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.nber.org/papers/w13607",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "ngfs-climate-scenarios-for-central-banks-and-supervisors",
@@ -8637,9 +8681,10 @@
         "modules/21-regulacion-de-mercados-financieros-digitales/classes/16-regulacion-comparada-chile-y-el-mundo.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://cmfchile.cl/portal/normativa/624/w4-article-106882.html",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "normas-internacionales-de-auditoria-nia",
@@ -9669,6 +9714,7 @@
         "modules/10-gestion-integral-de-riesgos/classes/09-derivados-y-coberturas.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780136015864",
       "locator": "https://openlibrary.org/isbn/9780136015864",
       "accessed": "2026-12-03"
@@ -9705,6 +9751,7 @@
         "modules/14-estrategia-y-direccion-bancaria/classes/10-personas-cultura-e-incentivos.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9781119212133",
       "locator": "https://openlibrary.org/isbn/9781119212133",
       "accessed": "2026-12-03"
@@ -9938,6 +9985,7 @@
         "modules/03-seguridad-y-consumo-financiero/classes/11-renegociacion-responsable.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780071214773",
       "locator": "https://openlibrary.org/isbn/9780071214773",
       "accessed": "2026-12-03"
@@ -9958,6 +10006,7 @@
         "modules/01-finanzas-personales/classes/07-fondo-de-emergencia.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780130620149",
       "locator": "https://openlibrary.org/isbn/9780130620149",
       "accessed": "2026-12-03"
@@ -10263,6 +10312,7 @@
         "modules/06-matematica-financiera-avanzada/classes/14-modelamiento-con-excel-y-python.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780081005873",
       "locator": "https://openlibrary.org/isbn/9780081005873",
       "accessed": "2026-12-03"
@@ -10349,6 +10399,7 @@
         "modules/05-economia-y-sistema-financiero/classes/07-empleo-y-desempleo.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9788448134464",
       "locator": "https://openlibrary.org/isbn/9788448134464",
       "accessed": "2026-12-03"
@@ -10809,6 +10860,7 @@
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/12-mercado-de-capitales-para-empresas.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9781260013900",
       "locator": "https://openlibrary.org/isbn/9781260013900",
       "accessed": "2026-12-03"
@@ -10975,6 +11027,7 @@
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/09-financiamiento-de-proyectos.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780128100042",
       "locator": "https://openlibrary.org/isbn/9780128100042",
       "accessed": "2026-12-03"
@@ -11151,6 +11204,7 @@
         "modules/14-estrategia-y-direccion-bancaria/classes/08-eficiencia-y-costos.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780451618047",
       "locator": "https://openlibrary.org/isbn/9780451618047",
       "accessed": "2026-12-03"
@@ -11839,9 +11893,10 @@
         "modules/10-gestion-integral-de-riesgos/classes/06-riesgo-de-mercado-y-valor-en-riesgo.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://doi.org/10.2307/1913643",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "regulation-eu-2016-679-general-data-protection-regulation-gdpr-2016",
@@ -12691,9 +12746,10 @@
         "modules/11-regulacion-cumplimiento-y-auditoria/classes/07-proceso-supervisor-pilar-2.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://doi.org/10.1016/j.jfs.2024.101235",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "sovereign-debt-restructuring-recent-developments-2013",
@@ -13313,6 +13369,7 @@
         "modules/03-seguridad-y-consumo-financiero/classes/01-amenazas-y-habitos-seguros.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780471237129",
       "locator": "https://openlibrary.org/isbn/9780471237129",
       "accessed": "2026-12-03"
@@ -13639,6 +13696,7 @@
         "modules/11-regulacion-cumplimiento-y-auditoria/classes/01-por-que-se-regula-la-banca.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780134734200",
       "locator": "https://openlibrary.org/isbn/9780134734200",
       "accessed": "2026-12-03"
@@ -13688,6 +13746,7 @@
         "modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780387848570",
       "locator": "https://openlibrary.org/isbn/9780387848570",
       "accessed": "2026-12-03"
@@ -13991,6 +14050,7 @@
         "modules/09-operaciones-bancarias/classes/14-comercio-exterior.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9780749454418",
       "locator": "https://openlibrary.org/isbn/9780749454418",
       "accessed": "2026-12-03"
@@ -14299,9 +14359,10 @@
         "modules/15-proyecto-banco-virtual/classes/15-prueba-de-estres-del-banco.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.bis.org/bcbs/publ/d425.htm",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "the-role-of-factoring-for-financing-small-and-medium-enterprises-2006",
@@ -14400,6 +14461,7 @@
         "modules/15-proyecto-banco-virtual/classes/06-modelo-de-precios.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9781315266220",
       "locator": "https://openlibrary.org/isbn/9781315266220",
       "accessed": "2026-12-03"
@@ -14525,6 +14587,7 @@
         "modules/09-operaciones-bancarias/classes/15-canales-y-experiencia-del-cliente.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "isbn13": "9781422173350",
       "locator": "https://openlibrary.org/isbn/9781422173350",
       "accessed": "2026-12-03"

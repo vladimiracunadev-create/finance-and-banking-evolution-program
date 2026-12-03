@@ -69,6 +69,7 @@ Los cuatro primeros términos son la medida y sus parámetros; los cuatro siguie
 | `subaditividad` | Propiedad deseable: el riesgo del todo no supera la suma de las partes. |
 | `estrés` | Escenario extremo definido, no derivado de la distribución histórica. |
 | `Growth-at-Risk` | Cuantil bajo del crecimiento futuro condicionado al estado actual de la economía. |
+| `modelo de localización-escala` | Modelo en que una variable puede mover el centro y también la dispersión de la distribución futura. |
 
 ## 🧠 Modelo mental
 
@@ -239,6 +240,29 @@ de muestra. **Limitaciones:** pocos episodios de cola, cuantiles que pueden cruz
 existían en tiempo real. No es un requerimiento de capital.
 
 **Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
+
+### Deuda en riesgo · Tres colas: VaR, Growth-at-Risk y Debt-at-Risk
+
+Las tres medidas son cuantiles, pero miran variables y extremos distintos. En el **VaR** preocupa la pérdida grande de
+una cartera; en el **GaR**, la cola **inferior** del crecimiento; en el **DaR**, la cola **superior** de la deuda
+pública.
+
+```text
+Q_τ(y_(t+h) | x_t) = α_i + x'β + (δ_i + x'γ) × q(τ)
+
+β localización: desplaza toda la distribución
+γ escala: la ensancha o estrecha · q(τ) cuantil del error estandarizado
+```
+
+**Ejercicio resuelto.** Centro = 58, escala = 2, `q(0,50) = −0,1` y `q(0,95) = 2,1`: `P50 = 57,8` y `P95 = 62,2`. Si una
+tensión financiera sube el centro a 60 **y** la escala a 3, quedan 59,7 y **66,3**: la mediana sube 1,9 y la cola 4,1.
+
+**Interpretación:** cuando `γ` tiene el signo de `β`, el riesgo crece más arriba que en el centro. Los percentiles deben
+cumplir `P5 ≤ P25 ≤ P50 ≤ P75 ≤ P95`; estimarlos por separado puede cruzarlos, y la forma localización-escala con
+escala positiva lo evita. **Errores:** sumar VaR, GaR y DaR; leer un percentil 95 como «el peor caso». **Límite:** un
+cuantil no dice cuánto se pierde más allá de él.
+
+**Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
 
 ## 🧮 Ejemplo guiado
 
@@ -448,6 +472,7 @@ Los síntomas de la tabla describen pérdidas muy superiores a las modeladas. La
 4. ¿Por qué el escalamiento por la raíz del tiempo subestima el riesgo?
 5. ¿Qué aporta un escenario inverso que no aporta un escenario de estrés convencional?
 6. ¿En qué se parecen y en qué se diferencian el VaR de una cartera y el Growth-at-Risk?
+7. ¿Qué tiene que ocurrir para que una variable suba más el percentil 95 que la mediana?
 
 ## 📥 Entregable
 
@@ -458,6 +483,7 @@ Guarda en `portfolio/parte-11/clase-06/`:
 - la prueba retrospectiva con su clasificación y el análisis del agrupamiento;
 - el escenario de estrés y el escenario inverso con sus conclusiones.
 - el GaR condicional e incondicional del ejercicio E8 y la explicación de su diferencia.
+- los cinco percentiles de la deuda en dos estados financieros, con la variación de la mediana y de la cola.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -479,6 +505,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Hull, J. (2018). *Risk Management and Financial Institutions* (5.ª ed.). Wiley. Capítulos 12 a 14.
 - Adrian, T., Boyarchenko, N. y Giannone, D. (2019). *Vulnerable Growth*. American Economic Review. Definición de Growth-at-Risk mediante regresión cuantílica condicional. <https://doi.org/10.1257/aer.20161923>
 - Koenker, R. y Bassett, G. (1978). *Regression Quantiles*. Econometrica. Función de pérdida que define la regresión cuantílica. <https://doi.org/10.2307/1913643>
+- Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Regresión cuantílica de panel por localización-escala aplicada a la deuda. <https://doi.org/10.5089/9798229010122.001>
 - Verificación local: revisa el enfoque de riesgo de mercado (estandarizado o de modelos internos) y los requisitos de prueba retrospectiva de tu supervisor.
 
 <!-- gen:footer:start -->

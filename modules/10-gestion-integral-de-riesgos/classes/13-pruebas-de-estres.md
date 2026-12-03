@@ -70,6 +70,7 @@ Los tres primeros términos son los escenarios y su exigencia; los cinco siguien
 | `acción de gestión` | Respuesta del banco durante el escenario. Debe ser creíble. |
 | `prueba inversa` | Se parte del resultado intolerable y se busca qué lo produce. |
 | `interacción entre riesgos` | Que el efecto asociado a un riesgo dependa del nivel de otro; no es lo mismo que coincidir. |
+| `escenario determinista` | Trayectoria calculada con supuestos fijados por quien lo diseña; no trae probabilidad asociada. |
 
 ## 🧠 Modelo mental
 
@@ -292,6 +293,27 @@ python apps/macrofinancial_risk_lab/cli.py escenarios
 ```
 
 **Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
+
+### Deuda en riesgo · Escenario de deuda frente a cuantil de deuda
+
+Un **escenario** fija supuestos y calcula su consecuencia; un **cuantil** resume lo que el modelo considera probable
+según lo observado. No son intercambiables.
+
+| A 3 años, sintético | Base | Adverso | Severo |
+|---|---:|---:|---:|
+| Identidad contable (supuestos fijos) | 58,4 | 69,8 | 85,0 |
+| DaR (percentil 95 del panel) | 62,5 | 67,0 | 71,4 |
+
+**Ejercicio resuelto.** En el severo, la identidad supera al DaR en `85,0 − 71,4` = **13,6 puntos**. No hay
+contradicción: el escenario mantiene un déficit primario de 3 puntos y no deja que el gobierno corrija, mientras el
+panel aprendió de una historia en que el balance responde a la deuda.
+
+**Interpretación:** el comité debe preguntar qué reacción fiscal supone cada cifra. **Sensibilidad** a 5 años sobre el
+base: tasa de mercado +2 puntos añade 2,5 (4,4 si se refinancia el doble); crecimiento −2, 5,9; balance primario −1,
+4,9. **Errores:** asignar al escenario la probabilidad del percentil; mover un solo supuesto cuando se mueven juntos.
+**Límite:** la sensibilidad es mecánica y no incluye la respuesta de la economía.
+
+**Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
 
 ## 🧮 Ejemplo guiado
 
@@ -535,6 +557,7 @@ Los síntomas de la tabla describen pruebas de estrés que no informan. Las caus
 6. ¿Qué es un estrés inverso y por qué, con una provisión de 60, el banco sintético cruza o no el 50 % del mínimo según el supuesto sobre los activos ponderados?
 7. ¿Qué diferencia hay entre un escenario fiscal y un pronóstico y cómo se formula un estrés inverso sobre la tasa?
 8. ¿Por qué la pérdida esperada del sistema no cambia con la correlación y la cola sí?
+9. ¿Por qué una trayectoria de estrés puede quedar muy por encima del percentil 95 sin que haya un error?
 
 ## 📥 Entregable
 
@@ -547,6 +570,7 @@ Guarda en `portfolio/parte-11/clase-13/`:
 - el cálculo de los umbrales de provisión bajo las dos hipótesis de `APR`, con una frase sobre cuál usarías y por qué (caso Ueno, A2).
 - una tabla de tres escenarios fiscales con cobertura por empresa y umbral de estrés inverso (Ley 21.850, ejercicio A4).
 - la tabla de escenarios normal, adverso y extremo del laboratorio con tres frases de interpretación.
+- una tabla que separe escenario y cuantil, con la sensibilidad a tasa, crecimiento y balance primario.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -568,6 +592,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Hull, J. (2018). *Risk Management and Financial Institutions* (5.ª ed.). Wiley. Capítulo sobre pruebas de estrés.
 - Chari, A. y otros (2024). *Sovereign credit spreads, banking fragility, and global factors*. Journal of Financial Stability. Medida de pérdida conjunta del sistema bancario relacionada con el spread. <https://doi.org/10.1016/j.jfs.2024.101235>
 - Gray, D., Merton, R. y Bodie, Z. (2007). *New Framework for Measuring and Managing Macrofinancial Risk and Financial Stability*. NBER. Marco para propagar choques entre sectores mediante balances contingentes. <https://www.nber.org/papers/w13607>
+- Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Complemento entre distribuciones predictivas y análisis de escenarios. <https://doi.org/10.5089/9798229010122.001>
 - Verificación local: revisa el escenario supervisor vigente, su horizonte y las exigencias de autoevaluación de capital de tu jurisdicción.
 - Biblioteca del Congreso Nacional (2026). *Ley 21.850, para la reconstrucción nacional y el desarrollo económico y social* (publicada el 17 de octubre de 2026; vigencia escalonada hasta 2029). <https://www.bcn.cl/leychile/navegar?idNorma=1229250>. Fecha de verificación: 2026-11-05. Las instrucciones del SII que la ley ordena no se confirmaron como dictadas a esa fecha.
 

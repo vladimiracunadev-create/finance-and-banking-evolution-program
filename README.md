@@ -51,7 +51,7 @@
 
 > 🧭 **Estado del programa.** **Programa completo: las 5 etapas y sus 23 partes (356 clases) están construidas** — de la aritmética elemental al proyecto capstone de un banco digital con mercado tokenizado. Ninguna parte es un esqueleto.
 >
-> **Qué verifica una máquina y qué no**, para que sepas de qué te fías: la CI comprueba en cada `push` que las **356 clases** traigan sus 11 secciones obligatorias y ≥ 4 fuentes, que **todos los enlaces relativos** resuelvan, que ningún documento generado (`STATUS.md`, `SYLLABUS.md`, glosario, portal, manual) esté desfasado, y ejecuta **472 pruebas** sobre las 13 aplicaciones y las herramientas de mantenimiento en 3 sistemas × 3 versiones de Python. Lo que **no** verifica una máquina es la corrección conceptual del texto ni la vigencia de una norma citada: eso se apoya en la bibliografía y en la fecha de verificación que cada ficha normativa declara.
+> **Qué verifica una máquina y qué no**, para que sepas de qué te fías: la CI comprueba en cada `push` que las **356 clases** traigan sus 11 secciones obligatorias y ≥ 4 fuentes, que **todos los enlaces relativos** resuelvan, que ningún documento generado (`STATUS.md`, `SYLLABUS.md`, glosario, portal, manual) esté desfasado, y ejecuta **491 pruebas** sobre las 13 aplicaciones y las herramientas de mantenimiento en 3 sistemas × 3 versiones de Python. Lo que **no** verifica una máquina es la corrección conceptual del texto ni la vigencia de una norma citada: eso se apoya en la bibliografía y en la fecha de verificación que cada ficha normativa declara.
 
 ## 🎯 Qué es esto
 
@@ -77,7 +77,7 @@ No es una colección de apuntes ni de tablas sueltas. Cada clase es un archivo c
 
 | 📘 Clases | 📗 Fuentes citadas | 🧪 Laboratorios | 📝 Evaluaciones | 🎓 Proyectos | 📖 Términos |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **356** | <!-- gen:fuentes-citas:start -->**1 791**<!-- gen:fuentes-citas:end --> | **152** | **46** | **23** | **2 243** |
+| **356** | <!-- gen:fuentes-citas:start -->**1 797**<!-- gen:fuentes-citas:end --> | **152** | **46** | **23** | **2 249** |
 
 </div>
 
@@ -238,7 +238,7 @@ Leer el programa seguido no es solo comodidad — es la única forma de comproba
 
 | Documento | Qué contiene |
 |---|---|
-| 📖 **[Glosario maestro](docs/glosario-maestro.md)** | Los **2 243 conceptos** de las 356 clases, alfabéticos, con definición, dónde se estudian y —los 75 transversales— ejemplo y advertencia de uso |
+| 📖 **[Glosario maestro](docs/glosario-maestro.md)** | Los **2 249 conceptos** de las 356 clases, alfabéticos, con definición, dónde se estudian y —los 75 transversales— ejemplo y advertencia de uso |
 | 📗 **[Glosario general](docs/glosario.md)** | Los términos base del programa, agrupados por tema |
 | 📘 **[Glosario de finanzas digitales](docs/glosario-finanzas-digitales.md)** | Los términos de la Etapa 5, cada uno con su «qué NO significa» |
 | 🧮 **[Formulario](docs/formulas.md)** | Las fórmulas del programa, cada una con su trampa habitual |
@@ -259,7 +259,7 @@ Cada release publica su `SHA256SUMS.txt`. Detalle técnico en [mobile/](mobile/R
 
 ## 🧪 Laboratorios y aplicaciones ejecutables
 
-Además de las clases, el programa incluye **13 aplicaciones en Python** que se ejecutan con un comando y sostienen los **152 laboratorios** y los **23 proyectos integradores**. Las aplicaciones y las herramientas de mantenimiento están cubiertas por **472 pruebas** en CI.
+Además de las clases, el programa incluye **13 aplicaciones en Python** que se ejecutan con un comando y sostienen los **152 laboratorios** y los **23 proyectos integradores**. Las aplicaciones y las herramientas de mantenimiento están cubiertas por **491 pruebas** en CI.
 
 | Aplicación | Qué hace | Se usa en |
 |---|---|---|
@@ -270,7 +270,7 @@ Además de las clases, el programa incluye **13 aplicaciones en Python** que se 
 | 🌍 **`cross_border_payments_lab`** | Corresponsalía, ISO 20022, liquidez y enrutamiento de pagos | Parte 18 |
 | ⛓️ **`dlt_financial_lab`** | Consenso, bloques, Merkle, direcciones y contratos | Parte 19 |
 | 💵 **`digital_assets_risk_lab`** | Reservas, GAMECO, custodia, conciliación, trading, liquidez y contagio | Partes 20 y 21 |
-| 🌐 **`macrofinancial_risk_lab`** | Riesgo macrofinanciero: Merton, pérdida conjunta, Growth-at-Risk, panel con incertidumbre y escenarios sobre el Banco Austral | Partes 6, 8, 11 y 16 · [guía](docs/riesgo-macrofinanciero.md) |
+| 🌐 **`macrofinancial_risk_lab`** | Riesgo macrofinanciero: Merton, pérdida conjunta, Growth-at-Risk, Debt-at-Risk, panel con incertidumbre y escenarios sobre el Banco Austral | Partes 6, 8, 11 y 16 · [guía](docs/riesgo-macrofinanciero.md) |
 | 🚨 **`custody_crisis_lab`** | Crisis de custodia: respaldo antes y después, fondos congelados, retiros masivos, reposición, costos y plan de recuperación | Partes 11, 12, 20 y 23 · [guía](docs/crisis-financiera-digital.md) |
 | 🪙 **`tokenization_platform`** | Emisión, ciclo de vida, mercado secundario y DvP atómico | Parte 21 |
 | 💱 **`onchain_fx_lab`** | Formación de precio, PvP y creación de mercado automatizada | Parte 21 |
@@ -367,7 +367,7 @@ El repositorio no se publica a ciegas: cada `push` y cada PR pasan por integraci
 
 | ⚙️ Flujo | Qué cubre | Cuándo |
 |---|---|---|
-| 🧪 [ci.yml](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/.github/workflows/ci.yml) | Estructura, documentos generados, enlaces internos, `markdownlint` y 472 pruebas en 3 sistemas × 3 versiones de Python, más auditoría de los propios workflows | Cada cambio |
+| 🧪 [ci.yml](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/.github/workflows/ci.yml) | Estructura, documentos generados, enlaces internos, `markdownlint` y 491 pruebas en 3 sistemas × 3 versiones de Python, más auditoría de los propios workflows | Cada cambio |
 | 🔒 [security.yml](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/.github/workflows/security.yml) | `pip-audit`, `bandit` y escaneo de secretos sobre el historial | Cada cambio y cada lunes |
 | 🔍 [codeql.yml](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/.github/workflows/codeql.yml) | Análisis semántico del código Python | Cada cambio y cada jueves |
 | 🌐 [pages.yml](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/.github/workflows/pages.yml) | Genera y publica el portal, y verifica que responda | Al cambiar el contenido |
@@ -434,7 +434,7 @@ pytest -q && npx markdownlint-cli2 "**/*.md"
 
 - 📚 un currículo **secuencial y completo** de 356 clases, de la aritmética a la dirección bancaria;
 - 🧮 un curso con **cálculo real**: cada clase resuelve un caso numérico paso a paso y 13 aplicaciones ejecutables sostienen 152 laboratorios;
-- 📗 material con **bibliografía verificable**: <!-- gen:fuentes-obras:start -->**730** obras registradas<!-- gen:fuentes-obras:end -->, cada una con su localizador, y cada norma con su fecha de verificación;
+- 📗 material con **bibliografía verificable**: <!-- gen:fuentes-obras:start -->**731** obras registradas<!-- gen:fuentes-obras:end -->, cada una con su localizador, y cada norma con su fecha de verificación;
 - 🏦 un puente **cliente ↔ banco**: la misma clase sirve a quien lee su estado de cuenta y a quien decide ese cobro;
 - 🌐 material **abierto y offline-friendly** (manual PDF de más de 3 500 páginas + portal en Pages), en español.
 

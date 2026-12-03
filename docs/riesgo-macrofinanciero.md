@@ -239,6 +239,11 @@ escala. La pregunta del comité no es solo «cuál es la probabilidad de crisis�
 | Simultaneidad | Dos riesgos altos a la vez | Que uno multiplique al otro |
 | Interacción | El efecto de un factor depende del nivel de otro | Correlación entre ambos |
 | Riesgo de modelo | Pérdida por un modelo erróneo o mal usado | Solo errores de código |
+| Deuda en riesgo (DaR) | Percentil 95 condicionado de la deuda/PIB futura | Un máximo ni un umbral de impago |
+| Riesgo al alza de la deuda | Diferencia entre los percentiles 95 y 50 | El DaR |
+| Ajuste stock-flujo | Variación de la deuda que no explican déficit, tasa ni crecimiento | Un error de medición |
+| Localización y escala | Modelo en que una variable mueve el centro y la dispersión | Prueba de causalidad |
+| Deuda neta | Deuda bruta menos activos financieros computables | Que los activos sean líquidos |
 
 ## 12 · Fuentes
 
@@ -252,9 +257,123 @@ escala. La pregunta del comité no es solo «cuál es la probabilidad de crisis�
 - Pagan, A. (1984). *Econometric Issues in the Analysis of Regressions with Generated Regressors*. International Economic Review. <https://doi.org/10.2307/2648877>
 - Gray, D., Merton, R. y Bodie, Z. (2007). *New Framework for Measuring and Managing Macrofinancial Risk and Financial Stability*. NBER. <https://www.nber.org/papers/w13607>
 - Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. <https://www.bis.org/bcbs/publ/d425.htm>
+- Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. <https://doi.org/10.5089/9798229010122.001> · [ficha en el FMI](https://www.imf.org/en/publications/wp/issues/2025/05/05/debt-at-risk-566595)
+- Versión de conferencia de los mismos autores, usada para los localizadores de la sección 13: <https://www.ecb.europa.eu/press/conferences/shared/pdf/20260323_forecasting/Kisat_paper.pdf>
 - Verificación local: <https://www.cmfchile.cl> y <https://www.bcentral.cl/areas/politica-financiera>.
 
 Los DOI se contrastaron en Crossref y las páginas del BIS, NBER, CMF y Banco Central
 de Chile respondieron el 2026-12-03. El texto completo de cada obra no se releyó para
 esta guía. No se incorporó un documento propio del FMI o del Banco Mundial sobre
-estos métodos porque no se pudo abrir su página en esta revisión.
+los métodos de las secciones 1 a 10 porque no se pudo abrir su página en esa
+revisión. Para la sección 13 se leyeron la ficha del documento en el FMI y la versión
+de conferencia de sus autores; el PDF del FMI no se pudo descargar.
+
+## 13 · Deuda pública en riesgo (Debt-at-Risk)
+
+Las secciones anteriores preguntan qué tan mal le puede ir a la banca y al crecimiento.
+Falta la pregunta fiscal: **qué tan alta podría llegar a ser la deuda pública**. Esta
+sección amplía la anterior con el documento de Furceri, Giannone, Kisat, Lam y Li
+(2025), y conviene no confundirlo con la investigación de Mauricio Valenzuela: aquella
+estudia el **spread** de economías emergentes a partir de la fragilidad bancaria y del
+riesgo de cola del crecimiento; esta estudia la **distribución de la deuda**. Son
+autores, muestras, variables y métodos distintos.
+
+### 13.1 · De la contabilidad a la distribución
+
+La **deuda bruta** suma los pasivos; la **neta** resta activos financieros. El
+**déficit** es el flujo del año, la **sostenibilidad** es un juicio sobre la
+trayectoria y el **incumplimiento** es un hecho: no pagar. La razón deuda/PIB obedece
+una identidad:
+
+```text
+d_t = d_(t−1) (1 + i) / (1 + gn) − pb + sf        1 + gn = (1 + g)(1 + π)
+```
+
+Aquí `i` es la tasa nominal efectiva, `gn` el crecimiento nominal, `pb` el balance
+primario (positivo si hay superávit) y `sf` el **ajuste stock-flujo**: garantías
+ejecutadas, valoración en moneda extranjera, compra de activos. La identidad explica
+el pasado con exactitud, pero para mirar adelante necesita supuestos. Por eso se
+complementa con una distribución condicional.
+
+### 13.2 · Definiciones
+
+| Medida | Definición | No es |
+|---|---|---|
+| Proyección central | Percentil 50 de la deuda/PIB a `h` años | La meta del gobierno |
+| **DaR** | Percentil 95 de la deuda/PIB a `h` años, condicionado a hoy | Un máximo ni un umbral de impago |
+| Riesgo al alza | `P95 − P50` | El DaR |
+| Riesgo a la baja | `P50 − P5` | La probabilidad de que la deuda baje |
+
+### 13.3 · Método
+
+El documento usa regresión cuantílica de panel en forma de **localización y escala**,
+con efectos fijos por país:
+
+```text
+d_(i,t+h) = α_i + X'β + (δ_i + X'γ) ε            h = 1 … 5
+Q(τ) = (α_i + δ_i q(τ)) + X'β + X'γ q(τ)          τ = 0,05 0,25 0,50 0,75 0,95
+```
+
+`β` desplaza toda la distribución y `γ` la ensancha o estrecha de forma asimétrica.
+Se estima en tres pasos (Machado y Santos Silva, 2019): efectos fijos para la
+localización; efectos fijos sobre el residuo absoluto para la escala; y cuantiles del
+residuo estandarizado. Después el documento ajusta una t asimétrica a los cuantiles de
+**cada variable por separado** y combina las densidades con ponderadores que maximizan
+la precisión fuera de muestra. La deuda inicial acompaña a cada variable.
+
+### 13.4 · Lo que publicaron los autores
+
+Etiqueta **C** (asociaciones empíricas), no causales. Cifras leídas en la versión de
+conferencia que los autores presentaron en 2026 y que publica el BCE; no se
+reprodujeron ni se cotejaron línea a línea con el documento del FMI.
+
+| Resultado | Localizador |
+|---|---|
+| Panel anual 1980–2024 de 90 economías; deuda **bruta** del gobierno general sobre PIB | Sección 2 |
+| Percentiles 5, 25, 50, 75 y 95; horizontes de 1 a 5 años | Sección 3, ecuaciones 2 y 3 |
+| Ocho predictores: deuda inicial, estrés financiero, spread, incertidumbre, malestar social, balance primario, crecimiento e inflación | Nota 6 |
+| Condiciones financieras 1 desviación más estrechas: +3 puntos de PIB en el P95 a 3 años y +1,2 en el P5 | Introducción |
+| DaR global a 2027: 116,6 % del PIB, cerca de 20 puntos sobre la mediana de 97,5 | Sección 4.2 |
+| DaR a 3 años: 131,1 % en avanzadas y 95,8 % en emergentes y en desarrollo | Sección 4.2 |
+
+Tres precauciones acompañan esas cifras. La mediana se **recentra** en las
+proyecciones del *World Economic Outlook*, así que el nivel central no sale del
+modelo. Los autores declaran que no buscan efectos marginales ni causales. Y el
+resultado global es una agregación que ellos mismos presentan como aproximación,
+porque los cuantiles no se suman.
+
+### 13.5 · Lo que hace el laboratorio, y lo que no
+
+| Aspecto | Documento | Laboratorio |
+|---|---|---|
+| Datos | 90 economías reales | 10 países ficticios, 45 años (etiqueta **E**) |
+| Variables | Ocho, una a una | Deuda, condiciones y crecimiento, juntas |
+| Distribución | t asimétrica y densidades combinadas | Solo cinco cuantiles |
+| Validación | Ponderadores por precisión fuera de muestra | Origen móvil del P95 |
+| Inferencia | Errores agrupados | No se calcula |
+
+Los parámetros del panel se eligieron para que la tensión alargue la cola superior: ver
+ese resultado en el laboratorio **no es evidencia** de que ocurra en el mundo.
+
+### 13.6 · Cinco indicadores, cinco preguntas
+
+| Indicador | Variable | Cola o momento | Pregunta |
+|---|---|---|---|
+| JLoss | Pérdidas bancarias conjuntas | Superior | ¿Cuánto puede perder el sistema a la vez? |
+| GaR | Crecimiento futuro | Inferior | ¿Qué tan bajo puede ser? |
+| DaR | Deuda/PIB futura | Superior | ¿Qué tan alta puede llegar a ser? |
+| Spread soberano | Diferencial de rendimiento | Precio de hoy | ¿Cuánto cobra el mercado? |
+| Riesgo de refinanciamiento | Vencimientos y tasa | Calendario | ¿Podrá renovar y a qué costo? |
+
+Se pueden imaginar conexiones (menos crecimiento, más deuda, más spread, bancos con
+bonos más débiles), pero es una **hipótesis (B)**: ningún cálculo de este programa la
+demuestra, y las medidas no se suman.
+
+**Errores habituales:** llamar DaR a la brecha; comparar deuda bruta con neta; mezclar
+tasas reales y nominales; entrenar con datos posteriores al origen; asignar
+probabilidad a un escenario. **Límites:** crisis escasas, cambios de régimen, revisiones
+de datos y extrapolación hacia estados nunca observados.
+
+Consulta de las fuentes: 2026-12-03. El documento es obra de sus autores y conserva sus
+derechos; aquí se cita y se resume, sin redistribuirlo. Las opiniones son de los
+autores y no del FMI.

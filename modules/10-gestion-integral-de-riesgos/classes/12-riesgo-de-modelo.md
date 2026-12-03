@@ -70,6 +70,7 @@ Los tres primeros términos son el modelo y su control; los cinco siguientes, la
 | `sobreajuste` | El modelo aprendió el ruido de la muestra, no el patrón. |
 | `explicabilidad` | Capacidad de justificar una predicción individual. |
 | `regresor estimado` | Variable que proviene de otro modelo y arrastra un error que la segunda estimación no ve. |
+| `origen móvil` | Evaluación que repite el pronóstico en fechas sucesivas usando solo lo conocido en cada una. |
 
 ## 🧠 Modelo mental
 
@@ -247,6 +248,27 @@ cuantiles y horizontes e informar el favorable. **Límite:** con potencia baja, 
 El [caso de la investigación](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md) muestra cómo el valor p cambia según la inferencia.
 
 **Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
+
+### Deuda en riesgo · Validar un pronóstico de deuda sin mirar el futuro
+
+Un pronóstico a `h` años solo puede entrenarse con parejas cuyo resultado **ya se conocía** en la fecha del pronóstico.
+Es decir, desde el origen `T` entran los estados `t` con `t + h ≤ T`. Usar datos posteriores es **fuga de
+información** y mejora artificialmente el modelo.
+
+```text
+excedencia = pronósticos con deuda realizada > P95 / total
+pérdida cuantílica = ρ_τ(y − Q),  ρ_τ(u) = u × (τ − 1[u < 0])
+```
+
+**Ejercicio resuelto.** Con `τ = 0,95`, `Q = 62` y deuda realizada 65, la pérdida es `3 × 0,95` = **2,85**; si es 59,
+`−3 × (0,95 − 1)` = **0,15**. Quedarse corto cuesta 19 veces más que pasarse en la misma magnitud.
+
+En el panel sintético, a 3 años, el modelo con condiciones y crecimiento se excede en 6,7 % de 180 pronósticos y el que
+solo usa deuda inicial en 7,8 %, cuando se espera 5 %. **Interpretación:** el primero tiene menor pérdida, pero ventanas
+solapadas y un factor común hacen que las 180 no sean independientes. **Errores:** validar dentro de muestra;
+extrapolar a un estado nunca observado. **Límite:** superar esta prueba no valida el modelo del FMI ni datos reales.
+
+**Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
 
 ## 🧮 Ejemplo guiado
 
@@ -449,6 +471,7 @@ Los síntomas de la tabla describen modelos que fallaron en producción. Las cau
 4. ¿Qué es la fuga de información y por qué produce modelos excelentes que fallan?
 5. ¿Qué indica una tasa de anulación de cero?
 6. ¿Por qué cinco excedencias de un mismo episodio informan menos que cinco independientes?
+7. ¿Qué observaciones pueden entrar a un modelo a tres años con origen en el año 25?
 
 ## 📥 Entregable
 
@@ -459,6 +482,7 @@ Guarda en `portfolio/parte-11/clase-12/`:
 - el diagnóstico del tipo de deriva con su evidencia;
 - el documento de dominio de aplicación del modelo.
 - el backtest del ejercicio E11 y una regla escrita de qué se hace si se repite.
+- una validación de origen móvil con excedencias, pérdida cuantílica, un modelo de referencia y sus límites.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -480,6 +504,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Hastie, T., Tibshirani, R. y Friedman, J. (2009). *The Elements of Statistical Learning* (2.ª ed.). Springer. Sobreajuste y validación.
 - Pagan, A. (1984). *Econometric Issues in the Analysis of Regressions with Generated Regressors*. International Economic Review. Problema de inferencia cuando una variable explicativa fue estimada antes. <https://doi.org/10.2307/2648877>
 - Cameron, A., Gelbach, J. y Miller, D. (2008). *Bootstrap-Based Improvements for Inference with Clustered Errors*. Review of Economics and Statistics. Corrección de la inferencia cuando hay pocos grupos. <https://doi.org/10.1162/rest.90.3.414>
+- Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Predicción fuera de muestra para ponderar densidades y alcance de la validación. <https://doi.org/10.5089/9798229010122.001>
 - Verificación local: revisa las exigencias de validación independiente, revalidación y aprobación de modelos que aplica tu supervisor.
 
 <!-- gen:footer:start -->

@@ -120,6 +120,29 @@ def numero_de_parte(mod: Path) -> int:
     return int(mod.name.split("-")[0]) + 1
 
 
+# Guias transversales que las clases citan y que, sin este anexo, quedarian
+# fuera del manual impreso.
+ANEXOS = (
+    ("riesgo-macro", "docs/riesgo-macrofinanciero.md"),
+    ("riesgo-macro-ejercicios", "docs/ejercicios-riesgo-macrofinanciero.md"),
+    ("riesgo-macro-caso",
+     "case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md"),
+)
+
+
+def anexos() -> tuple[list[str], list[tuple[int, str, str]]]:
+    piezas = ['\n<h1 id="anexos" class="etapa">Anexos</h1>\n']
+    indice = [(1, "anexos", "Anexos")]
+    for ancla, ruta in ANEXOS:
+        cuerpo = limpiar((ROOT / ruta).read_text(encoding="utf-8"))
+        primera, _, resto = cuerpo.partition("\n")
+        titulo = primera.lstrip("# ").strip()
+        indice.append((2, ancla, titulo))
+        piezas.append(f'\n<h2 id="{ancla}" class="parte">{html.escape(titulo)}</h2>\n\n'
+                      + desangrar(resto.strip(), 1))
+    return piezas, indice
+
+
 def documento() -> tuple[str, list[tuple[int, str, str]]]:
     """Devuelve el Markdown maestro y el indice (nivel, ancla, titulo)."""
     piezas: list[str] = []
@@ -179,7 +202,8 @@ def documento() -> tuple[str, list[tuple[int, str, str]]]:
                     + desangrar(cuerpo, 2)
                 )
 
-    return "\n".join(piezas) + "\n", indice
+    extra, indice_extra = anexos()
+    return "\n".join(piezas + extra) + "\n", indice + indice_extra
 
 
 ESTILO = """

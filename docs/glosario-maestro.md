@@ -5,7 +5,7 @@
 
 **Todos los conceptos centrales del programa en un solo documento, con su definicion y la clase donde se estudian.**
 
-[![terminos](https://img.shields.io/badge/t%C3%A9rminos-2243-7c5cff?style=flat-square)](glosario-maestro.md)
+[![terminos](https://img.shields.io/badge/t%C3%A9rminos-2249-7c5cff?style=flat-square)](glosario-maestro.md)
 [![transversales](https://img.shields.io/badge/transversales-75%20con%20ejemplo-2e8b57?style=flat-square)](glosario-maestro.md)
 [![generado por](https://img.shields.io/badge/generado%20por-build__glossary.py-007c83?style=flat-square)](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/tools/build_glossary.py)
 
@@ -50,7 +50,7 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
 
-**2243 términos** de las 356 clases del programa. **75** son transversales y llevan entrada ampliada.
+**2249 términos** de las 356 clases del programa. **75** son transversales y llevan entrada ampliada.
 
 <h2 id="a">A</h2>
 
@@ -119,6 +119,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Registro de quién decidió y con qué información
 - **Dónde se estudia.** [23.18](../modules/22-proyecto-banco-digital-y-mercado-tokenizado/classes/18-defensa-ante-el-comite.md)
+
+### acta de comité
+
+- **Definición.** Registro de la decisión, su activador, el responsable y lo que la evidencia no permite concluir.
+- **Dónde se estudia.** [16.17](../modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md)
 
 ### activador
 
@@ -3298,6 +3303,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Falla que hace probable un error material no detectado.
 - **Dónde se estudia.** [12.15](../modules/11-regulacion-cumplimiento-y-auditoria/classes/15-auditoria-externa-y-control-interno.md)
 
+### Debt-at-Risk (DaR)
+
+- **Definición.** Percentil 95 de la deuda/PIB futura condicionado al estado actual; es un nivel, no una brecha.
+- **Dónde se estudia.** [6.9](../modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md)
+
 ### decimal
 
 - **Definición.** La misma cantidad en base 10: `0,75`. Es la forma en la que se calcula.
@@ -4569,6 +4579,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Combinación adversa plausible
 - **Dónde se estudia.** [23.15](../modules/22-proyecto-banco-digital-y-mercado-tokenizado/classes/15-escenario-de-tension-y-continuidad.md)
+
+### escenario determinista
+
+- **Definición.** Trayectoria calculada con supuestos fijados por quien lo diseña; no trae probabilidad asociada.
+- **Dónde se estudia.** [11.13](../modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md)
 
 ### escenario estandarizado
 
@@ -7090,6 +7105,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Sistema que genera texto a partir de un contexto.
 - **Dónde se estudia.** [14.6](../modules/13-fintech-datos-e-inteligencia-artificial/classes/06-inteligencia-artificial-en-banca.md)
 
+### modelo de localización-escala
+
+- **Definición.** Modelo en que una variable puede mover el centro y también la dispersión de la distribución futura.
+- **Dónde se estudia.** [11.6](../modules/10-gestion-integral-de-riesgos/classes/06-riesgo-de-mercado-y-valor-en-riesgo.md)
+
 ### modelo de negocio
 
 - **Definición.** Cómo un banco genera valor de forma sostenible.
@@ -7563,6 +7583,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Cómo se formó la riqueza total de la persona.
 - **Dónde se estudia.** [12.4](../modules/11-regulacion-cumplimiento-y-auditoria/classes/04-conozca-a-su-cliente.md)
+
+### origen móvil
+
+- **Definición.** Evaluación que repite el pronóstico en fechas sucesivas usando solo lo conocido en cada una.
+- **Dónde se estudia.** [11.12](../modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md)
 
 ### origen y aplicación
 
@@ -10094,6 +10119,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Coste de rehacer la operación si falla
 - **También.** Coste de rehacer la operación fallida
 - **Dónde se estudia.** [21.12](../modules/20-tokenizacion-fx-onchain-y-mercados-programables/classes/12-pago-contra-pago-y-riesgo-de-liquidacion.md) · [23.10](../modules/22-proyecto-banco-digital-y-mercado-tokenizado/classes/10-liquidacion-y-sus-modos-de-fallo.md)
+
+### riesgo de refinanciamiento
+
+- **Definición.** Riesgo de renovar la deuda que vence a un costo mayor o de no poder renovarla.
+- **Dónde se estudia.** [11.8](../modules/10-gestion-integral-de-riesgos/classes/08-riesgo-pais-y-de-contraparte.md)
 
 ### riesgo de repreciación
 

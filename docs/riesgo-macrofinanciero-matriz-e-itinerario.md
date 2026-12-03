@@ -74,3 +74,21 @@ país-trimestre.
 - La normativa vigente sobre exposiciones soberanas y colchones debe verificarse en la
   fuente antes de aplicarla.
 - La visualización es de texto, dentro del informe; no hay interfaz gráfica.
+
+## Ampliación: deuda en riesgo (Debt-at-Risk)
+
+| Ya existía | Faltaba | Clase | Cambio y motivo |
+|---|---|---|---|
+| Dinámica de deuda con tasas reales | Identidad nominal, bruta y neta, stock-flujo, DaR | 6·9 | Es la clase de política fiscal |
+| VaR y Growth-at-Risk | Cola superior y localización-escala | 11·6 | Es donde se enseñan los cuantiles |
+| Spread y riesgo país | Refinanciamiento y relación con DaR | 11·8 | Une precio de hoy y deuda futura |
+| Validación de cuantiles | Fuga temporal y origen móvil | 11·12 | Un pronóstico necesita prueba fuera de muestra |
+| Escenarios de estrés | Escenario frente a cuantil; sensibilidad | 11·13 | Evita asignar probabilidad a un escenario |
+| Crisis del Banco Austral | Del DaR a una decisión | 16·17 | Cierra con acta y límites |
+
+Se revisaron y **no** se tocaron: 8·4 (el spread ya se explica y el refinanciamiento
+queda en 11·8), 12·7 y 15·9 (el DaR no crea un requerimiento ni una función de gobierno
+nueva) y 16·15 (las cifras de capital del banco no cambian).
+
+Orden sugerido: 6·9, 11·6, 11·8, 11·13, 11·12 y 16·17. La evidencia de logro es el
+dictamen D8 de los [ejercicios](ejercicios-riesgo-macrofinanciero.md).

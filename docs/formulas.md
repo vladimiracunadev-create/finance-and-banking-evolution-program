@@ -214,6 +214,19 @@ tasa mínima = costo de fondos del plazo
 
 ---
 
+## 14 · Deuda pública y Debt-at-Risk
+
+| Concepto | Fórmula |
+|---|---|
+| Deuda sobre PIB | `d_t = d_(t−1) (1 + i) / (1 + gn) − pb + sf` |
+| Crecimiento nominal | `1 + gn = (1 + g)(1 + π)` |
+| Balance primario estabilizador | `d_(t−1) [(1 + i)/(1 + gn) − 1] + sf` |
+| Tasa efectiva con refinanciamiento | `i_t = i_(t−1) + s (i_mercado − i_(t−1))` |
+| Debt-at-Risk | `Q_0,95(d_(t+h) \| x_t)` |
+| Riesgo al alza | `Q_0,95 − Q_0,50` |
+
+Supuestos y límites: [guía, sección 13](riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk).
+
 ## ✅ Verificaciones que el programa exige siempre
 
 1. **Periodicidad** — la tasa y los flujos en la misma unidad de tiempo.

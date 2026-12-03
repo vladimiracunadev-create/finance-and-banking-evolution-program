@@ -1,6 +1,6 @@
 # Revalidación de fuentes
 
-Última ejecución de `scripts/refresh_sources.py`: **2026-09-22**.
+Última ejecución de `scripts/refresh_sources.py`: **2026-12-03**.
 
 Este informe lo escribe la capa de red y **no se comprueba en CI**. Un enlace
 que hoy responde puede no responder mañana, y esa es exactamente la razón de
@@ -50,7 +50,7 @@ mover la fecha sin haber comprobado la fuente sería justo lo que aquí se evita
 | [02-resumenes-firmas-y-arboles-de-merkle.md](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/02-resumenes-firmas-y-arboles-de-merkle.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
 | [03-claves-direcciones-y-gestion-criptografica.md](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/03-claves-direcciones-y-gestion-criptografica.md) | 5 | 5 | 2026-09-22 | ✅ revalidada |
 | [04-transacciones-bloques-nodos-y-estado.md](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/04-transacciones-bloques-nodos-y-estado.md) | 5 | 5 | 2026-09-22 | ✅ revalidada |
-| [05-mecanismos-de-consenso.md](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/05-mecanismos-de-consenso.md) | 5 | 3 | 2026-08-06 | ⚠️ 2 enlace(s) sin resolver |
+| [05-mecanismos-de-consenso.md](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/05-mecanismos-de-consenso.md) | 5 | 4 | 2026-08-06 | ⚠️ 1 enlace(s) sin resolver |
 | [06-finalidad-reorganizaciones-y-tolerancia-a-fallos.md](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/06-finalidad-reorganizaciones-y-tolerancia-a-fallos.md) | 5 | 5 | 2026-09-22 | ✅ revalidada |
 | [07-redes-publicas-privadas-y-autorizadas.md](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/07-redes-publicas-privadas-y-autorizadas.md) | 5 | 5 | 2026-09-22 | ✅ revalidada |
 | [08-contratos-inteligentes.md](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/08-contratos-inteligentes.md) | 5 | 5 | 2026-09-22 | ✅ revalidada |
@@ -94,7 +94,7 @@ mover la fecha sin haber comprobado la fuente sería justo lo que aquí se evita
 | [16-proyecto-mercado-primario-y-secundario.md](../modules/20-tokenizacion-fx-onchain-y-mercados-programables/classes/16-proyecto-mercado-primario-y-secundario.md) | 5 | 5 | 2026-09-22 | ✅ revalidada |
 | [01-el-perimetro-regulatorio.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/01-el-perimetro-regulatorio.md) | 5 | 5 | 2026-09-22 | ✅ revalidada |
 | [02-misma-actividad-mismo-riesgo.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/02-misma-actividad-mismo-riesgo.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
-| [03-calificacion-de-un-instrumento-digital.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/03-calificacion-de-un-instrumento-digital.md) | 6 | 5 | 2026-08-20 | ⚠️ 1 enlace(s) sin resolver |
+| [03-calificacion-de-un-instrumento-digital.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/03-calificacion-de-un-instrumento-digital.md) | 6 | 6 | 2026-08-20 | ✅ revalidada |
 | [04-autorizacion-registro-y-supervision.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/04-autorizacion-registro-y-supervision.md) | 5 | 5 | 2026-09-22 | ✅ revalidada |
 | [05-regimen-de-emisores.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/05-regimen-de-emisores.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
 | [06-proteccion-del-cliente-y-de-sus-fondos.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/06-proteccion-del-cliente-y-de-sus-fondos.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
@@ -102,12 +102,12 @@ mover la fecha sin haber comprobado la fuente sería justo lo que aquí se evita
 | [08-tratamiento-prudencial-de-las-exposiciones.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/08-tratamiento-prudencial-de-las-exposiciones.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
 | [09-custodia-y-segregacion-en-la-norma.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/09-custodia-y-segregacion-en-la-norma.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
 | [10-infraestructuras-de-mercado-y-su-regimen.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/10-infraestructuras-de-mercado-y-su-regimen.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
-| [11-conducta-de-mercado-e-integridad.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
+| [11-conducta-de-mercado-e-integridad.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md) | 6 | 6 | 2026-09-22 | ✅ revalidada |
 | [12-prevencion-de-lavado-y-financiamiento.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/12-prevencion-de-lavado-y-financiamiento.md) | 4 | 3 | 2026-08-06 | ⚠️ 1 enlace(s) sin resolver |
 | [13-proteccion-de-datos-y-economia-de-la-informacion.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/13-proteccion-de-datos-y-economia-de-la-informacion.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
 | [14-resiliencia-operativa-y-terceros-criticos.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/14-resiliencia-operativa-y-terceros-criticos.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
 | [15-estabilidad-financiera-y-vigilancia.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/15-estabilidad-financiera-y-vigilancia.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
-| [16-regulacion-comparada-chile-y-el-mundo.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/16-regulacion-comparada-chile-y-el-mundo.md) | 6 | 5 | 2026-08-20 | ⚠️ 1 enlace(s) sin resolver |
+| [16-regulacion-comparada-chile-y-el-mundo.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/16-regulacion-comparada-chile-y-el-mundo.md) | 6 | 6 | 2026-08-20 | ✅ revalidada |
 | [17-mica-perimetro-activos-y-participantes.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/17-mica-perimetro-activos-y-participantes.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
 | [18-mica-obligaciones-reservas-y-supervision.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/18-mica-obligaciones-reservas-y-supervision.md) | 4 | 4 | 2026-09-22 | ✅ revalidada |
 | [19-regimenes-europeos-conexos.md](../modules/21-regulacion-de-mercados-financieros-digitales/classes/19-regimenes-europeos-conexos.md) | 4 | 3 | 2026-08-12 | ⚠️ 1 enlace(s) sin resolver |
@@ -141,7 +141,9 @@ motivo, que es la única forma honesta de declarar un hueco.
 | Entrada | Estado HTTP | Localizador |
 |---|---:|---|
 | annual-report-on-exchange-arrangements-and-exchange-restrictions-2023 | 403 | `https://www.imf.org/` |
+| banco-central-inicia-el-procedimiento-de-resolucion-de-ueno-bank-2026 | 403 | `https://www.bcp.gov.py/web/institucional/w/banco-central-inicia-el-procedimiento-de-resolucion-de-ueno-bank` |
 | blockchain-and-distributed-ledger-technologies-vocabulario-y-marcos-de-refer | 403 | `https://www.iso.org/committee/6266604.html` |
+| bootstrap-based-improvements-for-inference-with-clustered-errors-2008 | 403 | `https://doi.org/10.1162/rest.90.3.414` |
 | business-model-and-message-definitions-for-account-and-payment-information | 403 | `https://www.iso20022.org/` |
 | camt-053-bank-to-customer-statement-guia-de-uso | 403 | `https://www.iso20022.org/` |
 | cbpr-usage-guidelines-para-pagos-transfronterizos | 403 | `https://www.swift.com/standards/iso-20022` |
@@ -156,22 +158,25 @@ motivo, que es la única forma honesta de declarar un hueco.
 | financial-sector-assessment-program-fsap | 403 | `https://www.imf.org/en/Publications/fsap` |
 | financing-smes-and-entrepreneurs-an-oecd-scoreboard-2023 | 403 | `https://www.oecd.org/industry/smes` |
 | fiscal-monitor-2024 | 403 | `https://www.imf.org/en/Publications/FM` |
+| from-financial-crash-to-debt-crisis-2011 | 403 | `https://doi.org/10.1257/aer.101.5.1676` |
 | g20-oecd-principles-of-corporate-governance-2023 | 403 | `https://www.oecd.org/corporate/principles-corporate-governance` |
 | global-financial-stability-report-2024 | 403 | `https://www.imf.org/` |
 | guidance-on-digital-identity | 403 | `https://www.fatf-gafi.org/` |
 | high-level-principles-on-financial-consumer-protection-2011 | 403 | `https://www.oecd.org/finance/financial-education` |
+| implications-of-the-barings-collapse-for-bank-supervisors-1995 | 403 | `https://www.rba.gov.au/publications/bulletin/1995/nov/1.html` |
+| informe-del-comite-especial-de-febrero-de-2008-2008 | 0 | `https://www.societegenerale.com/sites/default/files/pressrelase/comiteSpecialFevrier08.pdf` |
 | international-standards-on-combating-money-laundering-and-the-financing-of-t-2012 | 403 | `https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html` |
 | ley-bitcoin-y-sus-reformas | 0 | `https://www.asamblea.gob.sv/` |
 | message-definitions-and-catalogue | 403 | `https://www.iso20022.org/iso-20022-message-definitions` |
 | mutual-evaluations | 403 | `https://www.fatf-gafi.org/` |
-| norma-de-caracter-general-n-502-2024 | 0 | `https://cmfchile.cl/portal/normativa/624/w4-article-106882.html` |
 | oecd-privacy-framework-2013 | 403 | `https://www.oecd.org/digital/ieconomy/privacy-guidelines.htm` |
 | oecd-privacy-guidelines-2013 | 403 | `https://www.oecd.org/digital/privacy` |
+| on-the-pricing-of-corporate-debt-the-risk-structure-of-interest-rates-1974 | 403 | `https://doi.org/10.1111/j.1540-6261.1974.tb03058.x` |
 | pensions-at-a-glance-2023 | 403 | `https://www.oecd.org/pensions` |
-| practical-byzantine-fault-tolerance-1999 | 200 | `https://www.usenix.org/legacy/publications/library/proceedings/osdi99/full_papers/castro/castro_html/castro.html` |
 | recomendacion-16-y-activos-virtuales | 403 | `https://www.fatf-gafi.org/en/topics/virtual-assets.html` |
 | remittance-prices-worldwide | 403 | `https://remittanceprices.worldbank.org/` |
 | resolution-concerning-statistics-of-work-employment-and-labour-underutilizat-2013 | 403 | `https://ilostat.ilo.org/` |
 | the-byzantine-generals-problem-1982 | 403 | `https://dl.acm.org/doi/10.1145/357172.357176` |
 | the-fatf-recommendations-2012 | 403 | `https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html` |
 | the-making-of-good-supervision-learning-to-say-no-2010 | 403 | `https://www.imf.org/external/pubs/ft/spn/2010/spn1008.pdf` |
+| vulnerable-growth-2019 | 403 | `https://doi.org/10.1257/aer.20161923` |

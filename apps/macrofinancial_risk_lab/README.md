@@ -29,6 +29,18 @@ Escenarios normal, adverso y extremo:
 python apps/macrofinancial_risk_lab/cli.py escenarios
 ```
 
+Debt-at-Risk, escenarios de deuda, sensibilidad e informe para el comité:
+
+```bash
+python apps/macrofinancial_risk_lab/cli.py dar --salida dar.md
+```
+
+Identidad de la deuda con tus cifras:
+
+```bash
+python apps/macrofinancial_risk_lab/cli.py deuda --deuda 60 --tasa 6 --crecimiento 2 --inflacion 3 --primario 0.5
+```
+
 Panel con interacción:
 
 ```bash
@@ -46,13 +58,17 @@ python apps/macrofinancial_risk_lab/cli.py panel
 | `panel.py` | Efectos fijos y errores agrupados | Sin efectos de tiempo ni *wild bootstrap* |
 | `analisis.py` | Bootstrap en dos etapas y sensibilidad | Pocas repeticiones |
 | `escenarios.py` | Escenarios y canal soberano del Banco Austral | Duración lineal, activos ponderados constantes |
+| `deuda.py` | Identidad de la deuda y panel anual sintético | Sin moneda ni vencimientos |
+| `dar.py` | Cuantiles localización-escala, DaR, validación e informe | Sin t asimétrica ni intervalos |
 | `informe.py` | Informe con gráficos de texto | Sin interfaz gráfica |
 
 ## Pruebas
 
 ```bash
-python -m pytest tests/test_macrofinancial_risk_lab.py -q
+python -m pytest tests/test_macrofinancial_risk_lab.py tests/test_debt_at_risk.py -q
 ```
 
 Las pruebas `documenta_el_problema` fijan dos trampas: la pérdida esperada no ve la
 correlación, y una interacción no concluyente no se convierte en amplificación.
+
+Aprobar estas pruebas comprueba el programa, no valida el método de Debt-at-Risk.

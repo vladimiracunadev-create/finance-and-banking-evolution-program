@@ -34,6 +34,7 @@ esa ruta. Sus fichas están en `schemas/`, igual que las de los demás.
 | `synthetic/custody_crisis_balance_synthetic.csv` | 8 | [ficha](schemas/custody_crisis_balance_synthetic.md) | `custody_crisis_lab`, [crisis digital](../docs/crisis-financiera-digital.md) |
 | `synthetic/custody_crisis_scenarios_synthetic.csv` | 3 | [ficha](schemas/custody_crisis_scenarios_synthetic.md) | `custody_crisis_lab`, [crisis digital](../docs/crisis-financiera-digital.md) |
 | `synthetic/macrofinancial_panel_synthetic.csv` | 320 | [ficha](schemas/macrofinancial_panel_synthetic.md) | `macrofinancial_risk_lab`, [riesgo macrofinanciero](../docs/riesgo-macrofinanciero.md) |
+| `synthetic/public_debt_panel_synthetic.csv` | 450 | [ficha](schemas/public_debt_panel_synthetic.md) | `macrofinancial_risk_lab`, [deuda en riesgo](../docs/riesgo-macrofinanciero.md) |
 
 ## Reglas
 

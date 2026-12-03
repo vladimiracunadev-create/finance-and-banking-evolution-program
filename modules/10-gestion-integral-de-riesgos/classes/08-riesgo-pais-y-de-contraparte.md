@@ -71,6 +71,7 @@ Los dos primeros términos son las capas del riesgo país; los seis siguientes, 
 | `correlación adversa` | La exposición crece justo cuando la contraparte empeora. |
 | `alerta reputacional de contraparte (counterparty reputational alert)` | Señal pública, no verificada, que obliga a revisar el riesgo de una contraparte sin presumir su culpa. |
 | `concentración soberana` | Peso de la deuda de un Estado en el balance de un banco frente a su capital. |
+| `riesgo de refinanciamiento` | Riesgo de renovar la deuda que vence a un costo mayor o de no poder renovarla. |
 
 ## 🧠 Modelo mental
 
@@ -280,6 +281,26 @@ decide cuándo la pérdida llega al capital, pero no si existe pérdida económi
 
 **Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
+### Deuda en riesgo · Riesgo fiscal y de refinanciamiento: deuda en riesgo y spread
+
+El **spread** es un precio de mercado de hoy; el **DaR**, un nivel de deuda que podría observarse en uno a cinco años.
+El **riesgo de refinanciamiento** es el puente: la tasa nueva solo alcanza a la deuda que vence o se emite.
+
+```text
+i_t = i_(t−1) + s × (i_mercado − i_(t−1))        s fracción refinanciada en el año
+```
+
+**Ejercicio resuelto.** Tasa media 6 %, mercado 9 %, `s = 20 %`: la tasa efectiva es **6,6 %** el primer año y **7,08 %**
+el segundo. Con deuda de 60 y crecimiento nominal de 5,06 %, esos 0,6 puntos de tasa añaden cerca de **0,34 puntos** de
+PIB a la deuda del primer año.
+
+**Interpretación:** un plazo largo no elimina el golpe, lo reparte. Una tasa más alta puede elevar la deuda, y más
+deuda puede elevar el spread, pero la magnitud de cada paso es una hipótesis a estimar, no una cadena demostrada.
+**Errores:** aplicar el spread de hoy a todo el saldo; usar el DaR como probabilidad de incumplimiento. **Límite:** el
+cálculo ignora moneda, plazo y composición de los acreedores.
+
+**Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo calcula la exposición de una cartera de derivados con y sin compensación contractual. La reducción es grande, y comprobar que el acuerdo es oponible es lo que la hace real.
@@ -485,6 +506,7 @@ Los síntomas de la tabla describen pérdidas con contrapartes garantizadas. La 
 5. ¿Por qué una garantía puede dejar de serlo en un escenario de riesgo país?
 6. ¿Qué cambia en la pérdida esperada de una contraparte cuando aparece una alerta no verificada, y por qué eso no equivale a presumir culpa?
 7. ¿Por qué un bono soberano propio puede perder valor justo cuando el banco necesita venderlo?
+8. ¿Por qué un alza del spread no se traslada de inmediato al costo medio de la deuda?
 
 ## 📥 Entregable
 
@@ -496,6 +518,7 @@ Guarda en `portfolio/parte-11/clase-08/`:
 - la porción sujeta a riesgo de transferencia con su justificación.
 - el registro de una alerta reputacional con hecho, declaración y acción proporcional (caso NVIDIA).
 - el mapa de transmisión de un alza de spread en un banco sintético, con la cifra del canal de bonos.
+- la tasa efectiva de dos años bajo dos perfiles de vencimiento y su efecto en la deuda/PIB.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -517,6 +540,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Hull, J. (2018). *Risk Management and Financial Institutions* (5.ª ed.). Wiley. Capítulo sobre riesgo de contraparte.
 - Acharya, V., Drechsler, I. y Schnabl, P. (2014). *A Pyrrhic Victory? Bank Bailouts and Sovereign Credit Risk*. Journal of Finance. Mecanismo de transmisión del riesgo soberano a los balances bancarios. <https://doi.org/10.1111/jofi.12206>
 - Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. Tratamiento prudencial de las exposiciones soberanas como asunto en discusión. <https://www.bis.org/bcbs/publ/d425.htm>
+- Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Papel de los spreads y de la deuda inicial como predictores de la cola de la deuda. <https://doi.org/10.5089/9798229010122.001>
 - Verificación local: revisa el tratamiento de exposiciones soberanas, los límites por país y el reconocimiento de acuerdos de compensación en tu jurisdicción.
 
 <!-- gen:footer:start -->

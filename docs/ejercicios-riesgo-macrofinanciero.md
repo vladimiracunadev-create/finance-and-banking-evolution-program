@@ -125,3 +125,67 @@ falso, cambie una decisión.
 | Incertidumbre | No la menciona | Informa el intervalo | Compara métodos de inferencia |
 | Decisión | Genérica | Con activador y responsable | Con condición de reversión |
 | Límites | Ausentes | Enumerados | Dice cuáles cambiarían la decisión |
+
+## Deuda en riesgo: ejercicios de dificultad creciente
+
+Complemento de la [sección 13 de la guía](riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk).
+Cifras sintéticas. El orden importa: cada ejercicio usa el anterior.
+
+### D1 · Deuda sobre PIB
+
+Deuda bruta 720, activos financieros 180, PIB nominal 1 200. Bruta = **60 %**; neta =
+`(720 − 180) / 1 200` = **45 %**. Comparar la bruta de un país con la neta de otro es un
+error de definición.
+
+### D2 · Proyectar con la identidad
+
+`d = 60`, `i = 6 %`, `g = 2 %`, `π = 3 %`, `pb = 0,5`. `gn` = 5,06 %. Cierre **60,04**;
+superávit estabilizador **0,54**. Se reproduce con:
+
+```powershell
+python apps/macrofinancial_risk_lab/cli.py deuda --deuda 60 --tasa 6 --crecimiento 2 --inflacion 3 --primario 0.5
+```
+
+### D3 · Leer P50 y P95
+
+`P50 = 57,8` y `P95 = 62,5` a 3 años. Según el modelo, la mitad de la distribución
+queda bajo 57,8 y un 5 % sobre 62,5. No dice que la deuda vaya a ser 62,5.
+
+### D4 · Brecha
+
+`62,5 − 57,8` = **4,7** puntos de riesgo al alza. El DaR sigue siendo 62,5.
+
+### D5 · Contrastar escenarios financieros
+
+Severo: `P50 = 62,7` y `P95 = 71,4`. Frente al base, la mediana sube **4,9** y el DaR
+**8,9**; la brecha pasa de 4,7 a **8,7**. La distribución se desplaza y se ensancha.
+
+### D6 · Refinanciamiento
+
+Tasa media 6 %, mercado 9 %, se refinancia 20 % al año: **6,6 %** y **7,08 %**. Con deuda
+60 y `gn` de 5,06 %, el primer año añade `60 × 0,006 / 1,0506` = **0,34** puntos.
+
+### D7 · Balance bancario
+
+Spread +139 pb, bonos 60 000, duración 4: pérdida **3 336**; sobre activos ponderados
+342 107 son **0,98** puntos de capital. El supuesto de spread es externo al DaR.
+
+### D8 · Dictamen de comité
+
+Escribe una página con tres cifras, dos decisiones y lo que no se puede concluir.
+
+| Respuesta correcta | Inferencia injustificada |
+|---|---|
+| «Con este modelo, el percentil 95 a 3 años pasa de 62,5 a 71,4 en el estado severo» | «La deuda llegará a 71,4» |
+| «Revisaremos el límite soberano si el DaR supera el apetito aprobado» | «Sobre 71,4 el país no paga» |
+| «Spread y DaR empeoran en el mismo escenario supuesto» | «El DaR causa el spread» |
+| «La identidad severa supera al DaR porque supone que no hay corrección fiscal» | «El modelo cuantílico está mal» |
+
+## Rúbrica de deuda en riesgo
+
+| Criterio | Insuficiente | Competente | Destacado |
+|---|---|---|---|
+| Definiciones | Confunde DaR y brecha | Las distingue | Además separa bruta, neta, déficit e impago |
+| Cálculo | Mezcla tasas reales y nominales | Identidad correcta | Prueba sensibilidad y refinanciamiento |
+| Validación | No la menciona | Excedencias fuera de muestra | Explica la fuga de datos y la dependencia |
+| Inferencia | Causal o determinista | Condicional | Dice qué evidencia cambiaría la decisión |

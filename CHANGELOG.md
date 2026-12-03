@@ -26,6 +26,15 @@ versionado sigue [SemVer](https://semver.org/lang/es/).
 
 ### ✨ Añadido
 
+- **Deuda pública en riesgo (Debt-at-Risk)** integrada en 6 clases existentes (6·9,
+  11·6, 11·8, 11·12, 11·13 y 16·17): sección 13 de la
+  [guía](docs/riesgo-macrofinanciero.md), ejercicios D1 a D8 con rúbrica, módulos
+  `deuda.py` y `dar.py` del laboratorio (órdenes `dar` y `deuda`) y un panel anual
+  sintético. Basado en Furceri y otros (2025), IMF WP/25/86; sus cifras se leyeron en
+  la versión de conferencia de los autores y **no se reprodujeron**. El laboratorio no
+  replica su t asimétrica ni su combinación de densidades.
+- El manual completo (PDF, HTML y Markdown) incorpora como **anexos** la guía, los
+  ejercicios y el caso de riesgo macrofinanciero, que antes quedaban fuera.
 - **Fragilidad bancaria, riesgo de cola y riesgo soberano integrados en 12 clases
   existentes** (sin añadir ni renumerar clases):
   [guía](docs/riesgo-macrofinanciero.md),
