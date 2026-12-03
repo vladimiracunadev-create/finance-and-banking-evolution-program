@@ -72,6 +72,7 @@ Los dos primeros términos son las capas del riesgo país; los seis siguientes, 
 | `alerta reputacional de contraparte (counterparty reputational alert)` | Señal pública, no verificada, que obliga a revisar el riesgo de una contraparte sin presumir su culpa. |
 | `concentración soberana` | Peso de la deuda de un Estado en el balance de un banco frente a su capital. |
 | `riesgo de refinanciamiento` | Riesgo de renovar la deuda que vence a un costo mayor o de no poder renovarla. |
+| `deuda relativa` | Deuda de un país comparada con la mediana de un grupo de pares. |
 
 ## 🧠 Modelo mental
 
@@ -301,6 +302,27 @@ cálculo ignora moneda, plazo y composición de los acreedores.
 
 **Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
 
+### Refinanciamiento soberano · Cuatro años de spreads crecientes sobre 6 000 millones
+
+Los spreads de este ejemplo **se dan como hipótesis**; no salen de ningún modelo.
+
+| Año | Spread | Tasa nueva | Intereses | Si los intereses se financian |
+|---:|---:|---:|---:|---:|
+| 1 | 200 pb | 6 % | 360 | 360,0 |
+| 2 | 400 pb | 8 % | 480 | 508,8 |
+| 3 | 600 pb | 10 % | 600 | 686,9 |
+| 4 | 800 pb | 12 % | 720 | 906,7 |
+
+Pagando aparte, los intereses suman **2 160** y la deuda queda en 6 000. Financiándolos suman **2 462** y la deuda
+llega a **8 462**: se pagan intereses sobre intereses.
+
+**Y si el mercado compara.** Un documento de trabajo del FMI (2026) informa que, en más de 80 economías emergentes y en
+desarrollo, la deuda **relativa a países pares** explica los spreads mejor que la bruta sola: un 10 % más de deuda
+relativa se asocia con cerca de 3,8 % más de spread. Aquí se cita su resumen; es una asociación, no se reprodujo y no
+sirve para fijar los spreads del ejemplo.
+
+**Para seguir.** [Guía de refinanciamiento](../../../docs/riesgo-macrofinanciero.md#14--refinanciar-una-deuda-año-tras-año), [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md#refinanciamiento-soberano-ejercicios) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py refinanciar`). Todos los spreads y estados son supuestos, no predicciones.
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo calcula la exposición de una cartera de derivados con y sin compensación contractual. La reducción es grande, y comprobar que el acuerdo es oponible es lo que la hace real.
@@ -507,6 +529,7 @@ Los síntomas de la tabla describen pérdidas con contrapartes garantizadas. La 
 6. ¿Qué cambia en la pérdida esperada de una contraparte cuando aparece una alerta no verificada, y por qué eso no equivale a presumir culpa?
 7. ¿Por qué un bono soberano propio puede perder valor justo cuando el banco necesita venderlo?
 8. ¿Por qué un alza del spread no se traslada de inmediato al costo medio de la deuda?
+9. ¿Qué diferencia hay entre un spread supuesto, uno pronosticado y uno observado?
 
 ## 📥 Entregable
 
@@ -519,6 +542,7 @@ Guarda en `portfolio/parte-11/clase-08/`:
 - el registro de una alerta reputacional con hecho, declaración y acción proporcional (caso NVIDIA).
 - el mapa de transmisión de un alza de spread en un banco sintético, con la cifra del canal de bonos.
 - la tasa efectiva de dos años bajo dos perfiles de vencimiento y su efecto en la deuda/PIB.
+- la tabla de cuatro años con y sin intereses financiados, rotulada como escenario supuesto.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -541,6 +565,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Acharya, V., Drechsler, I. y Schnabl, P. (2014). *A Pyrrhic Victory? Bank Bailouts and Sovereign Credit Risk*. Journal of Finance. Mecanismo de transmisión del riesgo soberano a los balances bancarios. <https://doi.org/10.1111/jofi.12206>
 - Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. Tratamiento prudencial de las exposiciones soberanas como asunto en discusión. <https://www.bis.org/bcbs/publ/d425.htm>
 - Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Papel de los spreads y de la deuda inicial como predictores de la cola de la deuda. <https://doi.org/10.5089/9798229010122.001>
+- Avila-Yiptong, C., Hatcherian, G. e Islam, M. (2026). *Peer Pressure: How Relative Debt Drives Emerging Market Sovereign Spreads*. IMF Working Paper 2026/110. Asociación entre deuda relativa y spreads soberanos (leído el resumen). <https://ideas.repec.org/p/imf/imfwpa/2026-110.html>
 - Verificación local: revisa el tratamiento de exposiciones soberanas, los límites por país y el reconocimiento de acuerdos de compensación en tu jurisdicción.
 
 <!-- gen:footer:start -->

@@ -71,6 +71,7 @@ Los cuatro primeros términos son la estructura de crisis; los cuatro siguientes
 | `capacidad de respuesta` | Lo que existe antes, no lo que se improvisa. |
 | `activador previo` | Umbral acordado antes de la crisis, ligado a una acción y a un responsable. |
 | `acta de comité` | Registro de la decisión, su activador, el responsable y lo que la evidencia no permite concluir. |
+| `quita` | Parte del principal que el acreedor deja de cobrar en una reestructuración. |
 
 ## 🧠 Modelo mental
 
@@ -269,6 +270,24 @@ país no pagará porque el DaR subió»; sumar pérdidas de modelos distintos si
 ejercicio no calibra ningún país. Genera el informe con `cli.py dar --salida dar.md`.
 
 **Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
+
+### Refinanciamiento soberano · La mesa de crisis mira el calendario del soberano
+
+El Banco Austral ficticio tiene bonos del Estado. Además del spread, el comité pide el calendario: qué vence, qué se
+puede colocar y en qué año aparece un faltante.
+
+```powershell
+python apps/macrofinancial_risk_lab/cli.py refinanciar --spreads 200,400,600,800 --spread-maximo 500
+```
+
+**Ejercicio resuelto.** Con cierre sobre 500 puntos base, hay emisión completa dos años y en el tercero vencen 6 000
+sin comprador: **impago**. Con una reestructuración supuesta de 30 % de quita, 10 años y 5 %, la deuda del Estado baja a
+4 200 y los intereses a 210; para un tenedor, esa quita es una **pérdida de 30 %** del principal afectado.
+
+**Interpretación:** lo que alivia al emisor golpea al balance del banco. **Errores:** tratar el bono soberano como sin
+riesgo; planificar con el supuesto de que se renueva. **Límite:** la quita es arbitraria y no es un pronóstico.
+
+**Para seguir.** [Guía de refinanciamiento](../../../docs/riesgo-macrofinanciero.md#14--refinanciar-una-deuda-año-tras-año), [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md#refinanciamiento-soberano-ejercicios) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py refinanciar`). Todos los spreads y estados son supuestos, no predicciones.
 
 ## 🧮 Ejemplo guiado
 
@@ -576,6 +595,7 @@ Los síntomas de la tabla describen crisis agravadas por su gestión. Las causas
 6. En la simulación de resolución, ¿qué dato habría cambiado tu decisión como autoridad y por qué?
 7. ¿Qué se pierde si los activadores se definen cuando la crisis ya empezó?
 8. ¿Qué supuestos adicionales necesitas para pasar de un DaR a una pérdida en el capital del banco?
+9. ¿Qué activador pondrías antes del año en que aparece el faltante?
 
 ## 📥 Entregable
 
@@ -588,6 +608,7 @@ Guarda en `portfolio/parte-16/clase-17/`:
 - las decisiones de los tres turnos de la simulación de resolución, con supuestos e incertidumbres (caso Ueno).
 - la tabla de activadores aplicada a los tres escenarios y el mensaje al directorio sin pronósticos.
 - un dictamen de una página: tres cifras, dos decisiones con activador y una inferencia que el comité rechaza.
+- un plan del banco ante la quita, con activador, responsable y la pérdida sobre su cartera soberana.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -610,6 +631,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Adrian, T., Boyarchenko, N. y Giannone, D. (2019). *Vulnerable Growth*. American Economic Review. Cuantil de crecimiento como activador de revisión, no como predicción. <https://doi.org/10.1257/aer.20161923>
 - Reinhart, C. y Rogoff, K. (2011). *From Financial Crash to Debt Crisis*. American Economic Review. Encadenamiento histórico entre crisis bancaria y crisis de deuda. <https://doi.org/10.1257/aer.101.5.1676>
 - Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Uso de la deuda en riesgo como señal de alerta para la supervisión fiscal. <https://doi.org/10.5089/9798229010122.001>
+- International Monetary Fund (2022). *Staff Guidance Note on the Sovereign Risk and Debt Sustainability Framework for Market Access Countries*. Policy Paper 2022/039. Contexto de la reestructuración como escenario distinto del base. <https://doi.org/10.5089/9798400216862.007>
 - Verificación local: revisa las obligaciones de notificación al supervisor en situaciones de tensión y los plazos aplicables.
 
 <!-- gen:footer:start -->

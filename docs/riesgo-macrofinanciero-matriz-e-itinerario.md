@@ -92,3 +92,17 @@ nueva) y 16·15 (las cifras de capital del banco no cambian).
 
 Orden sugerido: 6·9, 11·6, 11·8, 11·13, 11·12 y 16·17. La evidencia de logro es el
 dictamen D8 de los [ejercicios](ejercicios-riesgo-macrofinanciero.md).
+
+## Ampliación: refinanciamiento soberano
+
+| Ya existía | Faltaba | Clase | Cambio |
+|---|---|---|---|
+| Identidad de la deuda | Necesidad bruta y pago de intereses | 6·9 | Flujo del año |
+| Valoración de bonos | Cupón antiguo frente a rendimiento nuevo | 8·4 | Cohortes de vencimiento |
+| Tasa efectiva agregada | Trayectoria de spreads e intereses financiados | 11·8 | Caso de 6 000 millones |
+| Validación de cuantiles | Pronóstico de spread frente a referencia ingenua | 11·12 | Sin fuga temporal |
+| Escenarios de deuda | Acceso, faltante y año inviable | 11·13 | Estrés de refinanciamiento |
+| Crisis del Banco Austral | Quita y pérdida del tenedor | 16·17 | Plan ante reestructuración |
+
+No se tocaron 11·6 (no hay una medida de cola nueva) ni 12·7 (no se afirma ningún
+requerimiento regulatorio).

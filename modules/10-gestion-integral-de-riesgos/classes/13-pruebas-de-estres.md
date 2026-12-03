@@ -71,6 +71,7 @@ Los tres primeros términos son los escenarios y su exigencia; los cinco siguien
 | `prueba inversa` | Se parte del resultado intolerable y se busca qué lo produce. |
 | `interacción entre riesgos` | Que el efecto asociado a un riesgo dependa del nivel de otro; no es lo mismo que coincidir. |
 | `escenario determinista` | Trayectoria calculada con supuestos fijados por quien lo diseña; no trae probabilidad asociada. |
+| `crisis de refinanciamiento` | Situación en que lo que vence no puede pagarse con caja ni con deuda nueva. |
 
 ## 🧠 Modelo mental
 
@@ -315,6 +316,28 @@ base: tasa de mercado +2 puntos añade 2,5 (4,4 si se refinancia el doble); crec
 
 **Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
 
+### Refinanciamiento soberano · Cuándo se deja de poder renovar
+
+El estrés de refinanciamiento pregunta en qué año queda un pago sin cubrir. El **acceso** (qué fracción compra el
+mercado) y el umbral de spread que lo cierra son supuestos del ejercicio.
+
+```text
+emisión colocada = emisión pedida × acceso          impago si faltante > 0
+```
+
+**Ejercicio resuelto.** Vencen 6 000, hay caja de 2 000 y el mercado compra el 70 % de los 4 000 pedidos: coloca 2 800,
+se pagan 4 800 y quedan **1 200** impagos en el año 1. La deuda es `6 000 − 4 800 + 2 800` = **4 000**. Con un cierre
+sobre 500 puntos base, el primer impago llega en el año 3.
+
+**Crecimiento negativo.** Con −10 % y la deuda quieta en 6 000, la razón del año 4 es **91,4 %** frente a 55,4 % con
++2 %. Si el PIB nominal llegara a cero, el laboratorio se detiene: la razón no está definida.
+
+**Interpretación:** la viabilidad depende de la caja y del acceso antes que del nivel de deuda. Una
+**reestructuración** es otro escenario, con quita y plazo explícitos, no una solución gratuita. **Errores:** suponer
+que siempre se renueva. **Límite:** no estima la probabilidad de cierre.
+
+**Para seguir.** [Guía de refinanciamiento](../../../docs/riesgo-macrofinanciero.md#14--refinanciar-una-deuda-año-tras-año), [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md#refinanciamiento-soberano-ejercicios) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py refinanciar`). Todos los spreads y estados son supuestos, no predicciones.
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo proyecta el capital de un banco bajo un escenario adverso. Conviene mirar las acciones de gestión supuestas: son las que más suelen inflar el resultado.
@@ -558,6 +581,7 @@ Los síntomas de la tabla describen pruebas de estrés que no informan. Las caus
 7. ¿Qué diferencia hay entre un escenario fiscal y un pronóstico y cómo se formula un estrés inverso sobre la tasa?
 8. ¿Por qué la pérdida esperada del sistema no cambia con la correlación y la cola sí?
 9. ¿Por qué una trayectoria de estrés puede quedar muy por encima del percentil 95 sin que haya un error?
+10. ¿Por qué un país con la misma deuda puede ser viable o no según su caja y el acceso al mercado?
 
 ## 📥 Entregable
 
@@ -571,6 +595,7 @@ Guarda en `portfolio/parte-11/clase-13/`:
 - una tabla de tres escenarios fiscales con cobertura por empresa y umbral de estrés inverso (Ley 21.850, ejercicio A4).
 - la tabla de escenarios normal, adverso y extremo del laboratorio con tres frases de interpretación.
 - una tabla que separe escenario y cuantil, con la sensibilidad a tasa, crecimiento y balance primario.
+- el año del primer impago bajo tres supuestos de acceso, con la regla de pago declarada.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -593,6 +618,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Chari, A. y otros (2024). *Sovereign credit spreads, banking fragility, and global factors*. Journal of Financial Stability. Medida de pérdida conjunta del sistema bancario relacionada con el spread. <https://doi.org/10.1016/j.jfs.2024.101235>
 - Gray, D., Merton, R. y Bodie, Z. (2007). *New Framework for Measuring and Managing Macrofinancial Risk and Financial Stability*. NBER. Marco para propagar choques entre sectores mediante balances contingentes. <https://www.nber.org/papers/w13607>
 - Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Complemento entre distribuciones predictivas y análisis de escenarios. <https://doi.org/10.5089/9798229010122.001>
+- International Monetary Fund (2022). *Staff Guidance Note on the Sovereign Risk and Debt Sustainability Framework for Market Access Countries*. Policy Paper 2022/039. Referencia sobre escenarios de estrés de liquidez soberana. <https://doi.org/10.5089/9798400216862.007>
 - Verificación local: revisa el escenario supervisor vigente, su horizonte y las exigencias de autoevaluación de capital de tu jurisdicción.
 - Biblioteca del Congreso Nacional (2026). *Ley 21.850, para la reconstrucción nacional y el desarrollo económico y social* (publicada el 17 de octubre de 2026; vigencia escalonada hasta 2029). <https://www.bcn.cl/leychile/navegar?idNorma=1229250>. Fecha de verificación: 2026-11-05. Las instrucciones del SII que la ley ordena no se confirmaron como dictadas a esa fecha.
 

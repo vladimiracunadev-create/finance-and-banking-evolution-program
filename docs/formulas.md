@@ -225,6 +225,9 @@ tasa mínima = costo de fondos del plazo
 | Debt-at-Risk | `Q_0,95(d_(t+h) \| x_t)` |
 | Riesgo al alza | `Q_0,95 − Q_0,50` |
 
+| Tasa de una emisión nueva | `referencia + spread_pb / 100` |
+| Necesidad bruta de financiamiento | `vencimientos + déficit + contingentes + intereses` |
+
 Supuestos y límites: [guía, sección 13](riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk).
 
 ## ✅ Verificaciones que el programa exige siempre

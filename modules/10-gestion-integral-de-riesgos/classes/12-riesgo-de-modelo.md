@@ -71,6 +71,7 @@ Los tres primeros términos son el modelo y su control; los cinco siguientes, la
 | `explicabilidad` | Capacidad de justificar una predicción individual. |
 | `regresor estimado` | Variable que proviene de otro modelo y arrastra un error que la segunda estimación no ve. |
 | `origen móvil` | Evaluación que repite el pronóstico en fechas sucesivas usando solo lo conocido en cada una. |
+| `referencia ingenua` | Pronóstico trivial que un modelo debe superar para justificar su uso. |
 
 ## 🧠 Modelo mental
 
@@ -269,6 +270,25 @@ solapadas y un factor común hacen que las 180 no sean independientes. **Errores
 extrapolar a un estado nunca observado. **Límite:** superar esta prueba no valida el modelo del FMI ni datos reales.
 
 **Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
+
+### Refinanciamiento soberano · Pronosticar un spread y compararlo con no hacer nada
+
+Un modelo de spread solo merece usarse si supera, fuera de muestra, una referencia ingenua como «el spread no cambia».
+En el origen `T` solo entran variables conocidas en `T`: nunca la deuda ni el crecimiento futuros.
+
+```text
+spread_(t+1) = a_i + b' x_t        error medio absoluto = promedio de |real − pronóstico|
+```
+
+**Ejercicio resuelto.** Sobre el panel sintético trimestral, 128 pronósticos: el modelo yerra **38,6** puntos base y
+la referencia **45,7**. La mejora es de 7,1 puntos.
+
+**Interpretación:** el panel se generó con relaciones conocidas y mucho ruido sin memoria, lo que perjudica a la
+referencia; la mejora **no** dice nada de países reales. No existe en este programa un spread calibrado. **Errores:**
+llamar predicción a un supuesto; ajustar y evaluar con los mismos datos. **Límite:** sin intervalos ni cambios de
+régimen.
+
+**Para seguir.** [Guía de refinanciamiento](../../../docs/riesgo-macrofinanciero.md#14--refinanciar-una-deuda-año-tras-año), [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md#refinanciamiento-soberano-ejercicios) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py refinanciar`). Todos los spreads y estados son supuestos, no predicciones.
 
 ## 🧮 Ejemplo guiado
 
@@ -472,6 +492,7 @@ Los síntomas de la tabla describen modelos que fallaron en producción. Las cau
 5. ¿Qué indica una tasa de anulación de cero?
 6. ¿Por qué cinco excedencias de un mismo episodio informan menos que cinco independientes?
 7. ¿Qué observaciones pueden entrar a un modelo a tres años con origen en el año 25?
+8. ¿Qué variable invalidaría la evaluación si entrara con su valor futuro?
 
 ## 📥 Entregable
 
@@ -483,6 +504,7 @@ Guarda en `portfolio/parte-11/clase-12/`:
 - el documento de dominio de aplicación del modelo.
 - el backtest del ejercicio E11 y una regla escrita de qué se hace si se repite.
 - una validación de origen móvil con excedencias, pérdida cuantílica, un modelo de referencia y sus límites.
+- el error del modelo y de la referencia, y por qué no autoriza a pronosticar un país real.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -505,6 +527,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Pagan, A. (1984). *Econometric Issues in the Analysis of Regressions with Generated Regressors*. International Economic Review. Problema de inferencia cuando una variable explicativa fue estimada antes. <https://doi.org/10.2307/2648877>
 - Cameron, A., Gelbach, J. y Miller, D. (2008). *Bootstrap-Based Improvements for Inference with Clustered Errors*. Review of Economics and Statistics. Corrección de la inferencia cuando hay pocos grupos. <https://doi.org/10.1162/rest.90.3.414>
 - Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Predicción fuera de muestra para ponderar densidades y alcance de la validación. <https://doi.org/10.5089/9798229010122.001>
+- Avila-Yiptong, C., Hatcherian, G. e Islam, M. (2026). *Peer Pressure: How Relative Debt Drives Emerging Market Sovereign Spreads*. IMF Working Paper 2026/110. Ejemplo de variable candidata, la deuda relativa (leído el resumen). <https://ideas.repec.org/p/imf/imfwpa/2026-110.html>
 - Verificación local: revisa las exigencias de validación independiente, revalidación y aprobación de modelos que aplica tu supervisor.
 
 <!-- gen:footer:start -->

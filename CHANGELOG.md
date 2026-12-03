@@ -26,6 +26,10 @@ versionado sigue [SemVer](https://semver.org/lang/es/).
 
 ### ✨ Añadido
 
+- **Refinanciamiento soberano año tras año**: motor por instrumentos
+  (`refinanciamiento.py`, órdenes `refinanciar` y `spread`), sección 14 de la guía,
+  ejercicios R1 a R8 y ampliación de 6 clases existentes. Spreads, acceso y quita son
+  supuestos; no hay ningún spread calibrado.
 - **Deuda pública en riesgo (Debt-at-Risk)** integrada en 6 clases existentes (6·9,
   11·6, 11·8, 11·12, 11·13 y 16·17): sección 13 de la
   [guía](docs/riesgo-macrofinanciero.md), ejercicios D1 a D8 con rúbrica, módulos

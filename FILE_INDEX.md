@@ -5,7 +5,7 @@
 
 **Todo el texto versionado del repositorio, en un listado plano y ordenado.**
 
-[![archivos](https://img.shields.io/badge/archivos-1015-7c5cff?style=flat-square)](FILE_INDEX.md)
+[![archivos](https://img.shields.io/badge/archivos-1018-7c5cff?style=flat-square)](FILE_INDEX.md)
 [![generado por](https://img.shields.io/badge/generado%20por-build__file__index.py-007c83?style=flat-square)](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/tools/build_file_index.py)
 [![se edita](https://img.shields.io/badge/se%20edita-nunca%20a%20mano-8b0000?style=flat-square)](MANIFEST.md)
 
@@ -134,6 +134,8 @@
 - `apps/macrofinancial_risk_lab/informe.py`
 - `apps/macrofinancial_risk_lab/merton.py`
 - `apps/macrofinancial_risk_lab/panel.py`
+- `apps/macrofinancial_risk_lab/refinanciamiento.py`
+- `apps/macrofinancial_risk_lab/spread.py`
 - `apps/onchain_fx_lab/README.md`
 - `apps/onchain_fx_lab/__init__.py`
 - `apps/onchain_fx_lab/amm.py`
@@ -1009,6 +1011,7 @@
 - `tests/test_open_finance_sandbox.py`
 - `tests/test_openbank.py`
 - `tests/test_openbank_crisis.py`
+- `tests/test_refinanciamiento_soberano.py`
 - `tests/test_regulatory_perimeter_engine.py`
 - `tests/test_riesgo_macrofinanciero_ejercicios.py`
 - `tests/test_scoring.py`

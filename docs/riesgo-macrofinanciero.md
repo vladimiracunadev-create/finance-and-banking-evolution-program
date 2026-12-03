@@ -259,6 +259,8 @@ escala. La pregunta del comité no es solo «cuál es la probabilidad de crisis�
 - Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. <https://www.bis.org/bcbs/publ/d425.htm>
 - Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. <https://doi.org/10.5089/9798229010122.001> · [ficha en el FMI](https://www.imf.org/en/publications/wp/issues/2025/05/05/debt-at-risk-566595)
 - Versión de conferencia de los mismos autores, usada para los localizadores de la sección 13: <https://www.ecb.europa.eu/press/conferences/shared/pdf/20260323_forecasting/Kisat_paper.pdf>
+- International Monetary Fund (2022). *Staff Guidance Note on the Sovereign Risk and Debt Sustainability Framework for Market Access Countries*. Policy Paper 2022/039. <https://doi.org/10.5089/9798400216862.007>
+- Avila-Yiptong, C., Hatcherian, G. e Islam, M. (2026). *Peer Pressure: How Relative Debt Drives Emerging Market Sovereign Spreads*. IMF Working Paper 2026/110. <https://ideas.repec.org/p/imf/imfwpa/2026-110.html>
 - Verificación local: <https://www.cmfchile.cl> y <https://www.bcentral.cl/areas/politica-financiera>.
 
 Los DOI se contrastaron en Crossref y las páginas del BIS, NBER, CMF y Banco Central
@@ -377,3 +379,97 @@ de datos y extrapolación hacia estados nunca observados.
 Consulta de las fuentes: 2026-12-03. El documento es obra de sus autores y conserva sus
 derechos; aquí se cita y se resume, sin redistribuirlo. Las opiniones son de los
 autores y no del FMI.
+
+## 14 · Refinanciar una deuda año tras año
+
+La sección 13 describe cuánta deuda podría haber. Esta responde algo más inmediato:
+**cuando vence, quién la compra, a qué tasa y con qué se pagan los intereses**. El
+motor de [`refinanciamiento.py`](../apps/macrofinancial_risk_lab/refinanciamiento.py)
+es contabilidad sobre supuestos; no pronostica.
+
+### 14.1 · Tres rótulos que no se mezclan
+
+| Rótulo | Qué es | En este programa |
+|---|---|---|
+| Escenario supuesto | Spreads, acceso y crecimiento que fija quien simula | Todo el motor |
+| Resultado contable | Intereses, deuda y caja que se siguen de esos supuestos | Todas las tablas |
+| Predicción calibrada | Modelo estimado y validado con datos reales | **No existe** |
+
+Hay además un pronóstico **educativo** del spread sobre el panel sintético
+(`cli.py spread`): regresión con efectos fijos del trimestre siguiente sobre spread,
+deuda, deuda relativa a la mediana, balance fiscal, condiciones financieras,
+fragilidad y riesgo global conocidos hoy. En 128 pronósticos de origen móvil yerra
+38,6 puntos base frente a 45,7 de «no cambia». Faltan datos reales, de uso legal y
+suficientes, para vencimientos, servicio de la deuda, reservas y moneda; por eso no
+se calibra nada. El riesgo de cola no entra porque en este panel es una función
+lineal exacta de las condiciones financieras.
+
+### 14.2 · Reglas del año
+
+1. Al inicio vence el principal. Con caja y emisión nueva se paga, en orden:
+   principal, pasivo contingente y déficit primario.
+2. La emisión nueva paga `referencia + spread` desde ese año. Los cupones antiguos no
+   cambian, salvo en instrumentos de tasa variable.
+3. Al cierre se pagan intereses según el modo: `aparte` (otra fuente de ingresos),
+   `caja`, `emision` (deuda nueva) o `capitalizar` (solo si se pide).
+4. Nada impagado desaparece: el principal queda en **mora** y devenga su cupón; el
+   gasto y los intereses impagos quedan como **atraso**, sin interés. Ambos son
+   exigibles el año siguiente.
+5. Tras un impago el mercado se cierra hasta una reestructuración explícita.
+
+```text
+deuda final = deuda inicial − quita − principal pagado + emisión
+              + intereses capitalizados + gasto impago
+```
+
+El principal renovado entra como emisión y sale como pago: se cuenta una sola vez.
+
+### 14.3 · El caso de los 6 000 millones
+
+Referencia 4 %, spreads **supuestos** de 200, 400, 600 y 800 puntos base,
+vencimiento total cada año, sin déficit y con intereses pagados aparte.
+
+| Año | Tasa | Intereses | Deuda | Intereses si se financian | Deuda en ese caso |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 6 % | 360 | 6 000 | 360,0 | 6 360 |
+| 2 | 8 % | 480 | 6 000 | 508,8 | 6 869 |
+| 3 | 10 % | 600 | 6 000 | 686,9 | 7 556 |
+| 4 | 12 % | 720 | 6 000 | 906,7 | 8 462 |
+
+Variaciones sobre el mismo caso, a cuatro años (PIB supuesto de 10 000):
+
+| Supuesto | Intereses | Deuda final | Deuda/PIB | Primer faltante |
+|---|---:|---:|---:|---|
+| Referencia, crecimiento +2 % | 2 160 | 6 000 | 55,4 % | ninguno |
+| Crecimiento −10 % | 2 160 | 6 000 | 91,4 % | ninguno |
+| Vence 20 % al año | 1 440 | 6 000 | 55,4 % | ninguno |
+| Mercado cerrado | 960 | 6 000 | 55,4 % | año 1 |
+| Cierra sobre 500 pb | 1 800 | 6 000 | 55,4 % | año 3 |
+| Déficit primario de 300 | 2 460 | 7 200 | 66,5 % | ninguno |
+
+Los intereses del mercado cerrado son bajos porque no se emite a la tasa nueva: una
+cifra menor puede acompañar a la peor situación. Por eso se lee junto al faltante.
+
+### 14.4 · Retroalimentación
+
+El circuito es: estado al cierre → spread del año siguiente → costo → deuda → nuevo
+estado. La opción `--pb-por-deuda` y `--pb-por-contraccion` suma spread usando solo
+el cierre anterior. Sus coeficientes los elige quien simula: **programar el circuito
+no demuestra que exista** ni mide su fuerza (hipótesis, B).
+
+### 14.5 · Cómo ejecutarlo
+
+```powershell
+python apps/macrofinancial_risk_lab/cli.py refinanciar --deuda 6000 --pib 10000 --referencia 4 --spreads 200,400,600,800
+```
+
+```powershell
+python apps/macrofinancial_risk_lab/cli.py refinanciar --unidad usd --deuda 6000000000 --pib 10000000000 --intereses emision --salida informe.md
+```
+
+### 14.6 · Límites
+
+Paso anual; solo dólares estadounidenses (otra moneda se rechaza); sin curva de
+plazos ni intereses penales; acceso y quita arbitrarios; sin efecto del impago sobre
+el PIB. Del marco del FMI (2022) y del documento de 2026 se verificó la referencia
+bibliográfica y, en el segundo, el resumen; no se leyeron completos ni se implementan.

@@ -71,6 +71,7 @@ Los tres primeros términos son la postura fiscal y su medición; los cuatro sig
 | `sostenibilidad de la deuda` | Condición bajo la cual la deuda sobre PIB no crece indefinidamente. |
 | `vínculo banca-soberano` | Transmisión en dos direcciones entre la salud de los bancos y la de las finanzas públicas. |
 | `Debt-at-Risk (DaR)` | Percentil 95 de la deuda/PIB futura condicionado al estado actual; es un nivel, no una brecha. |
+| `necesidad bruta de financiamiento` | Todo lo que hay que pagar en el período: vencimientos, déficit, contingentes e intereses. |
 
 ## 🧠 Modelo mental
 
@@ -257,6 +258,26 @@ sabe hoy. Si el percentil 50 es 57,8 y el 95 es 62,5, el DaR es **62,5** y el **
 
 **Para seguir.** [Guía de deuda en riesgo](../../../docs/riesgo-macrofinanciero.md#13--deuda-pública-en-riesgo-debt-at-risk), [ejercicios resueltos](../../../docs/ejercicios-riesgo-macrofinanciero.md#deuda-en-riesgo-ejercicios-de-dificultad-creciente) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py dar`). Los números del laboratorio son sintéticos: no son resultados del FMI.
 
+### Refinanciamiento soberano · Quién paga los intereses y qué pasa si no se renueva
+
+Que la deuda venza no significa que desaparezca: se paga con recursos propios o se **renueva** emitiendo deuda nueva.
+La identidad de la deuda resume el año; el calendario de vencimientos dice si habrá dinero el día del pago.
+
+```text
+necesidad bruta = vencimientos + déficit primario + contingentes + intereses
+faltante = lo exigible − caja − emisión colocada
+```
+
+**Ejercicio resuelto.** Deuda 6 000 (millones de US$) que vence completa cada año, referencia 4 % y spread supuesto de
+200 puntos base: la tasa es 6 %, los intereses **360** y la necesidad bruta **6 360**. Si los intereses se pagan
+aparte, la deuda sigue en 6 000. Si se financian con deuda nueva, cierra en **6 360**.
+
+**Interpretación:** una deuda estable puede exigir colocar su saldo entero cada año. **Errores:** contar el principal
+renovado como deuda adicional; olvidar con qué se pagan los intereses. **Límite:** el paso anual no ve una falta de
+caja de pocas semanas.
+
+**Para seguir.** [Guía de refinanciamiento](../../../docs/riesgo-macrofinanciero.md#14--refinanciar-una-deuda-año-tras-año), [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md#refinanciamiento-soberano-ejercicios) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py refinanciar`). Todos los spreads y estados son supuestos, no predicciones.
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo estima el efecto de un paquete fiscal sobre el producto y sobre las tasas. Conviene seguir las dos direcciones: el efecto neto sobre un banco depende de cuál domine.
@@ -390,6 +411,7 @@ Los síntomas de la tabla describen juicios equivocados sobre la política fisca
 5. Un paquete fiscal expansivo: nombra dos efectos positivos y dos negativos para un banco.
 6. ¿Por qué una crisis bancaria puede subir la deuda pública sin que cambie el presupuesto ordinario?
 7. Si el DaR es 62,5 y el percentil 50 es 57,8, ¿cuál es el riesgo al alza y por qué no es el DaR?
+8. ¿Por qué la deuda puede no crecer y aun así el Estado necesitar colocar todo su saldo cada año?
 
 ## 📥 Entregable
 
@@ -401,6 +423,7 @@ Guarda en `portfolio/parte-06/clase-09/`:
 - la evaluación línea por línea del efecto sobre un banco.
 - la dinámica de deuda con y sin apoyo a la banca, con sus supuestos.
 - una proyección de deuda con su ajuste stock-flujo, y la distinción escrita entre déficit, deuda, sostenibilidad e impago.
+- el flujo de un año con vencimientos, intereses, déficit y emisión, sin contar dos veces el principal.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -422,6 +445,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Bank for International Settlements (2023). *Annual Economic Report*, capítulo sobre política fiscal y estabilidad financiera.
 - Reinhart, C. y Rogoff, K. (2011). *From Financial Crash to Debt Crisis*. American Economic Review. Evidencia histórica sobre el aumento de la deuda tras crisis bancarias. <https://doi.org/10.1257/aer.101.5.1676>
 - Furceri, D., Giannone, D., Kisat, F., Lam, W. R. y Li, H. (2025). *Debt-at-Risk*. IMF Working Paper WP/25/86. Definición de DaR y de riesgo al alza; identidad de la deuda. <https://doi.org/10.5089/9798229010122.001>
+- International Monetary Fund (2022). *Staff Guidance Note on the Sovereign Risk and Debt Sustainability Framework for Market Access Countries*. Policy Paper 2022/039. Marco de referencia sobre necesidades brutas de financiamiento y riesgo soberano. <https://doi.org/10.5089/9798400216862.007>
 - Verificación local: descarga el informe de finanzas públicas de tu país, su balance estructural y la trayectoria proyectada de deuda sobre PIB.
 
 <!-- gen:footer:start -->

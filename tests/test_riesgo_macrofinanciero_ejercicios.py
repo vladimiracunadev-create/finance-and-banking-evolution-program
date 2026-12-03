@@ -63,3 +63,13 @@ def test_deuda_en_riesgo():
     assert 85.0 - 71.4 == pytest.approx(13.6)
     assert (3 * 0.95, -3 * (0.95 - 1)) == pytest.approx((2.85, 0.15))
     assert (58 - 0.1 * 2, 58 + 2.1 * 2, 60 + 2.1 * 3) == pytest.approx((57.8, 62.2, 66.3))
+
+
+def test_refinanciamiento():
+    assert 4 + 400 / 100 == 8
+    assert 6000 * 0.08 == 480
+    assert 1200 * 0.06 + 4800 * 0.04 == pytest.approx(264)
+    assert (6360 * 0.08, 6360 * 1.08) == pytest.approx((508.8, 6868.8))
+    assert 4000 - 4000 * 0.7 == pytest.approx(1200)
+    assert 6000 / 9000 == pytest.approx(0.667, abs=1e-3)
+    assert 6000 * 0.30 == pytest.approx(1800)

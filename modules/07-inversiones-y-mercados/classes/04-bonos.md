@@ -70,6 +70,7 @@ Los tres primeros términos son la estructura del instrumento; los cuatro siguie
 | `diferencial de crédito (spread)` | Rendimiento adicional sobre un bono soberano de igual plazo. Compensa el riesgo de crédito. |
 | `clasificación de riesgo` | Opinión sobre la capacidad de pago del emisor. No es recomendación de compra. |
 | `spread soberano` | Diferencial de rendimiento de la deuda de un Estado frente a una referencia comparable. |
+| `cohorte de vencimiento` | Parte de la deuda que vence en un mismo año y se renueva a la tasa de ese momento. |
 
 ## 🧠 Modelo mental
 
@@ -251,6 +252,24 @@ series, que este repositorio no redistribuye.
 
 **Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
+### Refinanciamiento soberano · El cupón antiguo y el rendimiento de hoy
+
+El **cupón** es contractual: no cambia porque el mercado se asuste. El **rendimiento exigido** a una emisión nueva es
+`referencia + spread` de hoy. Cien puntos base son un punto porcentual.
+
+```text
+tasa nueva (%) = referencia (%) + spread (pb) / 100
+```
+
+**Ejercicio resuelto.** Deuda 6 000 con cupón de 4 %, de la que vence el 20 % al año. En el primer año se emiten 1 200
+al 6 % y quedan 4 800 al 4 %: intereses `72 + 192` = **264**, no 360. Con el 100 % venciendo, serían 360.
+
+**Interpretación:** el plazo reparte en el tiempo el golpe del spread. Un instrumento de **tasa variable** sí cambia su
+cupón con la referencia. **Errores:** aplicar el spread de hoy a toda la deuda; confundir precio de mercado de un bono
+antiguo con su costo para el emisor. **Límite:** una sola moneda y sin curva de plazos.
+
+**Para seguir.** [Guía de refinanciamiento](../../../docs/riesgo-macrofinanciero.md#14--refinanciar-una-deuda-año-tras-año), [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md#refinanciamiento-soberano-ejercicios) y [laboratorio](../../../apps/macrofinancial_risk_lab/README.md) (`cli.py refinanciar`). Todos los spreads y estados son supuestos, no predicciones.
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo valora un bono y calcula su rendimiento al vencimiento. Conviene comprobar el signo de la relación precio-tasa: si el precio sube cuando la tasa sube, hay un error.
@@ -403,6 +422,7 @@ Los síntomas de la tabla describen pérdidas inesperadas en renta fija. La caus
 4. ¿Por qué una opción de rescate perjudica al tenedor?
 5. ¿Cuándo el riesgo de tasa de un bono no se materializa?
 6. ¿Qué mezcla un spread además de la probabilidad de incumplimiento?
+7. Si el spread se duplica hoy, ¿qué intereses cambian este año y cuáles no?
 
 ## 📥 Entregable
 
@@ -413,6 +433,7 @@ Guarda en `portfolio/parte-08/clase-04/`:
 - la descomposición del spread de tres bonos reales contra su pérdida esperada;
 - la comparación de rendimiento al vencimiento y al rescate con su decisión.
 - el cálculo de la probabilidad implícita y de la pérdida de valor de una cartera ante un alza de spread.
+- el costo del primer año con vencimientos de 20 % y de 100 %, explicando la diferencia.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -434,6 +455,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Bank for International Settlements. *BIS Quarterly Review*. Evolución de spreads de crédito por segmento. <https://www.bis.org/publications/qr>
 - Chari, A. y otros (2024). *Sovereign credit spreads, banking fragility, and global factors*. Journal of Financial Stability. Uso de spreads soberanos como variable explicada en economías emergentes. <https://doi.org/10.1016/j.jfs.2024.101235>
 - Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. Discusión sobre la exposición de los bancos a deuda de su propio soberano. <https://www.bis.org/bcbs/publ/d425.htm>
+- International Monetary Fund (2022). *Staff Guidance Note on the Sovereign Risk and Debt Sustainability Framework for Market Access Countries*. Policy Paper 2022/039. Referencia sobre estructura de vencimientos como fuente de riesgo. <https://doi.org/10.5089/9798400216862.007>
 - Verificación local: usa las emisiones inscritas en el registro del supervisor de valores de tu país y la curva soberana publicada por el banco central.
 
 <!-- gen:footer:start -->

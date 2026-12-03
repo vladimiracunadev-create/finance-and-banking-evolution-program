@@ -189,3 +189,48 @@ Escribe una página con tres cifras, dos decisiones y lo que no se puede conclui
 | Cálculo | Mezcla tasas reales y nominales | Identidad correcta | Prueba sensibilidad y refinanciamiento |
 | Validación | No la menciona | Excedencias fuera de muestra | Explica la fuga de datos y la dependencia |
 | Inferencia | Causal o determinista | Condicional | Dice qué evidencia cambiaría la decisión |
+
+## Refinanciamiento soberano: ejercicios
+
+Complemento de la [sección 14 de la guía](riesgo-macrofinanciero.md#14--refinanciar-una-deuda-año-tras-año).
+Los spreads son supuestos.
+
+### R1 · Tasa nueva
+
+Referencia 4 %, spread 400 puntos base: `4 + 400 / 100` = **8 %**.
+
+### R2 · Intereses de renovar todo
+
+`6 000 × 8 %` = **480**.
+
+### R3 · Vencimiento parcial
+
+Vence 20 %, cupón antiguo 4 %, tasa nueva 6 %: `1 200 × 6 % + 4 800 × 4 %` = **264**.
+
+### R4 · Financiar intereses
+
+Año 2 con 6 360 al 8 %: **508,8**; deuda **6 868,8**.
+
+### R5 · Faltante
+
+Vencen 6 000, caja 2 000, acceso 70 %: emisión 2 800, faltante **1 200**.
+
+### R6 · Caída del PIB
+
+PIB 10 000, deuda 6 000, crecimiento −10 % y sin inflación: `6 000 / 9 000` = **66,7 %**
+el primer año.
+
+### R7 · Quita
+
+30 % sobre 6 000: **1 800** menos para el emisor y pérdida equivalente para los tenedores.
+
+### R8 · Comité
+
+Responde: qué spread se usó y de dónde sale, en qué año deja de ser viable y qué
+supuesto cambiaría la respuesta.
+
+| Respuesta correcta | Inferencia injustificada |
+|---|---|
+| «Con spreads supuestos de hasta 800 pb los intereses suman 2 160» | «El país pagará 800 pb» |
+| «Con cierre sobre 500 pb el faltante aparece en el año 3» | «El mercado cierra en 500 pb» |
+| «Sin faltante en el horizonte» | «La deuda es sostenible» |

@@ -5,7 +5,7 @@
 
 **Todos los conceptos centrales del programa en un solo documento, con su definicion y la clase donde se estudian.**
 
-[![terminos](https://img.shields.io/badge/t%C3%A9rminos-2249-7c5cff?style=flat-square)](glosario-maestro.md)
+[![terminos](https://img.shields.io/badge/t%C3%A9rminos-2254-7c5cff?style=flat-square)](glosario-maestro.md)
 [![transversales](https://img.shields.io/badge/transversales-75%20con%20ejemplo-2e8b57?style=flat-square)](glosario-maestro.md)
 [![generado por](https://img.shields.io/badge/generado%20por-build__glossary.py-007c83?style=flat-square)](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/tools/build_glossary.py)
 
@@ -50,7 +50,7 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
 
-**2249 términos** de las 356 clases del programa. **75** son transversales y llevan entrada ampliada.
+**2254 términos** de las 356 clases del programa. **75** son transversales y llevan entrada ampliada.
 
 <h2 id="a">A</h2>
 
@@ -1958,6 +1958,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **A considerar.** Un escenario incoherente produce cifras precisas sobre una situacion imposible. La narrativa va antes que las variables, no despues.
 - **Dónde se estudia.** [7.13](../modules/06-matematica-financiera-avanzada/classes/13-escenarios-y-simulacion.md) · [11.13](../modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md) · [16.15](../modules/15-proyecto-banco-virtual/classes/15-prueba-de-estres-del-banco.md)
 
+### cohorte de vencimiento
+
+- **Definición.** Parte de la deuda que vence en un mismo año y se renueva a la tasa de ese momento.
+- **Dónde se estudia.** [8.4](../modules/07-inversiones-y-mercados/classes/04-bonos.md)
+
 ### coincidencia
 
 - **Definición.** Resultado del cribado que requiere análisis. Puede ser falsa.
@@ -2983,6 +2988,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Pérdida o caída del ingreso. Es la más común y la que más rápido consume el fondo.
 - **Dónde se estudia.** [2.13](../modules/01-finanzas-personales/classes/13-plan-ante-una-crisis-financiera.md)
 
+### crisis de refinanciamiento
+
+- **Definición.** Situación en que lo que vence no puede pagarse con caja ni con deuda nueva.
+- **Dónde se estudia.** [11.13](../modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md)
+
 ### criterio de aceptación ⭐
 
 - **Definición.** Condición que un entregable debe cumplir.
@@ -3828,6 +3838,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Financia un activo que genera ingreso o aprecia por sobre el costo del crédito.
 - **Dónde se estudia.** [2.8](../modules/01-finanzas-personales/classes/08-deuda-buena-deuda-mala-y-costo-total.md)
+
+### deuda relativa
+
+- **Definición.** Deuda de un país comparada con la mediana de un grupo de pares.
+- **Dónde se estudia.** [11.8](../modules/10-gestion-integral-de-riesgos/classes/08-riesgo-pais-y-de-contraparte.md)
 
 ### deuda técnica
 
@@ -7275,6 +7290,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 <h2 id="n">N</h2>
 
+### necesidad bruta de financiamiento
+
+- **Definición.** Todo lo que hay que pagar en el período: vencimientos, déficit, contingentes e intereses.
+- **Dónde se estudia.** [6.9](../modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md)
+
 ### necesidad de financiamiento
 
 - **Definición.** Diferencia entre la necesidad operativa y el fondo de maniobra.
@@ -9088,9 +9108,10 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Condonación de parte del capital o de intereses. Poco frecuente y solo en situaciones deterioradas.
 - **También.** Condonación de capital o intereses. Reconoce pérdida definitiva.
 - **También.** Condonación de parte del capital.
+- **También.** Parte del principal que el acreedor deja de cobrar en una reestructuración.
 - **Ejemplo.** El acreedor condona el 30 % del capital a cambio de cobrar el resto en un plazo cierto.
 - **A considerar.** Solo conviene si el valor presente de lo que se cobra supera al de la liquidacion. Es un calculo, no una concesion.
-- **Dónde se estudia.** [4.11](../modules/03-seguridad-y-consumo-financiero/classes/11-renegociacion-responsable.md) · [9.15](../modules/08-analisis-y-gestion-de-credito/classes/15-cobranza-y-reestructuracion.md) · [13.13](../modules/12-finanzas-corporativas-y-banca-empresarial/classes/13-reestructuracion-e-insolvencia.md)
+- **Dónde se estudia.** [4.11](../modules/03-seguridad-y-consumo-financiero/classes/11-renegociacion-responsable.md) · [9.15](../modules/08-analisis-y-gestion-de-credito/classes/15-cobranza-y-reestructuracion.md) · [13.13](../modules/12-finanzas-corporativas-y-banca-empresarial/classes/13-reestructuracion-e-insolvencia.md) · [16.17](../modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md)
 
 <h2 id="r">R</h2>
 
@@ -9319,6 +9340,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Identificador único que acompaña al pago en toda la cadena
 - **Dónde se estudia.** [18.6](../modules/17-pagos-transfronterizos-remesas-y-liquidacion/classes/06-swift-cbpr-e-iso-20022.md)
+
+### referencia ingenua
+
+- **Definición.** Pronóstico trivial que un modelo debe superar para justificar su uso.
+- **Dónde se estudia.** [11.12](../modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md)
 
 ### refinanciamiento
 

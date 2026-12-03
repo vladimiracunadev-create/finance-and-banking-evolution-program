@@ -41,6 +41,13 @@ Identidad de la deuda con tus cifras:
 python apps/macrofinancial_risk_lab/cli.py deuda --deuda 60 --tasa 6 --crecimiento 2 --inflacion 3 --primario 0.5
 ```
 
+Refinanciamiento anual por instrumentos y pronóstico sintético del spread:
+
+```bash
+python apps/macrofinancial_risk_lab/cli.py refinanciar --spreads 200,400,600,800
+python apps/macrofinancial_risk_lab/cli.py spread
+```
+
 Panel con interacción:
 
 ```bash
@@ -60,12 +67,14 @@ python apps/macrofinancial_risk_lab/cli.py panel
 | `escenarios.py` | Escenarios y canal soberano del Banco Austral | Duración lineal, activos ponderados constantes |
 | `deuda.py` | Identidad de la deuda y panel anual sintético | Sin moneda ni vencimientos |
 | `dar.py` | Cuantiles localización-escala, DaR, validación e informe | Sin t asimétrica ni intervalos |
+| `refinanciamiento.py` | Motor anual por instrumentos, impago y reestructuración | Solo USD, paso anual |
+| `spread.py` | Pronóstico del spread con origen móvil | Sintético, sin calibrar |
 | `informe.py` | Informe con gráficos de texto | Sin interfaz gráfica |
 
 ## Pruebas
 
 ```bash
-python -m pytest tests/test_macrofinancial_risk_lab.py tests/test_debt_at_risk.py -q
+python -m pytest tests/test_macrofinancial_risk_lab.py tests/test_debt_at_risk.py tests/test_refinanciamiento_soberano.py -q
 ```
 
 Las pruebas `documenta_el_problema` fijan dos trampas: la pérdida esperada no ve la

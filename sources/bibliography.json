@@ -2376,9 +2376,10 @@
         "modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://www.justice.gov/jm/criminal-resource-manual-1122-introduction-economic-espionage-act",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "cross-border-retail-payments-2018",
@@ -2650,9 +2651,10 @@
         "modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://doi.org/10.5089/9798229010122.001",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "debt-collection-rule-regulation-f",
@@ -9892,6 +9894,29 @@
       "http_status": 200
     },
     {
+      "id": "peer-pressure-how-relative-debt-drives-emerging-market-sovereign-spreads-2026",
+      "type": "standard",
+      "authors": [
+        "Avila-Yiptong, C.",
+        "Hatcherian, G.",
+        "Islam, M."
+      ],
+      "title": "Peer Pressure: How Relative Debt Drives Emerging Market Sovereign Spreads",
+      "published": "2026",
+      "publisher": "IMF Working Paper 2026/110",
+      "authority": "Fondo Monetario Internacional (FMI)",
+      "amendable": false,
+      "cited_url": "https://ideas.repec.org/p/imf/imfwpa/2026-110.html",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/08-riesgo-pais-y-de-contraparte.md",
+        "modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md"
+      ],
+      "status": "verificada",
+      "locator": "https://ideas.repec.org/p/imf/imfwpa/2026-110.html",
+      "http_status": 200,
+      "accessed": "2026-12-03"
+    },
+    {
       "id": "pensar-rapido-pensar-despacio-2011",
       "type": "book",
       "authors": [
@@ -12938,6 +12963,29 @@
       "locator": "https://www.bis.org/publ/work905.htm",
       "accessed": "2026-08-19",
       "http_status": 200
+    },
+    {
+      "id": "staff-guidance-note-on-the-sovereign-risk-and-debt-sustainability-framework-2022",
+      "type": "standard",
+      "authors": [
+        "International Monetary Fund"
+      ],
+      "title": "Staff Guidance Note on the Sovereign Risk and Debt Sustainability Framework for Market Access Countries",
+      "published": "2022",
+      "publisher": "Policy Paper 2022/039",
+      "authority": "Fondo Monetario Internacional (FMI)",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.5089/9798400216862.007",
+      "used_in": [
+        "modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md",
+        "modules/07-inversiones-y-mercados/classes/04-bonos.md",
+        "modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md",
+        "modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md"
+      ],
+      "status": "verificada",
+      "locator": "https://doi.org/10.5089/9798400216862.007",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "standard-definitions-for-techniques-of-supply-chain-finance-2016",
