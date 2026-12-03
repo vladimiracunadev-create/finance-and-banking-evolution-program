@@ -5,7 +5,7 @@
 
 **Todo el texto versionado del repositorio, en un listado plano y ordenado.**
 
-[![archivos](https://img.shields.io/badge/archivos-990-7c5cff?style=flat-square)](FILE_INDEX.md)
+[![archivos](https://img.shields.io/badge/archivos-1010-7c5cff?style=flat-square)](FILE_INDEX.md)
 [![generado por](https://img.shields.io/badge/generado%20por-build__file__index.py-007c83?style=flat-square)](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/tools/build_file_index.py)
 [![se edita](https://img.shields.io/badge/se%20edita-nunca%20a%20mano-8b0000?style=flat-square)](MANIFEST.md)
 
@@ -120,6 +120,18 @@
 - `apps/financial_calculators/calculators.py`
 - `apps/financial_calculators/cli.py`
 - `apps/financial_calculators/financial_model.py`
+- `apps/macrofinancial_risk_lab/README.md`
+- `apps/macrofinancial_risk_lab/__init__.py`
+- `apps/macrofinancial_risk_lab/algebra.py`
+- `apps/macrofinancial_risk_lab/analisis.py`
+- `apps/macrofinancial_risk_lab/cli.py`
+- `apps/macrofinancial_risk_lab/conjunta.py`
+- `apps/macrofinancial_risk_lab/cuantiles.py`
+- `apps/macrofinancial_risk_lab/datos.py`
+- `apps/macrofinancial_risk_lab/escenarios.py`
+- `apps/macrofinancial_risk_lab/informe.py`
+- `apps/macrofinancial_risk_lab/merton.py`
+- `apps/macrofinancial_risk_lab/panel.py`
 - `apps/onchain_fx_lab/README.md`
 - `apps/onchain_fx_lab/__init__.py`
 - `apps/onchain_fx_lab/amm.py`
@@ -196,6 +208,7 @@
 - `case-studies/open-finance/api-caida.md`
 - `case-studies/open-finance/consentimiento-invalido.md`
 - `case-studies/remittances/remesa-costosa.md`
+- `case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md`
 - `case-studies/stablecoins/corrida-de-reembolsos.md`
 - `case-studies/stablecoins/perdida-de-paridad.md`
 - `case-studies/stablecoins/terra-ust-luna.md`
@@ -214,6 +227,7 @@
 - `datasets/schemas/custody_positions_synthetic.md`
 - `datasets/schemas/custody_trading_synthetic.md`
 - `datasets/schemas/loan_applications_synthetic.md`
+- `datasets/schemas/macrofinancial_panel_synthetic.md`
 - `datasets/schemas/open_finance_consents.md`
 - `datasets/schemas/personal_budget_synthetic.md`
 - `datasets/schemas/remittance_corridors.md`
@@ -225,6 +239,7 @@
 - `datasets/synthetic/custody_ledger_synthetic.csv`
 - `datasets/synthetic/custody_positions_synthetic.csv`
 - `datasets/synthetic/custody_trading_synthetic.csv`
+- `datasets/synthetic/macrofinancial_panel_synthetic.csv`
 - `datasets/synthetic/open_finance_consents.csv`
 - `datasets/synthetic/remittance_corridors.csv`
 - `datasets/synthetic/sanctions_screening_alerts.csv`
@@ -243,6 +258,7 @@
 - `docs/ejercicios-crisis-financiera-digital.md`
 - `docs/ejercicios-inteligencia-economica.md`
 - `docs/ejercicios-ley-21850.md`
+- `docs/ejercicios-riesgo-macrofinanciero.md`
 - `docs/ejercicios-ueno-bank.md`
 - `docs/espionaje-economico-e-inteligencia-financiera.md`
 - `docs/etapa-5-finanzas-digitales.md`
@@ -272,6 +288,8 @@
 - `docs/mapa-tokenizacion.md`
 - `docs/metodologia-verificacion-regulatoria.md`
 - `docs/referencias-oficiales-digitales.md`
+- `docs/riesgo-macrofinanciero-matriz-e-itinerario.md`
+- `docs/riesgo-macrofinanciero.md`
 - `docs/ruta-aprendizaje.md`
 - `docs/ueno-bank-matriz-e-itinerario.md`
 - `localizations/TEMPLATE.md`
@@ -981,11 +999,13 @@
 - `tests/test_dlt_financial_lab.py`
 - `tests/test_inteligencia_economica_ejercicios.py`
 - `tests/test_ley_21850_ejercicios.py`
+- `tests/test_macrofinancial_risk_lab.py`
 - `tests/test_onchain_fx_lab.py`
 - `tests/test_open_finance_sandbox.py`
 - `tests/test_openbank.py`
 - `tests/test_openbank_crisis.py`
 - `tests/test_regulatory_perimeter_engine.py`
+- `tests/test_riesgo_macrofinanciero_ejercicios.py`
 - `tests/test_scoring.py`
 - `tests/test_sync_maintenance_issue.py`
 - `tests/test_tokenization_platform.py`

@@ -69,6 +69,7 @@ Los dos primeros términos son las autoevaluaciones; los seis siguientes, la rev
 | `riesgo no cubierto` | El que el Pilar 1 no considera en absoluto. |
 | `riesgo mal cubierto` | El que el Pilar 1 considera de forma insuficiente. |
 | `medida supervisora` | Acción del supervisor: exigencia, restricción o requerimiento. |
+| `indicador de seguimiento` | Medida que alerta y obliga a revisar, sin ser por sí misma un requerimiento. |
 
 ## 🧠 Modelo mental
 
@@ -226,6 +227,25 @@ EL BANCO PUEDE DISCREPAR, Y DEBE HACERLO CON TÉCNICA
 el supervisor decide, pero una discrepancia fundada
 se incorpora al expediente y frecuentemente modifica el resultado
 ```
+
+### Riesgo macrofinanciero · Indicadores macrofinancieros en el Pilar 2: informar sin sustituir la norma
+
+La autoevaluación de capital puede usar escenarios macrofinancieros. Ninguno de los indicadores académicos de esta
+etapa es, por serlo, un requerimiento.
+
+| Indicador | Uso admisible en la autoevaluación | Uso incorrecto |
+|---|---|---|
+| Distancia al incumplimiento | Señal de seguimiento de contrapartes cotizadas | Reemplazar la ponderación regulatoria |
+| Pérdida conjunta del sistema | Calibrar la severidad de un escenario | Fijar un cargo por sí sola |
+| Growth-at-Risk | Elegir la caída del producto de un escenario | Anunciarla como pronóstico |
+| Spread y CDS | Activador de revisión de límites | Probabilidad de incumplimiento a secas |
+
+**Paso a paso.** Para cada indicador declara fuente, supuestos, validación, dueño y la decisión que puede mover.
+**Cómo se verifica:** una persona ajena reconstruye la cifra con los mismos datos. **Error:** presentar al supervisor
+un resultado académico no reproducido como si fuera calibración propia. **Límite y verificación local:** las reglas
+de capital, liquidez y colchones se confirman en la norma vigente de tu supervisor.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -441,6 +461,7 @@ Los síntomas de la tabla describen requerimientos adicionales inesperados. Las 
 3. ¿Por qué el criterio de «uso efectivo» pesa tanto en la evaluación supervisora?
 4. ¿Por qué no suele reconocerse diversificación entre los cargos del Pilar 2?
 5. ¿Por qué actuar sobre la causa de un cargo puede ser más eficiente que aportar capital?
+6. ¿Qué tendría que existir para que un indicador académico influya en el capital de Pilar 2?
 
 ## 📥 Entregable
 
@@ -450,6 +471,7 @@ Guarda en `portfolio/parte-12/clase-07/`:
 - los cuatro cargos cuantificados con su metodología;
 - el requerimiento total y la comparación con el capital disponible;
 - el plan de capital con acciones, plazos y trayectoria proyectada.
+- la ficha de gobierno de un indicador macrofinanciero: fuente, supuestos, validación, dueño y decisión.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -469,6 +491,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - European Banking Authority (2022). *Guidelines on common procedures and methodologies for the SREP*. EBA. Metodología europea de puntuación y requerimientos adicionales. <https://www.eba.europa.eu/>
 - Basel Committee on Banking Supervision (2018). *Stress testing principles*. BIS. Papel de las pruebas de estrés en la evaluación de capital.
 - Basel Committee on Banking Supervision (2016). *Interest rate risk in the banking book*. BIS. Riesgo de tasa del libro de banca dentro del Pilar 2.
+- Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. Distinción entre debate sobre exposiciones soberanas y reglas vigentes. <https://www.bis.org/bcbs/publ/d425.htm>
+- Chari, A. y otros (2024). *Sovereign credit spreads, banking fragility, and global factors*. Journal of Financial Stability. Ejemplo de medida académica que no constituye requerimiento prudencial. <https://doi.org/10.1016/j.jfs.2024.101235>
 - Verificación local: revisa cómo tu supervisor estructura la autoevaluación de capital y de liquidez, su calendario y el formato de presentación exigido.
 
 <!-- gen:footer:start -->

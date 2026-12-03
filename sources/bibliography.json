@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-09-22",
+  "verified_on": "2026-12-03",
   "policy": "Toda afirmación del programa se apoya en una entrada de este registro. Ninguna entrada se acepta sin localizador verificable: ISBN-13 para libros, DOI para artículos y URL oficial con fecha de acceso para normas y documentación. Lo que no se pudo resolver queda como pendiente, con el motivo escrito; no se borra. El ISBN-13 identifica la obra tal como la resuelve Open Library: se prefiere la edición del año citado y, cuando esa edición no declara ISBN, se registra el de otra edición de la misma obra, por lo que el campo published sigue siendo el año que cita la clase.",
   "entries": [
     {
@@ -18,9 +18,10 @@
       "used_in": [
         "modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
-      "locator": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap90-sec1831.htm"
+      "status": "verificada",
+      "locator": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap90-sec1831.htm",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "a-digital-signature-based-on-a-conventional-encryption-function-1988",
@@ -36,7 +37,7 @@
         "modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/02-resumenes-firmas-y-arboles-de-merkle.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "pending_reason": "Open Library no devuelve ninguna obra con ese título y autor"
     },
     {
       "id": "a-fine-is-a-price-2000",
@@ -90,8 +91,12 @@
       "published": "2014",
       "authority": "Journal of Finance",
       "amendable": false,
+      "cited_url": "https://doi.org/10.1111/jofi.12206",
       "used_in": [
-        "modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md"
+        "modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md",
+        "modules/10-gestion-integral-de-riesgos/classes/08-riesgo-pais-y-de-contraparte.md",
+        "modules/14-estrategia-y-direccion-bancaria/classes/09-gobierno-corporativo.md",
+        "modules/15-proyecto-banco-virtual/classes/15-prueba-de-estres-del-banco.md"
       ],
       "status": "verificada",
       "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
@@ -832,8 +837,9 @@
         "modules/11-regulacion-cumplimiento-y-auditoria/classes/12-resolucion-bancaria-y-seguro-de-depositos.md"
       ],
       "status": "pendiente",
-      "pending_reason": "el sitio del BCP respondió HTTP 403 a la lectura automática; contenido contrastado vía prensa (2026-11-05)",
-      "locator": "https://www.bcp.gov.py/web/institucional/w/banco-central-inicia-el-procedimiento-de-resolucion-de-ueno-bank"
+      "pending_reason": "la fuente respondió 403 a una consulta automática",
+      "locator": "https://www.bcp.gov.py/web/institucional/w/banco-central-inicia-el-procedimiento-de-resolucion-de-ueno-bank",
+      "http_status": 403
     },
     {
       "id": "bangladesh-swift-bank-heist-2016",
@@ -850,9 +856,10 @@
       "used_in": [
         "modules/10-gestion-integral-de-riesgos/classes/11-riesgo-tecnologico-y-ciberseguridad.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
-      "locator": "https://fortune.com/2016/05/09/bangladesh-swift-bank-heist"
+      "status": "verificada",
+      "locator": "https://fortune.com/2016/05/09/bangladesh-swift-bank-heist",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "bank-management-and-financial-services-2013",
@@ -979,9 +986,10 @@
       "used_in": [
         "modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
-      "locator": "https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings"
+      "status": "verificada",
+      "locator": "https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "basel-iii-a-global-regulatory-framework-for-more-resilient-banks-and-banking-2011",
@@ -1278,6 +1286,27 @@
       "accessed": "2026-08-19"
     },
     {
+      "id": "bootstrap-based-improvements-for-inference-with-clustered-errors-2008",
+      "type": "reference",
+      "authors": [
+        "Cameron, A.",
+        "Gelbach, J.",
+        "Miller, D."
+      ],
+      "title": "Bootstrap-Based Improvements for Inference with Clustered Errors",
+      "published": "2008",
+      "authority": "Cameron, A.",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1162/rest.90.3.414",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "la fuente respondió 403 a una consulta automática",
+      "locator": "https://doi.org/10.1162/rest.90.3.414",
+      "http_status": 403
+    },
+    {
       "id": "breaking-the-tragedy-of-the-horizon-2015",
       "type": "standard",
       "authors": [
@@ -1314,7 +1343,7 @@
         "modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/01-sistemas-distribuidos-aplicados-a-finanzas.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "pending_reason": "Open Library no devuelve ninguna obra con ese título y autor"
     },
     {
       "id": "building-a-practically-useful-theory-of-goal-setting-and-task-motivation-2002",
@@ -1358,7 +1387,7 @@
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/02-analisis-de-estados-financieros-de-empresas.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "pending_reason": "Open Library no devuelve ninguna obra con ese título y autor"
     },
     {
       "id": "business-model-and-message-definitions-for-account-and-payment-information",
@@ -1640,9 +1669,10 @@
       "used_in": [
         "modules/14-estrategia-y-direccion-bancaria/classes/10-personas-cultura-e-incentivos.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
-      "locator": "https://www.nbcnews.com/id/wbna35300466"
+      "status": "verificada",
+      "locator": "https://www.nbcnews.com/id/wbna35300466",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "circular-n-o-53-2025",
@@ -1658,9 +1688,10 @@
       "used_in": [
         "modules/08-analisis-y-gestion-de-credito/classes/13-credito-comercial-y-pyme.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
-      "locator": "https://www.sii.cl/normativa_legislacion/circulares/2025/circu53.pdf"
+      "status": "verificada",
+      "locator": "https://www.sii.cl/normativa_legislacion/circulares/2025/circu53.pdf",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "climate-related-risk-drivers-and-their-transmission-channels-2021",
@@ -2340,8 +2371,9 @@
         "modules/21-regulacion-de-mercados-financieros-digitales/classes/11-conducta-de-mercado-e-integridad.md"
       ],
       "status": "pendiente",
-      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
-      "locator": "https://www.justice.gov/jm/criminal-resource-manual-1122-introduction-economic-espionage-act"
+      "pending_reason": "no se pudo abrir el enlace desde el equipo que revalidó (red o TLS)",
+      "locator": "https://www.justice.gov/jm/criminal-resource-manual-1122-introduction-economic-espionage-act",
+      "http_status": 0
     },
     {
       "id": "cross-border-retail-payments-2018",
@@ -3193,6 +3225,26 @@
       "pending_reason": "ningún registro de Crossref coincide en título y autores"
     },
     {
+      "id": "econometric-issues-in-the-analysis-of-regressions-with-generated-regressors-1984",
+      "type": "reference",
+      "authors": [
+        "Pagan, A."
+      ],
+      "title": "Econometric Issues in the Analysis of Regressions with Generated Regressors",
+      "published": "1984",
+      "publisher": "International Economic Review",
+      "authority": "International Economic Review",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.2307/2648877",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md"
+      ],
+      "status": "verificada",
+      "locator": "https://doi.org/10.2307/2648877",
+      "http_status": 200,
+      "accessed": "2026-12-03"
+    },
+    {
       "id": "economia-2019",
       "type": "book",
       "authors": [
@@ -3398,8 +3450,10 @@
       "used_in": [
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/06-decisiones-de-inversion.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780070620933",
+      "locator": "https://openlibrary.org/isbn/9780070620933",
+      "accessed": "2026-12-03"
     },
     {
       "id": "enhancing-cross-border-payments-building-blocks-of-a-global-roadmap-2020",
@@ -4417,9 +4471,10 @@
       "used_in": [
         "modules/11-regulacion-cumplimiento-y-auditoria/classes/10-proteccion-de-datos-y-secreto-bancario.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
-      "locator": "https://www.fbi.gov/newyork/press-releases/2010/nyfo121010.htm"
+      "status": "verificada",
+      "locator": "https://www.fbi.gov/newyork/press-releases/2010/nyfo121010.htm",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "foundations-of-technical-analysis-2000",
@@ -4486,6 +4541,29 @@
       "http_status": 200
     },
     {
+      "id": "from-financial-crash-to-debt-crisis-2011",
+      "type": "reference",
+      "authors": [
+        "Reinhart, C.",
+        "Rogoff, K."
+      ],
+      "title": "From Financial Crash to Debt Crisis",
+      "published": "2011",
+      "publisher": "American Economic Review",
+      "authority": "American Economic Review",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1257/aer.101.5.1676",
+      "used_in": [
+        "modules/05-economia-y-sistema-financiero/classes/08-ciclos-economicos.md",
+        "modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md",
+        "modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "la fuente respondió 403 a una consulta automática",
+      "locator": "https://doi.org/10.1257/aer.101.5.1676",
+      "http_status": 403
+    },
+    {
       "id": "fundamentals-of-risk-and-insurance-2013",
       "type": "book",
       "authors": [
@@ -4539,8 +4617,10 @@
         "modules/06-matematica-financiera-avanzada/classes/04-anualidades-vencidas.md",
         "modules/06-matematica-financiera-avanzada/classes/05-anualidades-anticipadas.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9786071502988",
+      "locator": "https://openlibrary.org/isbn/9786071502988",
+      "accessed": "2026-12-03"
     },
     {
       "id": "fx-global-code-2021",
@@ -5911,8 +5991,10 @@
       "used_in": [
         "modules/09-operaciones-bancarias/classes/07-compensacion-y-liquidacion.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780691148854",
+      "locator": "https://openlibrary.org/isbn/9780691148854",
+      "accessed": "2026-12-03"
     },
     {
       "id": "how-many-stocks-make-a-diversified-portfolio-1987",
@@ -6108,8 +6190,9 @@
         "modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md"
       ],
       "status": "pendiente",
-      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
-      "locator": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html"
+      "pending_reason": "la fuente respondió 403 a una consulta automática",
+      "locator": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+      "http_status": 403
     },
     {
       "id": "incoterms-2020-2019",
@@ -6207,8 +6290,9 @@
         "modules/10-gestion-integral-de-riesgos/classes/10-riesgo-operacional.md"
       ],
       "status": "pendiente",
-      "pending_reason": "consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12)",
-      "locator": "https://www.societegenerale.com/sites/default/files/pressrelase/comiteSpecialFevrier08.pdf"
+      "pending_reason": "no se pudo abrir el enlace desde el equipo que revalidó (red o TLS)",
+      "locator": "https://www.societegenerale.com/sites/default/files/pressrelase/comiteSpecialFevrier08.pdf",
+      "http_status": 0
     },
     {
       "id": "informes-anuales-sobre-transformacion-de-redes-de-sucursales",
@@ -6588,8 +6672,10 @@
       "used_in": [
         "modules/10-gestion-integral-de-riesgos/classes/07-riesgo-de-moneda.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9781405883405",
+      "locator": "https://openlibrary.org/isbn/9781405883405",
+      "accessed": "2026-12-03"
     },
     {
       "id": "international-economics-theory-and-policy-2022",
@@ -7274,9 +7360,10 @@
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/14-relacion-integral-con-la-empresa.md",
         "modules/14-estrategia-y-direccion-bancaria/classes/05-planificacion-estrategica-y-de-capital.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "bcn.cl respondió HTTP 401 a la lectura automática; texto contrastado en el formato de intercambio de leychile.cl (2026-11-05)",
-      "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1229250"
+      "status": "verificada",
+      "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1229250",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "ley-bitcoin-y-sus-reformas",
@@ -7387,7 +7474,7 @@
         "modules/11-regulacion-cumplimiento-y-auditoria/classes/12-resolucion-bancaria-y-seguro-de-depositos.md"
       ],
       "status": "pendiente",
-      "pending_reason": "la clase cita la norma sin enlace a la fuente primaria; texto de la ley no consultado (2026-11-05)"
+      "pending_reason": "la clase cita la norma sin enlace a la fuente primaria"
     },
     {
       "id": "ley-n-o-21-521-que-promueve-la-competencia-e-inclusion-financiera-a-traves-d",
@@ -7461,8 +7548,10 @@
       "used_in": [
         "modules/05-economia-y-sistema-financiero/classes/11-bancos-centrales.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9781725029118",
+      "locator": "https://openlibrary.org/isbn/9781725029118",
+      "accessed": "2026-12-03"
     },
     {
       "id": "luck-versus-skill-in-the-cross-section-of-mutual-fund-returns-2010",
@@ -7657,7 +7746,7 @@
         "modules/03-seguridad-y-consumo-financiero/classes/13-analisis-de-incidentes.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "pending_reason": "la obra existe en Open Library pero ninguna edición declara ISBN-13"
     },
     {
       "id": "marco-conceptual-para-la-informacion-financiera-2018",
@@ -7999,8 +8088,10 @@
       "used_in": [
         "modules/06-matematica-financiera-avanzada/classes/13-escenarios-y-simulacion.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780387216171",
+      "locator": "https://openlibrary.org/isbn/9780387216171",
+      "accessed": "2026-12-03"
     },
     {
       "id": "more-than-you-wanted-to-know-the-failure-of-mandated-disclosure-2014",
@@ -8062,6 +8153,29 @@
       "locator": "https://www.bis.org/cpmi/publ/d67.htm",
       "accessed": "2026-08-19",
       "http_status": 200
+    },
+    {
+      "id": "new-framework-for-measuring-and-managing-macrofinancial-risk-and-financial-s-2007",
+      "type": "reference",
+      "authors": [
+        "Gray, D.",
+        "Merton, R.",
+        "Bodie, Z."
+      ],
+      "title": "New Framework for Measuring and Managing Macrofinancial Risk and Financial Stability",
+      "published": "2007",
+      "publisher": "NBER",
+      "authority": "NBER",
+      "amendable": false,
+      "cited_url": "https://www.nber.org/papers/w13607",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/03-riesgo-de-credito-de-cartera.md",
+        "modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md"
+      ],
+      "status": "verificada",
+      "locator": "https://www.nber.org/papers/w13607",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "ngfs-climate-scenarios-for-central-banks-and-supervisors",
@@ -8522,10 +8636,10 @@
         "modules/21-regulacion-de-mercados-financieros-digitales/classes/03-calificacion-de-un-instrumento-digital.md",
         "modules/21-regulacion-de-mercados-financieros-digitales/classes/16-regulacion-comparada-chile-y-el-mundo.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "no se pudo abrir el enlace desde el equipo que revalidó (red o TLS)",
+      "status": "verificada",
       "locator": "https://cmfchile.cl/portal/normativa/624/w4-article-106882.html",
-      "http_status": 0
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "normas-internacionales-de-auditoria-nia",
@@ -9341,6 +9455,26 @@
       "pending_reason": "ningún registro de Crossref coincide en título y autores"
     },
     {
+      "id": "on-the-pricing-of-corporate-debt-the-risk-structure-of-interest-rates-1974",
+      "type": "reference",
+      "authors": [
+        "Merton, R."
+      ],
+      "title": "On the Pricing of Corporate Debt: The Risk Structure of Interest Rates",
+      "published": "1974",
+      "publisher": "Journal of Finance",
+      "authority": "Journal of Finance",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1111/j.1540-6261.1974.tb03058.x",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/03-riesgo-de-credito-de-cartera.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "la fuente respondió 403 a una consulta automática",
+      "locator": "https://doi.org/10.1111/j.1540-6261.1974.tb03058.x",
+      "http_status": 403
+    },
+    {
       "id": "on-the-rise-of-fintechs-credit-scoring-using-digital-footprints-2020",
       "type": "paper",
       "authors": [
@@ -9534,8 +9668,10 @@
         "modules/07-inversiones-y-mercados/classes/07-divisas-y-commodities.md",
         "modules/10-gestion-integral-de-riesgos/classes/09-derivados-y-coberturas.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780136015864",
+      "locator": "https://openlibrary.org/isbn/9780136015864",
+      "accessed": "2026-12-03"
     },
     {
       "id": "orderly-and-effective-insolvency-procedures-1999",
@@ -9568,8 +9704,10 @@
       "used_in": [
         "modules/14-estrategia-y-direccion-bancaria/classes/10-personas-cultura-e-incentivos.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "status": "verificada",
+      "isbn13": "9781119212133",
+      "locator": "https://openlibrary.org/isbn/9781119212133",
+      "accessed": "2026-12-03"
     },
     {
       "id": "overview-of-pillar-2-supervisory-review-practices-and-approaches-2019",
@@ -9799,8 +9937,10 @@
         "modules/02-productos-y-servicios-financieros/classes/09-credito-hipotecario.md",
         "modules/03-seguridad-y-consumo-financiero/classes/11-renegociacion-responsable.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "status": "verificada",
+      "isbn13": "9780071214773",
+      "locator": "https://openlibrary.org/isbn/9780071214773",
+      "accessed": "2026-12-03"
     },
     {
       "id": "personal-finance-turning-money-into-wealth-2019",
@@ -9817,8 +9957,10 @@
         "modules/01-finanzas-personales/classes/02-ingresos-fijos-variables-y-extraordinarios.md",
         "modules/01-finanzas-personales/classes/07-fondo-de-emergencia.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780130620149",
+      "locator": "https://openlibrary.org/isbn/9780130620149",
+      "accessed": "2026-12-03"
     },
     {
       "id": "personal-financial-planning-2020",
@@ -10120,8 +10262,10 @@
         "modules/00-matematica-financiera-basica/classes/13-herramientas-calculadora-excel-y-python.md",
         "modules/06-matematica-financiera-avanzada/classes/14-modelamiento-con-excel-y-python.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "status": "verificada",
+      "isbn13": "9780081005873",
+      "locator": "https://openlibrary.org/isbn/9780081005873",
+      "accessed": "2026-12-03"
     },
     {
       "id": "practice-standards-for-the-financial-planning-process-2023",
@@ -10204,8 +10348,10 @@
         "modules/05-economia-y-sistema-financiero/classes/05-producto-e-ingreso-nacional.md",
         "modules/05-economia-y-sistema-financiero/classes/07-empleo-y-desempleo.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9788448134464",
+      "locator": "https://openlibrary.org/isbn/9788448134464",
+      "accessed": "2026-12-03"
     },
     {
       "id": "principios-de-finanzas-corporativas-2023",
@@ -10662,8 +10808,10 @@
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/10-valoracion-de-empresas.md",
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/12-mercado-de-capitales-para-empresas.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9781260013900",
+      "locator": "https://openlibrary.org/isbn/9781260013900",
+      "accessed": "2026-12-03"
     },
     {
       "id": "principles-of-project-finance-2013",
@@ -10826,8 +10974,10 @@
       "used_in": [
         "modules/12-finanzas-corporativas-y-banca-empresarial/classes/09-financiamiento-de-proyectos.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780128100042",
+      "locator": "https://openlibrary.org/isbn/9780128100042",
+      "accessed": "2026-12-03"
     },
     {
       "id": "project-mbridge-project-jura-project-dunbar-project-mariana-project-agora-y",
@@ -11000,8 +11150,10 @@
       "used_in": [
         "modules/14-estrategia-y-direccion-bancaria/classes/08-eficiencia-y-costos.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780451618047",
+      "locator": "https://openlibrary.org/isbn/9780451618047",
+      "accessed": "2026-12-03"
     },
     {
       "id": "quantitative-analysis-of-investor-behavior",
@@ -11669,6 +11821,27 @@
       "locator": "https://iccwbo.org/",
       "accessed": "2026-08-19",
       "http_status": 200
+    },
+    {
+      "id": "regression-quantiles-1978",
+      "type": "reference",
+      "authors": [
+        "Koenker, R.",
+        "Bassett, G."
+      ],
+      "title": "Regression Quantiles",
+      "published": "1978",
+      "publisher": "Econometrica",
+      "authority": "Econometrica",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.2307/1913643",
+      "used_in": [
+        "modules/10-gestion-integral-de-riesgos/classes/06-riesgo-de-mercado-y-valor-en-riesgo.md"
+      ],
+      "status": "verificada",
+      "locator": "https://doi.org/10.2307/1913643",
+      "http_status": 200,
+      "accessed": "2026-12-03"
     },
     {
       "id": "regulation-eu-2016-679-general-data-protection-regulation-gdpr-2016",
@@ -12500,6 +12673,29 @@
       "http_status": 200
     },
     {
+      "id": "sovereign-credit-spreads-banking-fragility-and-global-factors-2024",
+      "type": "reference",
+      "authors": [
+        "Chari, A.",
+        "otros"
+      ],
+      "title": "Sovereign credit spreads, banking fragility, and global factors",
+      "published": "2024",
+      "publisher": "Journal of Financial Stability",
+      "authority": "Journal of Financial Stability",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1016/j.jfs.2024.101235",
+      "used_in": [
+        "modules/07-inversiones-y-mercados/classes/04-bonos.md",
+        "modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md",
+        "modules/11-regulacion-cumplimiento-y-auditoria/classes/07-proceso-supervisor-pilar-2.md"
+      ],
+      "status": "verificada",
+      "locator": "https://doi.org/10.1016/j.jfs.2024.101235",
+      "http_status": 200,
+      "accessed": "2026-12-03"
+    },
+    {
       "id": "sovereign-debt-restructuring-recent-developments-2013",
       "type": "standard",
       "authors": [
@@ -13116,8 +13312,10 @@
       "used_in": [
         "modules/03-seguridad-y-consumo-financiero/classes/01-amenazas-y-habitos-seguros.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "status": "verificada",
+      "isbn13": "9780471237129",
+      "locator": "https://openlibrary.org/isbn/9780471237129",
+      "accessed": "2026-12-03"
     },
     {
       "id": "the-balanced-scorecard-translating-strategy-into-action-1996",
@@ -13154,7 +13352,7 @@
         "modules/11-regulacion-cumplimiento-y-auditoria/classes/01-por-que-se-regula-la-banca.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "pending_reason": "Open Library no devuelve ninguna obra con ese título y autor"
     },
     {
       "id": "the-basel-committee-on-banking-supervision-a-history-of-the-early-years-2011",
@@ -13171,7 +13369,7 @@
         "modules/05-economia-y-sistema-financiero/classes/11-bancos-centrales.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "pending_reason": "Open Library no devuelve ninguna obra con ese título y autor"
     },
     {
       "id": "the-basel-framework",
@@ -13440,8 +13638,10 @@
       "used_in": [
         "modules/11-regulacion-cumplimiento-y-auditoria/classes/01-por-que-se-regula-la-banca.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "status": "verificada",
+      "isbn13": "9780134734200",
+      "locator": "https://openlibrary.org/isbn/9780134734200",
+      "accessed": "2026-12-03"
     },
     {
       "id": "the-economics-of-money-banking-and-financial-markets-2022",
@@ -13487,8 +13687,10 @@
       "used_in": [
         "modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780387848570",
+      "locator": "https://openlibrary.org/isbn/9780387848570",
+      "accessed": "2026-12-03"
     },
     {
       "id": "the-equator-principles-ep4-2020",
@@ -13788,8 +13990,10 @@
       "used_in": [
         "modules/09-operaciones-bancarias/classes/14-comercio-exterior.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "status": "verificada",
+      "isbn13": "9780749454418",
+      "locator": "https://openlibrary.org/isbn/9780749454418",
+      "accessed": "2026-12-03"
     },
     {
       "id": "the-hedging-performance-of-the-new-futures-markets-1979",
@@ -14077,6 +14281,29 @@
       "accessed": "2026-08-19"
     },
     {
+      "id": "the-regulatory-treatment-of-sovereign-exposures-2017",
+      "type": "standard",
+      "authors": [
+        "Basel Committee on Banking Supervision"
+      ],
+      "title": "The regulatory treatment of sovereign exposures",
+      "published": "2017",
+      "publisher": "BIS",
+      "authority": "Comité de Supervisión Bancaria de Basilea (BCBS)",
+      "amendable": true,
+      "cited_url": "https://www.bis.org/bcbs/publ/d425.htm",
+      "used_in": [
+        "modules/07-inversiones-y-mercados/classes/04-bonos.md",
+        "modules/10-gestion-integral-de-riesgos/classes/08-riesgo-pais-y-de-contraparte.md",
+        "modules/11-regulacion-cumplimiento-y-auditoria/classes/07-proceso-supervisor-pilar-2.md",
+        "modules/15-proyecto-banco-virtual/classes/15-prueba-de-estres-del-banco.md"
+      ],
+      "status": "verificada",
+      "locator": "https://www.bis.org/bcbs/publ/d425.htm",
+      "http_status": 200,
+      "accessed": "2026-12-03"
+    },
+    {
       "id": "the-role-of-factoring-for-financing-small-and-medium-enterprises-2006",
       "type": "paper",
       "authors": [
@@ -14172,8 +14399,10 @@
         "modules/14-estrategia-y-direccion-bancaria/classes/07-politica-de-precios.md",
         "modules/15-proyecto-banco-virtual/classes/06-modelo-de-precios.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "status": "verificada",
+      "isbn13": "9781315266220",
+      "locator": "https://openlibrary.org/isbn/9781315266220",
+      "accessed": "2026-12-03"
     },
     {
       "id": "the-strategy-and-tactics-of-pricing-2018",
@@ -14228,7 +14457,7 @@
         "modules/05-economia-y-sistema-financiero/classes/04-competencia-y-estructuras-de-mercado.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "pending_reason": "la obra existe en Open Library pero ninguna edición declara ISBN-13"
     },
     {
       "id": "the-theory-of-interest-1930",
@@ -14246,7 +14475,7 @@
         "modules/02-productos-y-servicios-financieros/classes/10-depositos-a-plazo.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "pending_reason": "la obra existe en Open Library pero ninguna edición declara ISBN-13"
     },
     {
       "id": "the-theory-of-interest-2008",
@@ -14295,8 +14524,10 @@
       "used_in": [
         "modules/09-operaciones-bancarias/classes/15-canales-y-experiencia-del-cliente.md"
       ],
-      "status": "pendiente",
-      "pending_reason": "Open Library no devuelve ediciones de la obra encontrada"
+      "status": "verificada",
+      "isbn13": "9781422173350",
+      "locator": "https://openlibrary.org/isbn/9781422173350",
+      "accessed": "2026-12-03"
     },
     {
       "id": "the-xva-challenge-counterparty-risk-funding-collateral-capital-and-initial-m-2020",
@@ -14617,7 +14848,7 @@
         "modules/07-inversiones-y-mercados/classes/02-mercados-e-intermediarios.md"
       ],
       "status": "pendiente",
-      "pending_reason": "Open Library no respondió a la consulta"
+      "pending_reason": "Open Library no devuelve ninguna obra con ese título y autor"
     },
     {
       "id": "trading-is-hazardous-to-your-wealth-2000",
@@ -14926,6 +15157,31 @@
       "isbn13": "9780071228312",
       "locator": "https://openlibrary.org/isbn/9780071228312",
       "accessed": "2026-08-19"
+    },
+    {
+      "id": "vulnerable-growth-2019",
+      "type": "reference",
+      "authors": [
+        "Adrian, T.",
+        "Boyarchenko, N.",
+        "Giannone, D."
+      ],
+      "title": "Vulnerable Growth",
+      "published": "2019",
+      "publisher": "American Economic Review",
+      "authority": "American Economic Review",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1257/aer.20161923",
+      "used_in": [
+        "modules/05-economia-y-sistema-financiero/classes/08-ciclos-economicos.md",
+        "modules/10-gestion-integral-de-riesgos/classes/06-riesgo-de-mercado-y-valor-en-riesgo.md",
+        "modules/14-estrategia-y-direccion-bancaria/classes/09-gobierno-corporativo.md",
+        "modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md"
+      ],
+      "status": "pendiente",
+      "pending_reason": "la fuente respondió 403 a una consulta automática",
+      "locator": "https://doi.org/10.1257/aer.20161923",
+      "http_status": 403
     },
     {
       "id": "wealth-destruction-on-a-massive-scale-2005",

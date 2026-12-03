@@ -69,6 +69,7 @@ Los tres primeros términos son los escenarios y su exigencia; los cinco siguien
 | `balance estático` | Supuesto de que el balance no cambia durante el horizonte. |
 | `acción de gestión` | Respuesta del banco durante el escenario. Debe ser creíble. |
 | `prueba inversa` | Se parte del resultado intolerable y se busca qué lo produce. |
+| `interacción entre riesgos` | Que el efecto asociado a un riesgo dependa del nivel de otro; no es lo mismo que coincidir. |
 
 ## 🧠 Modelo mental
 
@@ -265,6 +266,32 @@ debería subir la tasa para que la cartera cruce el umbral. Del lado del fisco, 
 del costo máximo que un escenario optimista debe compensar.
 
 **Riesgo de interpretación:** presentar un escenario como pronóstico. Ver [expediente](../../../case-studies/chile/ley-21850-reconstruccion-nacional.md) y la [guía](../../../docs/ejercicios-ley-21850.md).
+
+### Riesgo macrofinanciero · Riesgos simultáneos, interacción y pérdida del sistema
+
+Un escenario conjunto mueve varias variables a la vez. Conviene separar tres ideas: **simultaneidad** (coinciden),
+**dependencia** (suelen coincidir) e **interacción** (el efecto de uno cambia con el nivel del otro).
+
+```text
+pérdida esperada del sistema = Σ pasivos_i × PD_i × LGD_i / Σ pasivos_i
+factor común:  Z_i = √ρ M + √(1 − ρ) ε_i
+efecto de F dado C = β1 + β3 C
+```
+
+**Paso a paso.** Tres bancos con pasivos 500, 300 y 200, `PD` 2 %, 4 % y 10 % y `LGD` 45 %: **1,89 %**. Cambiar `ρ`
+no mueve esa cifra, pero sí la cola: el laboratorio lo muestra por simulación. Esta medida de pérdida conjunta es una
+aproximación educativa a la familia de `JLoss`, no la reproduce.
+
+**Cómo se interpreta.** Una interacción estimada de 1,08 con error 1,06 **no permite afirmar amplificación**; tampoco
+descartar una pequeña. El escenario conjunto se hace igual, porque sumar ya puede romper el capital.
+**Errores:** confundir simultaneidad con multiplicación; informar el efecto sin intervalo.
+**Limitaciones:** sin red interbancaria ni ventas forzadas.
+
+```powershell
+python apps/macrofinancial_risk_lab/cli.py escenarios
+```
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -507,6 +534,7 @@ Los síntomas de la tabla describen pruebas de estrés que no informan. Las caus
 5. ¿Qué aporta la prueba inversa que no aporta el escenario estándar?
 6. ¿Qué es un estrés inverso y por qué, con una provisión de 60, el banco sintético cruza o no el 50 % del mínimo según el supuesto sobre los activos ponderados?
 7. ¿Qué diferencia hay entre un escenario fiscal y un pronóstico y cómo se formula un estrés inverso sobre la tasa?
+8. ¿Por qué la pérdida esperada del sistema no cambia con la correlación y la cola sí?
 
 ## 📥 Entregable
 
@@ -518,6 +546,7 @@ Guarda en `portfolio/parte-11/clase-13/`:
 - la prueba inversa con la distancia al punto de quiebre.
 - el cálculo de los umbrales de provisión bajo las dos hipótesis de `APR`, con una frase sobre cuál usarías y por qué (caso Ueno, A2).
 - una tabla de tres escenarios fiscales con cobertura por empresa y umbral de estrés inverso (Ley 21.850, ejercicio A4).
+- la tabla de escenarios normal, adverso y extremo del laboratorio con tres frases de interpretación.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -537,6 +566,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Board of Governors of the Federal Reserve System. *Comprehensive Capital Analysis and Review (CCAR)* y *Dodd-Frank Act Stress Tests*. Federal Reserve.
 - International Monetary Fund (2012). *Macrofinancial Stress Testing: Principles and Practices*. IMF. Construcción de escenarios macrofinancieros coherentes.
 - Hull, J. (2018). *Risk Management and Financial Institutions* (5.ª ed.). Wiley. Capítulo sobre pruebas de estrés.
+- Chari, A. y otros (2024). *Sovereign credit spreads, banking fragility, and global factors*. Journal of Financial Stability. Medida de pérdida conjunta del sistema bancario relacionada con el spread. <https://doi.org/10.1016/j.jfs.2024.101235>
+- Gray, D., Merton, R. y Bodie, Z. (2007). *New Framework for Measuring and Managing Macrofinancial Risk and Financial Stability*. NBER. Marco para propagar choques entre sectores mediante balances contingentes. <https://www.nber.org/papers/w13607>
 - Verificación local: revisa el escenario supervisor vigente, su horizonte y las exigencias de autoevaluación de capital de tu jurisdicción.
 - Biblioteca del Congreso Nacional (2026). *Ley 21.850, para la reconstrucción nacional y el desarrollo económico y social* (publicada el 17 de octubre de 2026; vigencia escalonada hasta 2029). <https://www.bcn.cl/leychile/navegar?idNorma=1229250>. Fecha de verificación: 2026-11-05. Las instrucciones del SII que la ley ordena no se confirmaron como dictadas a esa fecha.
 

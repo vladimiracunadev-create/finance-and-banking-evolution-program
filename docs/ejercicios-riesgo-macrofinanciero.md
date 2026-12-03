@@ -1,0 +1,127 @@
+# 🧮 Ejercicios y evaluación: riesgo macrofinanciero
+
+Complemento de la [guía](riesgo-macrofinanciero.md). Todas las cifras son
+**sintéticas**. Las pruebas de
+[`tests/test_riesgo_macrofinanciero_ejercicios.py`](../tests/test_riesgo_macrofinanciero_ejercicios.py)
+recalculan las soluciones.
+
+## Ejemplo guiado 1 · Del hogar al banco: riesgos que llegan juntos
+
+Un hogar gana 1 000, paga una cuota de 300 y gasta 600: le sobran 100. Si pierde
+horas, el ingreso baja a 850 (margen −50). Si sube la tasa, la cuota pasa a 360
+(margen 40). **Juntos**: 850 − 360 − 600 = **−110**. Los efectos solo se suman (−150
+y −60 sobre un margen de 100): llegar juntos ya es grave **sin** que se multipliquen.
+
+## Ejemplo guiado 2 · Distancia al incumplimiento
+
+Activos 120, volatilidad 10 %, deuda corta 60, deuda larga 40.
+
+1. Punto de incumplimiento: 60 + 0,5 × 40 = **80**.
+2. Una desviación en dinero: 120 × 0,10 = **12**.
+3. `DD` = (120 − 80) / 12 = **3,33**.
+
+Los activos tendrían que caer 3,33 desviaciones. No significa «3,33 años» ni da una
+frecuencia histórica.
+
+## Ejercicios resueltos
+
+### E1 · Probabilidad implícita en un spread
+
+Spread 200 pb y recuperación 40 %. `PD ≈ 0,02 / 0,60` = **3,33 %** anual, neutral al
+riesgo.
+
+### E2 · Prima de un CDS
+
+Nominal 10 000 000 y prima 250 pb: **250 000** al año, 62 500 por trimestre.
+
+### E3 · Pérdida en bonos soberanos
+
+Cartera 60 000, duración modificada 4, alza 139 pb: `60 000 × 4 × 0,0139` = **3 336**.
+Aproximación lineal: ignora la convexidad.
+
+### E4 · Merton con deriva
+
+`V = 120`, `D = 100`, `μ = 3 %`, `σ = 10 %`, `T = 1`.
+`d2 = [ln 1,2 + (0,03 − 0,005)] / 0,10` = **2,07**; `Φ(−d2)` = **1,91 %**.
+
+### E5 · Dinámica de la deuda
+
+`d = 60 %`, `r = 6 %`, `g = 2 %`, superávit primario 0,5.
+`Δd = (0,04 / 1,02) × 60 − 0,5` = **1,85 puntos**. Estabilizarla exige un superávit
+primario de **2,35**.
+
+### E6 · El rescate aparece en la deuda
+
+En E5, el Estado inyecta 4 % del producto a los bancos (`sf = 4`): `Δd` = **5,85
+puntos**.
+
+### E7 · Pérdida esperada del sistema
+
+Pasivos 500, 300 y 200; `PD` 2 %, 4 % y 10 %; `LGD` 45 %.
+`(500 × 0,02 + 300 × 0,04 + 200 × 0,10) × 0,45` = 18,9, el **1,89 %** del sistema. La
+correlación no entra: para la cola hay que simular.
+
+### E8 · GaR incondicional frente a condicional
+
+Media 2,5 y desviación 2: referencia normal `2,5 − 1,645 × 2` = **−0,79 %**. Con la
+regresión del laboratorio `Q = 0,97 − 1,50 × x` y condiciones `x = 1,5`: **−1,28 %**.
+La primera ignora el estado actual.
+
+### E9 · Lectura de coeficientes
+
+Elasticidad 0,099: si la fragilidad sube 10 %, el spread asociado sube
+`1,1^0,099 − 1` = **0,95 %**. Semielasticidad 0,032 por punto: con 2 puntos más de
+riesgo de cola, `e^0,064 − 1` = **6,6 %**. Son asociaciones.
+
+### E10 · Efecto marginal con interacción
+
+`β1 = 17,2`, `β3 = 1,08`, riesgo de cola 1: **18,28 pb** por punto de fragilidad. Sin
+el intervalo, la cifra está incompleta.
+
+### E11 · Backtest de un cuantil
+
+40 trimestres, `τ = 5 %`: se esperan 2 excedencias y se observan 5. La probabilidad
+binomial de 5 o más es **4,8 %**. Es una señal de alerta, no una prueba definitiva: si
+las cinco vienen de un mismo episodio, no son independientes.
+
+### E12 · Prueba inversa del Banco Austral
+
+Con freno y aporte: capital 42 740, activos ponderados 264 100, requerimiento 11,34 %,
+bonos 60 000 y duración 4 (estos dos son supuestos nuevos).
+`(42 740 − 0,1134 × 264 100) / (60 000 × 4)` = **533 pb**.
+
+## Preguntas abiertas
+
+1. ¿Puede un indicador subir sin que ningún banco haya empeorado?
+2. ¿Cuándo usarías un CDS y cuándo el spread de un bono, y qué harías si divergen?
+3. ¿Qué perdería un comité que solo mira la pérdida esperada del sistema?
+4. ¿Cómo comunicarías un resultado no concluyente sin que se lea como «no hay riesgo»?
+5. ¿Qué activador pondrías antes de que el spread llegue al punto de quiebre?
+
+## Práctica autónoma con el laboratorio
+
+```powershell
+python apps/macrofinancial_risk_lab/cli.py informe --salida informe.md
+```
+
+1. Cambia la correlación del escenario adverso y explica qué cifra **no** cambia.
+2. Cambia la duración de los bonos a 2 y a 7 y rehace la prueba inversa.
+3. Compara las dos medidas de incertidumbre de la interacción y escribe tres frases:
+   qué se encontró, qué no y qué decisión no depende de ello.
+
+## Actividad de comité
+
+Grupos de cuatro: riesgos, tesorería, estrategia y auditoría. Con el informe del
+laboratorio aprueben a lo sumo tres decisiones, cada una con activador, responsable,
+plazo y la evidencia que la revertiría. Auditoría señala un supuesto que, de ser
+falso, cambie una decisión.
+
+## Rúbrica
+
+| Criterio | Insuficiente | Competente | Destacado |
+|---|---|---|---|
+| Cálculo | Errores de escala o unidades | Correcto y con unidades | Además comprueba sensibilidad |
+| Interpretación | Confunde asociación con causa | Distingue ambas | Etiqueta A–E y explica por qué |
+| Incertidumbre | No la menciona | Informa el intervalo | Compara métodos de inferencia |
+| Decisión | Genérica | Con activador y responsable | Con condición de reversión |
+| Límites | Ausentes | Enumerados | Dice cuáles cambiarían la decisión |

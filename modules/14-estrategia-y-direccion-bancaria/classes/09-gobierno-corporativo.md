@@ -71,6 +71,7 @@ Los cuatro primeros términos son los órganos y sus deberes; los cuatro siguien
 | `autoevaluación del directorio` | Revisión periódica de su propio funcionamiento. |
 | `coerción (coercion)` | Forzar una decisión mediante una amenaza. |
 | `kompromat (kompromat)` | Material comprometedor reunido sobre una persona para presionarla; en defensa se trata como vulnerabilidad a mitigar. |
+| `activador` | Condición observable y acordada de antemano que obliga a decidir o revisar. |
 
 ## 🧠 Modelo mental
 
@@ -316,6 +317,25 @@ pedirías y distingue una pregunta de una acusación.
 Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
 
 **Para seguir.** El expediente del caso está en [NVIDIA 2026](../../../case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja la respuesta del directorio a una alegación sobre un directivo.
+
+### Riesgo macrofinanciero · El directorio ante evidencia incierta
+
+Un directorio rara vez recibe certezas. Su tarea no es dictaminar si la teoría es cierta, sino decidir qué hace con
+una evidencia graduada.
+
+| Nivel de evidencia | Ejemplo | Decisión proporcionada |
+|---|---|---|
+| Mecanismo aceptado | El bono propio pierde valor si sube su spread | Límite de concentración |
+| Asociación observada | Más fragilidad acompaña a más spread | Seguimiento y activador |
+| No concluyente | Amplificación entre fragilidad y cola | Escenario conjunto, sin presumir multiplicador |
+
+**Paso a paso.** (1) pide la etiqueta de cada afirmación; (2) pregunta qué decisión cambia si es falsa; (3) fija
+activador, responsable y plazo; (4) registra la condición que revertiría la decisión.
+
+**Errores:** aprobar porque el modelo es sofisticado; paralizarse porque no hay significancia. **Límite:** el acta
+no elimina la incertidumbre: la hace atribuible y revisable.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -578,6 +598,7 @@ Los síntomas de la tabla describen fallos de gobierno. Las causas son independe
 5. ¿Qué competencia falta con más frecuencia en los directorios bancarios?
 6. ¿Qué cuatro preguntas de gobierno corporativo harías sobre créditos a partes relacionadas sin afirmar que los controles faltaran?
 7. ¿Por qué una política que castiga al empleado que confiesa una vulnerabilidad personal aumenta el riesgo de coerción, y qué diseño alternativo propone el programa?
+8. ¿Qué decisión puede ser correcta aunque una hipótesis quede sin confirmar?
 
 ## 📥 Entregable
 
@@ -589,6 +610,7 @@ Guarda en `portfolio/parte-15/clase-09/`:
 - la medición con los ocho indicadores y el plan de corrección con su verificación.
 - la tabla de mecanismos de control sobre partes relacionadas completada para el banco sintético (caso Ueno).
 - la tabla de mecanismos de gobierno ante una alegación sobre un directivo, completada para el banco sintético (caso NVIDIA).
+- un cuadro de tres decisiones con evidencia, activador, responsable y condición de reversión.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -608,6 +630,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Financial Stability Board (2014). *Guidance on Supervisory Interaction with Financial Institutions on Risk Culture*. FSB. Cómo evalúa el supervisor la cultura y el tono desde arriba.
 - European Banking Authority (2021). *Guidelines on internal governance*. EBA. Requisitos europeos de gobierno interno y comités. <https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-internal-governance-under-crd>
 - Institute of Internal Auditors (2020). *The IIA's Three Lines Model*. IIA. Reparto de responsabilidades de control entre las tres líneas.
+- Acharya, V., Drechsler, I. y Schnabl, P. (2014). *A Pyrrhic Victory? Bank Bailouts and Sovereign Credit Risk*. Journal of Finance. Riesgo que un directorio asume al concentrar deuda del propio soberano. <https://doi.org/10.1111/jofi.12206>
+- Adrian, T., Boyarchenko, N. y Giannone, D. (2019). *Vulnerable Growth*. American Economic Review. Información de cola como insumo de planificación, con su incertidumbre. <https://doi.org/10.1257/aer.20161923>
 - Verificación local: revisa las exigencias de composición del directorio, independencia y comités obligatorios que aplica tu supervisor.
 - NVIDIA Corporation (2026). *Form 8-K, Item 5.02 (11 de noviembre de 2026), nombramientos y sucesión*. SEC. Hecho documentado sobre la presidencia del directorio y la directora ejecutiva interina. <https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm>
 

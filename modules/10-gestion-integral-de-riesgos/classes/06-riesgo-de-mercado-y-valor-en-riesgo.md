@@ -68,6 +68,7 @@ Los cuatro primeros términos son la medida y sus parámetros; los cuatro siguie
 | `excepción` | Día en que la pérdida real supera el valor en riesgo. |
 | `subaditividad` | Propiedad deseable: el riesgo del todo no supera la suma de las partes. |
 | `estrés` | Escenario extremo definido, no derivado de la distribución histórica. |
+| `Growth-at-Risk` | Cuantil bajo del crecimiento futuro condicionado al estado actual de la economía. |
 
 ## 🧠 Modelo mental
 
@@ -215,6 +216,29 @@ PARA ESO EXISTEN LOS ESCENARIOS DE ESTRÉS
 **El escenario inverso es el más informativo** y el menos usado: en lugar de preguntar cuánto pierdo en
 un escenario dado, pregunta qué tendría que pasar para que la pérdida sea intolerable, y luego evalúa
 qué tan lejano es eso realmente.
+
+### Riesgo macrofinanciero · Del VaR al Growth-at-Risk: el cuantil condicional
+
+El VaR es un cuantil de pérdidas de una cartera. El **Growth-at-Risk** aplica la idea al crecimiento de una economía:
+el cuantil `τ` del crecimiento futuro condicionado al estado actual.
+
+```text
+Q_τ(y_(t+h) | x_t) = α(τ) + β(τ) x_t
+(α, β) minimizan Σ ρ_τ(residuo),    ρ_τ(u) = u × (τ − 1{u < 0})
+```
+
+`y` crecimiento `h` períodos adelante; `x` condiciones financieras; `τ` cuantil; `ρ_τ` pérdida de verificación.
+
+**Paso a paso.** Con `τ = 0,05`, quedar 1 punto por debajo del cuantil cuesta 0,95 y quedar 1 por encima cuesta
+0,05: por eso la línea se instala abajo. En el panel sintético se obtiene `Q = 0,97 − 1,50 × x`; con `x = 1,5` el GaR
+es **−1,28 %**, frente a **−0,79 %** de una referencia normal que ignora el estado.
+
+**Cómo se interpreta.** Uno de cada veinte períodos parecidos sería peor. **Cuándo se usa:** vigilancia
+macrofinanciera y diseño de escenarios. **Errores:** llamarlo peor caso o probabilidad de crisis; evaluar solo dentro
+de muestra. **Limitaciones:** pocos episodios de cola, cuantiles que pueden cruzarse y revisiones de datos que no
+existían en tiempo real. No es un requerimiento de capital.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -423,6 +447,7 @@ Los síntomas de la tabla describen pérdidas muy superiores a las modeladas. La
 3. ¿Qué significa que las excepciones de la prueba retrospectiva estén agrupadas?
 4. ¿Por qué el escalamiento por la raíz del tiempo subestima el riesgo?
 5. ¿Qué aporta un escenario inverso que no aporta un escenario de estrés convencional?
+6. ¿En qué se parecen y en qué se diferencian el VaR de una cartera y el Growth-at-Risk?
 
 ## 📥 Entregable
 
@@ -432,6 +457,7 @@ Guarda en `portfolio/parte-11/clase-06/`:
 - la comparación entre método paramétrico, histórico y déficit esperado;
 - la prueba retrospectiva con su clasificación y el análisis del agrupamiento;
 - el escenario de estrés y el escenario inverso con sus conclusiones.
+- el GaR condicional e incondicional del ejercicio E8 y la explicación de su diferencia.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -451,6 +477,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Artzner, P., Delbaen, F., Eber, J. y Heath, D. (1999). "Coherent Measures of Risk". *Mathematical Finance*, 9(3). Origen de la crítica al VaR.
 - Jorion, P. (2006). *Value at Risk* (3.ª ed.). McGraw-Hill. Construcción, límites e interpretación errónea del valor en riesgo.
 - Hull, J. (2018). *Risk Management and Financial Institutions* (5.ª ed.). Wiley. Capítulos 12 a 14.
+- Adrian, T., Boyarchenko, N. y Giannone, D. (2019). *Vulnerable Growth*. American Economic Review. Definición de Growth-at-Risk mediante regresión cuantílica condicional. <https://doi.org/10.1257/aer.20161923>
+- Koenker, R. y Bassett, G. (1978). *Regression Quantiles*. Econometrica. Función de pérdida que define la regresión cuantílica. <https://doi.org/10.2307/1913643>
 - Verificación local: revisa el enfoque de riesgo de mercado (estandarizado o de modelos internos) y los requisitos de prueba retrospectiva de tu supervisor.
 
 <!-- gen:footer:start -->

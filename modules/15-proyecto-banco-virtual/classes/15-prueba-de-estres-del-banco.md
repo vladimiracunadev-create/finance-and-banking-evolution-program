@@ -69,6 +69,7 @@ Los cuatro primeros términos son el escenario y su traducción; los cuatro sigu
 | `acción de gestión` | Respuesta creíble durante el escenario. |
 | `holgura mínima` | Distancia menor al requerimiento durante el horizonte. |
 | `prueba inversa` | Se parte del resultado y se busca qué lo produce. |
+| `canal soberano` | Pérdida de capital y liquidez que llega por los bonos del Estado en el balance. |
 
 ## 🧠 Modelo mental
 
@@ -256,6 +257,31 @@ indícalo; (5) añade la línea de liquidez de A4 con tus propios depósitos.
 Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
 
 **Para seguir.** El expediente del caso está en [Ueno Bank Paraguay](../../../case-studies/bank-resolution/ueno-bank-paraguay.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-ueno-bank.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/ueno-bank-matriz-e-itinerario.md). Aquí solo se trabaja la prueba de estrés inversa del proyecto.
+
+### Riesgo macrofinanciero · El canal soberano del Banco Austral
+
+La prueba de esta clase estresa cartera y liquidez. Esta ampliación **añade dos supuestos nuevos**, sin cambiar las
+cifras anteriores: 60 000 de los 120 030 de activos líquidos son bonos soberanos, con duración modificada 4. Se supone
+además que su pérdida de valor llega al capital.
+
+```text
+pérdida = 60 000 × 4 × Δspread
+spread de quiebre = (capital − 11,34 % × APR) / (60 000 × 4)
+```
+
+**Paso a paso.** Con alza de 139 pb la pérdida es 3 336: el ratio del año 2 baja de 8,99 % a cerca de **8,01 %** y la
+holgura de liquidez de 74 332 se reduce en la misma cantidad. Con freno a la originación y aporte (capital 42 740,
+APR 264 100) el banco resiste hasta **533 pb**.
+
+**Cómo se interpreta.** Sin acciones, el banco ya incumplía antes del canal soberano. Con acciones, el margen depende
+de que el aporte ocurra, y el aporte puede fallar en el mismo escenario. **Errores:** contar bonos como colchón sin
+restar su pérdida. **Limitaciones:** duración lineal, activos ponderados constantes y escenarios inventados.
+
+```powershell
+python apps/macrofinancial_risk_lab/cli.py informe --salida informe.md
+```
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -522,6 +548,7 @@ Los síntomas de la tabla describen pruebas de estrés que no informan. Las caus
 4. ¿Qué distancia hay entre el escenario adverso y el punto de quiebre?
 5. ¿Por qué el hallazgo sobre el escalonamiento vale más que el ratio?
 6. ¿Cuánta pérdida adicional de cartera lleva a tu Banco Virtual por debajo del mínimo y por debajo de su mitad, y cambia el resultado con la hipótesis sobre los activos ponderados?
+7. ¿Cuánta alza de spread resiste el Banco Austral con las acciones de gestión y de qué supuestos depende?
 
 ## 📥 Entregable
 
@@ -532,6 +559,7 @@ Guarda en `portfolio/parte-16/clase-15/`:
 - la proyección completa con y sin acciones de gestión;
 - la prueba inversa y las seis decisiones derivadas.
 - la tabla de estrés inverso de tu Banco Virtual con las dos hipótesis de `APR` y la línea de liquidez (caso Ueno, A2 y A4).
+- el informe del laboratorio y la prueba inversa con duración 2, 4 y 7.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -551,6 +579,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - International Monetary Fund (2012). *Macrofinancial Stress Testing: Principles and Practices*. IMF. Traducción del escenario macro a pérdidas del balance.
 - Basel Committee on Banking Supervision (2015). *Guidance on credit risk and accounting for expected credit losses*. BIS. Efecto del escenario sobre la provisión por pérdida esperada.
 - Hull, J. (2018). *Risk Management and Financial Institutions* (5.ª ed.). Wiley. Agregación de los efectos del escenario sobre el capital.
+- Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. Exposición soberana como fuente de riesgo que el escenario debe recoger. <https://www.bis.org/bcbs/publ/d425.htm>
+- Acharya, V., Drechsler, I. y Schnabl, P. (2014). *A Pyrrhic Victory? Bank Bailouts and Sovereign Credit Risk*. Journal of Finance. Coincidencia entre estrés fiscal y estrés bancario en un mismo escenario. <https://doi.org/10.1111/jofi.12206>
 - Verificación local: revisa el escenario adverso publicado por tu supervisor y sus variables, y aplícalo a tu proyecto.
 
 <!-- gen:footer:start -->

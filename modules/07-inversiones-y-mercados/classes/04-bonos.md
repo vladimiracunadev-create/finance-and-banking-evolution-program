@@ -69,6 +69,7 @@ Los tres primeros términos son la estructura del instrumento; los cuatro siguie
 | `curva de rendimientos` | Rendimiento por plazo de emisores equivalentes. Su forma tiene contenido informativo. |
 | `diferencial de crédito (spread)` | Rendimiento adicional sobre un bono soberano de igual plazo. Compensa el riesgo de crédito. |
 | `clasificación de riesgo` | Opinión sobre la capacidad de pago del emisor. No es recomendación de compra. |
+| `spread soberano` | Diferencial de rendimiento de la deuda de un Estado frente a una referencia comparable. |
 
 ## 🧠 Modelo mental
 
@@ -227,6 +228,29 @@ Nota importante sobre el riesgo de tasa: **si se mantiene el bono al vencimiento
 caída de precio no se materializa**. El riesgo de tasa afecta a quien debe vender antes, o a quien
 valora su cartera a mercado, como un banco.
 
+### Riesgo macrofinanciero · Spread soberano, EMBI y CDS: tres precios que no son lo mismo
+
+El **spread** de un bono es su rendimiento menos el de una referencia de igual moneda y plazo. El **EMBI** es una
+familia de índices de J.P. Morgan que resume el diferencial de muchos bonos emergentes en moneda extranjera. Un
+**CDS** es un contrato: se paga una prima anual para cobrar si ocurre un evento de crédito definido.
+
+```text
+prima anual del CDS = nominal × spread
+PD implícita (aproximada) ≈ spread / (1 − recuperación)
+cambio de valor ≈ − duración modificada × valor × Δspread
+```
+
+**Paso a paso.** CDS de 250 pb sobre 10 000 000: **250 000** al año. Spread de 200 pb y recuperación 40 %:
+`0,02 / 0,60` = **3,33 %** anual. Cartera de 60 000 con duración 4 y alza de 139 pb: pérdida de **3 336**.
+
+**Cómo se interpreta.** La probabilidad implícita es **neutral al riesgo**: incluye la prima que exige el mercado y
+no es una frecuencia histórica. **Cuándo se usa:** comparar emisores, valorar cartera y fijar activadores.
+**Errores:** comparar plazos o monedas distintos; leer todo cambio del spread como cambio de solvencia.
+**Limitaciones:** liquidez escasa, composición del índice, riesgo de la contraparte del CDS y licencias de las
+series, que este repositorio no redistribuye.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo valora un bono y calcula su rendimiento al vencimiento. Conviene comprobar el signo de la relación precio-tasa: si el precio sube cuando la tasa sube, hay un error.
@@ -378,6 +402,7 @@ Los síntomas de la tabla describen pérdidas inesperadas en renta fija. La caus
 3. ¿Qué compensa el spread de crédito, además de la pérdida esperada?
 4. ¿Por qué una opción de rescate perjudica al tenedor?
 5. ¿Cuándo el riesgo de tasa de un bono no se materializa?
+6. ¿Qué mezcla un spread además de la probabilidad de incumplimiento?
 
 ## 📥 Entregable
 
@@ -387,6 +412,7 @@ Guarda en `portfolio/parte-08/clase-04/`:
 - la curva precio-rendimiento de un bono en siete puntos;
 - la descomposición del spread de tres bonos reales contra su pérdida esperada;
 - la comparación de rendimiento al vencimiento y al rescate con su decisión.
+- el cálculo de la probabilidad implícita y de la pérdida de valor de una cartera ante un alza de spread.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -406,6 +432,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Hull, J. (2021). *Options, Futures, and Other Derivatives* (11.ª ed.). Pearson. Capítulo 4: tasas cero, forward y valoración de bonos.
 - Moody's / S&P. *Annual Default Study* (informes anuales). Probabilidades de incumplimiento históricas por clasificación.
 - Bank for International Settlements. *BIS Quarterly Review*. Evolución de spreads de crédito por segmento. <https://www.bis.org/publications/qr>
+- Chari, A. y otros (2024). *Sovereign credit spreads, banking fragility, and global factors*. Journal of Financial Stability. Uso de spreads soberanos como variable explicada en economías emergentes. <https://doi.org/10.1016/j.jfs.2024.101235>
+- Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. Discusión sobre la exposición de los bancos a deuda de su propio soberano. <https://www.bis.org/bcbs/publ/d425.htm>
 - Verificación local: usa las emisiones inscritas en el registro del supervisor de valores de tu país y la curva soberana publicada por el banco central.
 
 <!-- gen:footer:start -->

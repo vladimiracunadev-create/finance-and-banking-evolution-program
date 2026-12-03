@@ -26,6 +26,18 @@ versionado sigue [SemVer](https://semver.org/lang/es/).
 
 ### ✨ Añadido
 
+- **Fragilidad bancaria, riesgo de cola y riesgo soberano integrados en 12 clases
+  existentes** (sin añadir ni renumerar clases):
+  [guía](docs/riesgo-macrofinanciero.md),
+  [matriz e itinerario](docs/riesgo-macrofinanciero-matriz-e-itinerario.md),
+  [ejercicios y evaluación](docs/ejercicios-riesgo-macrofinanciero.md), el
+  laboratorio [`macrofinancial_risk_lab`](apps/macrofinancial_risk_lab/README.md)
+  con un panel sintético país-trimestre y un
+  [caso de lectura de una investigación](case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
+  Las cifras de la investigación externa se leyeron en sus archivos y **no se
+  reprodujeron**; no demuestra causalidad ni encontró evidencia de amplificación.
+  No se copió ningún dato de terceros.
+
 - **Espionaje económico, inteligencia financiera y riesgos humanos integrados en
   15 clases existentes** (sin añadir ni renumerar clases): [guía](docs/espionaje-economico-e-inteligencia-financiera.md)
   con el diagnóstico del currículo, el mapa conceptual, la tabla que distingue

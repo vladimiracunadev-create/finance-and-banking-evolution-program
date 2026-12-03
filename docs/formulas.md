@@ -198,6 +198,20 @@ tasa mínima = costo de fondos del plazo
 | Resultado antes de provisiones / activos | La medida de capacidad de generación real |
 | Ratio de cobertura óptimo | `h* = ρ × (σ_S / σ_F)` |
 
+## 13 · Riesgo macrofinanciero
+
+<sub>Partes 6, 8, 11, 12 y 16 · [guía](riesgo-macrofinanciero.md)</sub>
+
+| Concepto | Fórmula | Trampa habitual |
+|---|---|---|
+| Dinámica de la deuda | `Δd ≈ (r − g)/(1 + g) × d − pb + sf` | Mezclar tasa nominal con crecimiento real |
+| Probabilidad implícita | `PD ≈ spread / (1 − recuperación)` | Leerla como frecuencia histórica |
+| Merton | `E = V Φ(d1) − D e^(−rT) Φ(d2)` | Tratar activos y su volatilidad como observados |
+| Distancia al incumplimiento | `DD = (V − punto) / (V × σ_V)` | Creer que mide años |
+| Factor común | `Z_i = √ρ M + √(1 − ρ) ε_i` | Mirar solo la pérdida esperada |
+| Growth-at-Risk | `Q_τ(y_(t+h) \| x_t) = α(τ) + β(τ)' x_t` | Llamarlo peor caso |
+| Efecto marginal | `β1 + β3 C` | Informarlo sin intervalo |
+
 ---
 
 ## ✅ Verificaciones que el programa exige siempre

@@ -29,17 +29,17 @@
 | 3 | Parte 3: Productos y servicios financieros | 14 | 14 | `████████████████████` | 16.0 KB |
 | 4 | Parte 4: Seguridad y consumo financiero | 14 | 14 | `████████████████████` | 17.0 KB |
 | 5 | Parte 5: Contabilidad financiera | 15 | 15 | `████████████████████` | 17.0 KB |
-| 6 | Parte 6: Economía y sistema financiero | 15 | 15 | `████████████████████` | 17.0 KB |
+| 6 | Parte 6: Economía y sistema financiero | 15 | 15 | `████████████████████` | 17.3 KB |
 | 7 | Parte 7: Matemática financiera avanzada | 15 | 15 | `████████████████████` | 16.8 KB |
-| 8 | Parte 8: Inversiones y mercados | 15 | 15 | `████████████████████` | 18.2 KB |
+| 8 | Parte 8: Inversiones y mercados | 15 | 15 | `████████████████████` | 18.4 KB |
 | 9 | Parte 9: Análisis y gestión de crédito | 16 | 16 | `████████████████████` | 20.0 KB |
 | 10 | Parte 10: Operaciones bancarias | 16 | 16 | `████████████████████` | 19.1 KB |
-| 11 | Parte 11: Gestión integral de riesgos | 16 | 16 | `████████████████████` | 21.1 KB |
-| 12 | Parte 12: Regulación, cumplimiento y auditoría | 16 | 16 | `████████████████████` | 22.0 KB |
+| 11 | Parte 11: Gestión integral de riesgos | 16 | 16 | `████████████████████` | 21.9 KB |
+| 12 | Parte 12: Regulación, cumplimiento y auditoría | 16 | 16 | `████████████████████` | 22.2 KB |
 | 13 | Parte 13: Finanzas corporativas y banca empresarial | 14 | 14 | `████████████████████` | 22.6 KB |
 | 14 | Parte 14: Fintech, datos e inteligencia artificial | 14 | 14 | `████████████████████` | 20.9 KB |
-| 15 | Parte 15: Estrategia y dirección bancaria | 14 | 14 | `████████████████████` | 22.3 KB |
-| 16 | Parte 16: Proyecto Banco Virtual | 18 | 18 | `████████████████████` | 20.6 KB |
+| 15 | Parte 15: Estrategia y dirección bancaria | 14 | 14 | `████████████████████` | 22.4 KB |
+| 16 | Parte 16: Proyecto Banco Virtual | 18 | 18 | `████████████████████` | 20.9 KB |
 | 17 | Parte 17: Finanzas abiertas, APIs y economía de datos | 14 | 14 | `████████████████████` | 21.0 KB |
 | 18 | Parte 18: Pagos transfronterizos, remesas y liquidación internacional | 16 | 16 | `████████████████████` | 21.0 KB |
 | 19 | Parte 19: Blockchain y DLT para instituciones financieras | 14 | 14 | `████████████████████` | 20.0 KB |
@@ -47,7 +47,7 @@
 | 21 | Parte 21: Tokenización, FX on-chain y mercados programables | 16 | 16 | `████████████████████` | 19.1 KB |
 | 22 | Parte 22: Regulación de mercados financieros digitales | 22 | 22 | `████████████████████` | 20.0 KB |
 | 23 | Parte 23: Proyecto — banco digital y mercado tokenizado | 18 | 18 | `████████████████████` | 14.4 KB |
-| | **Total** | **356** | **356** | `████████████████████` | **19.0 KB** |
+| | **Total** | **356** | **356** | `████████████████████` | **19.1 KB** |
 
 ## ✅ Qué significa que una clase esté completa
 
@@ -71,10 +71,10 @@ escriben a mano.
 | Laboratorios | 152 | Estructurados |
 | Evaluaciones | 46 | Diagnóstico y final por parte |
 | Proyectos integradores | 23 | Especificados |
-| Aplicaciones didácticas | 12 | Ejecutables con pruebas |
-| Estudios de caso | 39 | Con hechos, fuentes y preguntas |
+| Aplicaciones didácticas | 13 | Ejecutables con pruebas |
+| Estudios de caso | 40 | Con hechos, fuentes y preguntas |
 | Fichas normativas estructuradas | 14 | Con fecha de verificación |
-| Datasets documentados | 11 | Sintéticos, con diccionario |
+| Datasets documentados | 12 | Sintéticos, con diccionario |
 | Adaptación normativa por país | — | Plantilla; cada clase indica qué verificar |
 
 ## 🔍 Cómo verificarlo

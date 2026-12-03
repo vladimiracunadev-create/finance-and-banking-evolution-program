@@ -69,6 +69,7 @@ Los tres primeros términos son el modelo y su control; los cinco siguientes, la
 | `deriva de concepto` | Cambio en la relación entre entradas y resultado. |
 | `sobreajuste` | El modelo aprendió el ruido de la muestra, no el patrón. |
 | `explicabilidad` | Capacidad de justificar una predicción individual. |
+| `regresor estimado` | Variable que proviene de otro modelo y arrastra un error que la segunda estimación no ve. |
 
 ## 🧠 Modelo mental
 
@@ -223,6 +224,29 @@ y su desempeño posterior debe medirse:
 **El modelo como coartada.** Cuando una decisión sale mal, «lo dijo el modelo» no es una explicación: es
 una renuncia a la responsabilidad. El marco de gestión de modelos existe, entre otras razones, para
 mantener identificable a la persona que responde por cada decisión.
+
+### Riesgo macrofinanciero · Validar un cuantil, una alerta temprana y un coeficiente
+
+Un modelo macrofinanciero se valida distinto que un puntaje de crédito: hay pocas crisis y muchas formas de elegir la
+especificación.
+
+```text
+excedencias = períodos peores que el cuantil / períodos evaluados
+P(X ≥ k) = 1 − Σ_(i<k) C(n, i) τ^i (1 − τ)^(n−i)
+```
+
+**Paso a paso.** 40 trimestres y `τ = 5 %`: se esperan 2 excedencias; con 5, `P(X ≥ 5)` = **4,8 %**. Sugiere un
+problema, pero las excedencias suelen agruparse y entonces no son independientes.
+
+**Alerta temprana.** Bajar el umbral reduce crisis no anunciadas y aumenta falsas alarmas; elegirlo es una decisión
+sobre costes. **Regresor estimado:** si una variable sale de un primer modelo, los errores del segundo la tratan
+como exacta; repetir las dos etapas por remuestreo corrige parte del problema.
+
+**Cuándo se aplica:** antes de usar un indicador en un límite. **Errores:** validar dentro de muestra; probar muchos
+cuantiles y horizontes e informar el favorable. **Límite:** con potencia baja, no rechazar el modelo no lo aprueba.
+El [caso de la investigación](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md) muestra cómo el valor p cambia según la inferencia.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -424,6 +448,7 @@ Los síntomas de la tabla describen modelos que fallaron en producción. Las cau
 3. ¿Por qué un modelo puede discriminar bien y estar mal calibrado?
 4. ¿Qué es la fuga de información y por qué produce modelos excelentes que fallan?
 5. ¿Qué indica una tasa de anulación de cero?
+6. ¿Por qué cinco excedencias de un mismo episodio informan menos que cinco independientes?
 
 ## 📥 Entregable
 
@@ -433,6 +458,7 @@ Guarda en `portfolio/parte-11/clase-12/`:
 - el índice de estabilidad descompuesto por variable;
 - el diagnóstico del tipo de deriva con su evidencia;
 - el documento de dominio de aplicación del modelo.
+- el backtest del ejercicio E11 y una regla escrita de qué se hace si se repite.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -452,6 +478,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Basel Committee on Banking Supervision (2005). *Studies on the Validation of Internal Rating Systems*. BIS. Criterios de validación de sistemas internos de calificación. <https://www.bis.org/publ/bcbs_wp14.htm>
 - Siddiqi, N. (2017). *Intelligent Credit Scoring* (2.ª ed.). Wiley. Desarrollo, validación y monitoreo.
 - Hastie, T., Tibshirani, R. y Friedman, J. (2009). *The Elements of Statistical Learning* (2.ª ed.). Springer. Sobreajuste y validación.
+- Pagan, A. (1984). *Econometric Issues in the Analysis of Regressions with Generated Regressors*. International Economic Review. Problema de inferencia cuando una variable explicativa fue estimada antes. <https://doi.org/10.2307/2648877>
+- Cameron, A., Gelbach, J. y Miller, D. (2008). *Bootstrap-Based Improvements for Inference with Clustered Errors*. Review of Economics and Statistics. Corrección de la inferencia cuando hay pocos grupos. <https://doi.org/10.1162/rest.90.3.414>
 - Verificación local: revisa las exigencias de validación independiente, revalidación y aprobación de modelos que aplica tu supervisor.
 
 <!-- gen:footer:start -->

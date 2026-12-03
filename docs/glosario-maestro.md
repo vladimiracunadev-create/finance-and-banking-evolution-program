@@ -5,7 +5,7 @@
 
 **Todos los conceptos centrales del programa en un solo documento, con su definicion y la clase donde se estudian.**
 
-[![terminos](https://img.shields.io/badge/t%C3%A9rminos-2232-7c5cff?style=flat-square)](glosario-maestro.md)
+[![terminos](https://img.shields.io/badge/t%C3%A9rminos-2243-7c5cff?style=flat-square)](glosario-maestro.md)
 [![transversales](https://img.shields.io/badge/transversales-75%20con%20ejemplo-2e8b57?style=flat-square)](glosario-maestro.md)
 [![generado por](https://img.shields.io/badge/generado%20por-build__glossary.py-007c83?style=flat-square)](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/tools/build_glossary.py)
 
@@ -50,7 +50,7 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
 
-**2232 términos** de las 356 clases del programa. **75** son transversales y llevan entrada ampliada.
+**2243 términos** de las 356 clases del programa. **75** son transversales y llevan entrada ampliada.
 
 <h2 id="a">A</h2>
 
@@ -119,6 +119,16 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Registro de quién decidió y con qué información
 - **Dónde se estudia.** [23.18](../modules/22-proyecto-banco-digital-y-mercado-tokenizado/classes/18-defensa-ante-el-comite.md)
+
+### activador
+
+- **Definición.** Condición observable y acordada de antemano que obliga a decidir o revisar.
+- **Dónde se estudia.** [15.9](../modules/14-estrategia-y-direccion-bancaria/classes/09-gobierno-corporativo.md)
+
+### activador previo
+
+- **Definición.** Umbral acordado antes de la crisis, ligado a una acción y a un responsable.
+- **Dónde se estudia.** [16.17](../modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md)
 
 ### actividad declarada
 
@@ -1333,6 +1343,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Subconjunto de participantes que comparte datos
 - **Dónde se estudia.** [19.10](../modules/18-blockchain-y-dlt-para-instituciones-financieras/classes/10-privacidad-y-pruebas-criptograficas.md)
 
+### canal soberano
+
+- **Definición.** Pérdida de capital y liquidez que llega por los bonos del Estado en el balance.
+- **Dónde se estudia.** [16.15](../modules/15-proyecto-banco-virtual/classes/15-prueba-de-estres-del-banco.md)
+
 ### canibalización
 
 - **Definición.** Pérdida de ventas de productos existentes por el nuevo.
@@ -2200,6 +2215,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Exposición grande a un sector, región o producto.
 - **Dónde se estudia.** [11.3](../modules/10-gestion-integral-de-riesgos/classes/03-riesgo-de-credito-de-cartera.md)
+
+### concentración soberana
+
+- **Definición.** Peso de la deuda de un Estado en el balance de un banco frente a su capital.
+- **Dónde se estudia.** [11.8](../modules/10-gestion-integral-de-riesgos/classes/08-riesgo-pais-y-de-contraparte.md)
 
 ### conciliación ⭐
 
@@ -4038,6 +4058,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Cupo menos lo usado. No es dinero propio: es deuda potencial.
 - **Dónde se estudia.** [3.6](../modules/02-productos-y-servicios-financieros/classes/06-lineas-de-credito.md)
 
+### distancia al incumplimiento
+
+- **Definición.** Número de desviaciones que separan el valor de los activos del punto de quiebre.
+- **Dónde se estudia.** [11.3](../modules/10-gestion-integral-de-riesgos/classes/03-riesgo-de-credito-de-cartera.md)
+
 ### distancia al requerimiento
 
 - **Definición.** Holgura entre el capital actual y el exigido.
@@ -5591,6 +5616,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Empresa tecnológica de gran escala que entra en finanzas.
 - **Dónde se estudia.** [14.1](../modules/13-fintech-datos-e-inteligencia-artificial/classes/01-que-es-fintech.md)
 
+### Growth-at-Risk
+
+- **Definición.** Cuantil bajo del crecimiento futuro condicionado al estado actual de la economía.
+- **Dónde se estudia.** [11.6](../modules/10-gestion-integral-de-riesgos/classes/06-riesgo-de-mercado-y-valor-en-riesgo.md)
+
 ### grupo 1
 
 - **Definición.** Activos tokenizados y referenciados que superan la prueba
@@ -5920,7 +5950,8 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 ### indicador de seguimiento
 
 - **Definición.** Variable que confirmará o refutará el escenario, con umbral definido.
-- **Dónde se estudia.** [6.15](../modules/05-economia-y-sistema-financiero/classes/15-proyecto-informe-macrofinanciero.md)
+- **También.** Medida que alerta y obliga a revisar, sin ser por sí misma un requerimiento.
+- **Dónde se estudia.** [6.15](../modules/05-economia-y-sistema-financiero/classes/15-proyecto-informe-macrofinanciero.md) · [12.7](../modules/11-regulacion-cumplimiento-y-auditoria/classes/07-proceso-supervisor-pilar-2.md)
 
 ### indicador principal
 
@@ -6192,6 +6223,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Efecto conjunto mayor que la suma de los efectos separados.
 - **Dónde se estudia.** [11.16](../modules/10-gestion-integral-de-riesgos/classes/16-comite-de-riesgos-e-integracion.md)
+
+### interacción entre riesgos
+
+- **Definición.** Que el efecto asociado a un riesgo dependa del nivel de otro; no es lo mismo que coincidir.
+- **Dónde se estudia.** [11.13](../modules/10-gestion-integral-de-riesgos/classes/13-pruebas-de-estres.md)
 
 ### interconexión
 
@@ -9379,6 +9415,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 - **Definición.** Obligación de que los datos acompañen la transferencia
 - **Dónde se estudia.** [18.14](../modules/17-pagos-transfronterizos-remesas-y-liquidacion/classes/14-stablecoins-y-pagos-internacionales.md)
 
+### regresor estimado
+
+- **Definición.** Variable que proviene de otro modelo y arrastra un error que la segunda estimación no ve.
+- **Dónde se estudia.** [11.12](../modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md)
+
 ### regulación de conducta
 
 - **Definición.** Protege al cliente y la integridad del mercado.
@@ -9968,6 +10009,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Riesgo de que el tipo se mueva antes de liquidar
 - **Dónde se estudia.** [18.9](../modules/17-pagos-transfronterizos-remesas-y-liquidacion/classes/09-fx-dentro-de-un-pago-transfronterizo.md)
+
+### riesgo de cola del crecimiento
+
+- **Definición.** Qué tan bajo puede ser el crecimiento en los períodos desfavorables, dado el estado actual.
+- **Dónde se estudia.** [6.8](../modules/05-economia-y-sistema-financiero/classes/08-ciclos-economicos.md)
 
 ### riesgo de conducta
 
@@ -10782,6 +10828,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** Condición bajo la cual la deuda sobre PIB no crece indefinidamente.
 - **Dónde se estudia.** [6.9](../modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md)
+
+### spread soberano
+
+- **Definición.** Diferencial de rendimiento de la deuda de un Estado frente a una referencia comparable.
+- **Dónde se estudia.** [8.4](../modules/07-inversiones-y-mercados/classes/04-bonos.md)
 
 ### stablecoin
 
@@ -11802,6 +11853,11 @@ precisamente porque significan algo ligeramente distinto en cada parte.
 
 - **Definición.** El código de autenticación depende del importe y del beneficiario
 - **Dónde se estudia.** [17.11](../modules/16-finanzas-abiertas-apis-y-economia-de-datos/classes/11-autenticacion-reforzada-fraude-y-responsabilidad.md)
+
+### vínculo banca-soberano
+
+- **Definición.** Transmisión en dos direcciones entre la salud de los bancos y la de las finanzas públicas.
+- **Dónde se estudia.** [6.9](../modules/05-economia-y-sistema-financiero/classes/09-politica-fiscal.md)
 
 ### vishing
 

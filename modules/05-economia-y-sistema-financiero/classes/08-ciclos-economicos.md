@@ -69,6 +69,7 @@ Los tres primeros términos describen el ciclo y su medición; los cinco siguien
 | `indicador rezagado` | Se mueve después: desempleo, morosidad, inflación subyacente. |
 | `prociclicidad` | Tendencia del crédito a amplificar el ciclo: crece en expansión y se contrae en recesión. |
 | `ciclo financiero` | Fluctuación conjunta de crédito y precios de activos. Más largo que el ciclo económico. |
+| `riesgo de cola del crecimiento` | Qué tan bajo puede ser el crecimiento en los períodos desfavorables, dado el estado actual. |
 
 ## 🧠 Modelo mental
 
@@ -183,6 +184,28 @@ Cada fase del ciclo produce efectos previsibles sobre una cartera de crédito. L
 La fila crítica es la segunda: **endurecer cuando todo se ve bien** es contraintuitivo y es
 precisamente cuando produce más valor. Los créditos originados en el peak del ciclo son los que
 concentran las pérdidas de la recesión siguiente, un resultado documentado de forma consistente.
+
+### Riesgo macrofinanciero · Ciclo financiero y riesgo de cola: cuando la media no avisa
+
+El ciclo del producto se resume en una trayectoria esperada. A un banco le importa además **qué tan mal podría
+ir**. El **ciclo financiero** (crédito, precios de activos y condiciones de financiamiento) suele ser más largo
+que el del producto, y su fase expansiva acumula la fragilidad que se ve en la contracción.
+
+**Cómo se calcula, desde lo elemental.** Anota el crecimiento de veinte períodos y ordénalo: el peor de los veinte
+es una primera aproximación al cuantil del 5 %. Después separa los períodos con crédito caro de los de crédito
+holgado y repite en cada grupo.
+
+| Grupo sintético | Crecimiento medio | Peor de 20 |
+|---|---:|---:|
+| Condiciones holgadas | 3,0 % | 1,0 % |
+| Condiciones estrechas | 2,0 % | −2,5 % |
+
+La media cae 1 punto y la cola 3,5. **Interpretación:** las condiciones financieras informan más sobre lo malo que
+puede pasar que sobre lo que se espera. **Error habitual:** leer el peor de veinte como «el peor posible».
+**Límite:** veinte datos no identifican un cuantil con precisión y las crisis son pocas y distintas entre sí.
+La versión formal, la regresión cuantílica, se estudia en la clase 6 de la Parte 11.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -308,6 +331,7 @@ Los síntomas de la tabla describen decisiones tomadas con el ciclo equivocado. 
 3. Explica los cuatro mecanismos de la prociclicidad del crédito.
 4. ¿Qué diferencia hay entre ciclo económico y ciclo financiero?
 5. ¿Por qué endurecer la originación en el peak es la decisión más valiosa y la más difícil?
+6. ¿Por qué el crecimiento esperado puede casi no cambiar mientras la cola empeora mucho?
 
 ## 📥 Entregable
 
@@ -317,6 +341,7 @@ Guarda en `portfolio/parte-06/clase-08/`:
 - el diagnóstico de fase del ciclo de tu país con evidencia de los tres tipos;
 - la brecha crédito/PIB calculada con su fuente;
 - la política de originación y provisiones propuesta para la fase identificada.
+- una tabla con media y peor resultado en dos estados financieros, con una frase sobre sus límites.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -336,6 +361,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Borio, C. (2014). "The financial cycle and macroeconomics: What have we learnt?". *Journal of Banking & Finance*, 45. Distinción entre ciclo económico y financiero.
 - Basel Committee on Banking Supervision (2010). *Guidance for national authorities operating the countercyclical capital buffer*. BIS. Brecha crédito/PIB como indicador. <https://www.bis.org/publ/bcbs187.htm>
 - Estrella, A. y Mishkin, F. (1998). "Predicting U.S. Recessions: Financial Variables as Leading Indicators". *Review of Economics and Statistics*. Poder predictivo de la curva de tasas.
+- Adrian, T., Boyarchenko, N. y Giannone, D. (2019). *Vulnerable Growth*. American Economic Review. Idea de que las condiciones financieras mueven sobre todo la cola inferior del crecimiento. <https://doi.org/10.1257/aer.20161923>
+- Reinhart, C. y Rogoff, K. (2011). *From Financial Crash to Debt Crisis*. American Economic Review. Secuencia histórica entre auge de crédito, crisis bancaria y deuda. <https://doi.org/10.1257/aer.101.5.1676>
 - Verificación local: obtén del banco central de tu país los indicadores adelantados publicados, el estado del colchón contracíclico y la serie de crédito sobre PIB.
 
 <!-- gen:footer:start -->

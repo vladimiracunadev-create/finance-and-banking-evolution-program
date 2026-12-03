@@ -69,6 +69,7 @@ Los cuatro primeros términos son la estructura de crisis; los cuatro siguientes
 | `función de mantener` | Alguien que sigue operando el banco. |
 | `revisión posterior` | Análisis del evento sin atribuir culpa. |
 | `capacidad de respuesta` | Lo que existe antes, no lo que se improvisa. |
+| `activador previo` | Umbral acordado antes de la crisis, ligado a una acción y a un responsable. |
 
 ## 🧠 Modelo mental
 
@@ -228,6 +229,25 @@ incertidumbres.
 Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
 
 **Para seguir.** El expediente del caso está en [Ueno Bank Paraguay](../../../case-studies/bank-resolution/ueno-bank-paraguay.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-ueno-bank.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/ueno-bank-matriz-e-itinerario.md). Aquí solo se trabaja la simulación educativa del proceso de resolución.
+
+### Riesgo macrofinanciero · Activadores macrofinancieros antes de la crisis
+
+La simulación empieza cuando el problema ya es visible. Unos activadores acordados antes permiten actuar cuando
+todavía hay opciones. Los umbrales siguientes son **supuestos del ejercicio**.
+
+| Activador | Umbral sintético | Acción acordada |
+|---|---|---|
+| Alza de spread soberano en un trimestre | 100 pb | Revisar concentración y colateral |
+| Alza acumulada | 300 pb | Convocar comité de crisis y plan de liquidez |
+| GaR 5 % del escenario | Negativo | Endurecer originación en segmentos cíclicos |
+| CET1 proyectado | Bajo 14 % | Formalizar el aporte comprometido |
+
+**Paso a paso.** Corre el informe del laboratorio, compara cada escenario con la tabla y anota qué se habría activado
+primero. **Interpretación:** una alerta que no cambia ninguna acción no sirve. **Errores:** fijar el umbral después de
+ver el dato; comunicar un escenario como pronóstico. **Límite:** las crisis pueden llegar sin que ningún activador
+salte, por ejemplo por un fraude o una corrida repentina.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -533,6 +553,7 @@ Los síntomas de la tabla describen crisis agravadas por su gestión. Las causas
 4. ¿Cuál es la función que más se olvida durante una crisis?
 5. ¿Qué debe existir para cada vulnerabilidad conocida?
 6. En la simulación de resolución, ¿qué dato habría cambiado tu decisión como autoridad y por qué?
+7. ¿Qué se pierde si los activadores se definen cuando la crisis ya empezó?
 
 ## 📥 Entregable
 
@@ -543,6 +564,7 @@ Guarda en `portfolio/parte-16/clase-17/`:
 - las acciones ordenadas por efecto directo y de señal;
 - el mensaje público redactado y la revisión posterior con sus compromisos.
 - las decisiones de los tres turnos de la simulación de resolución, con supuestos e incertidumbres (caso Ueno).
+- la tabla de activadores aplicada a los tres escenarios y el mensaje al directorio sin pronósticos.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -562,6 +584,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Bank for International Settlements (2023). *Annual Economic Report*, capítulo sobre las turbulencias bancarias de 2023.
 - European Banking Authority (2014). *Guidelines on the range of scenarios to be used in recovery plans*. EBA. Disparadores y opciones del plan de recuperación. <https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/recovery-resolution-and-dgs/guidelines-range>
 - Financial Stability Board (2020). *Effective Practices for Cyber Incident Response and Recovery*. FSB. Secuencia de respuesta y comunicación ante el incidente.
+- Adrian, T., Boyarchenko, N. y Giannone, D. (2019). *Vulnerable Growth*. American Economic Review. Cuantil de crecimiento como activador de revisión, no como predicción. <https://doi.org/10.1257/aer.20161923>
+- Reinhart, C. y Rogoff, K. (2011). *From Financial Crash to Debt Crisis*. American Economic Review. Encadenamiento histórico entre crisis bancaria y crisis de deuda. <https://doi.org/10.1257/aer.101.5.1676>
 - Verificación local: revisa las obligaciones de notificación al supervisor en situaciones de tensión y los plazos aplicables.
 
 <!-- gen:footer:start -->

@@ -109,6 +109,10 @@ prerrequisitos.
 | 🟣 | Medir crédito, liquidez, mercado, operacional y modelo | 11 |
 | 🟠 | Definir apetito, límites, capital económico y estrés | 11 · 16 |
 
+La [ruta de riesgo macrofinanciero](riesgo-macrofinanciero-matriz-e-itinerario.md) añade a estos niveles: calcular
+distancia al incumplimiento y spread implícito, interpretar un cuantil condicional y separar asociación, causa y
+resultado no concluyente.
+
 ### ⚙️ Operaciones bancarias
 
 | Nivel | Sabe hacer | Parte |

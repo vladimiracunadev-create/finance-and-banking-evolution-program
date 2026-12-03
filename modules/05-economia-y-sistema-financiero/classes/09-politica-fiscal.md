@@ -69,6 +69,7 @@ Los tres primeros términos son la postura fiscal y su medición; los cuatro sig
 | `multiplicador fiscal` | Cuánto aumenta el PIB por cada unidad de gasto público adicional. |
 | `efecto desplazamiento` | El endeudamiento público eleva las tasas y reduce la inversión privada. |
 | `sostenibilidad de la deuda` | Condición bajo la cual la deuda sobre PIB no crece indefinidamente. |
+| `vínculo banca-soberano` | Transmisión en dos direcciones entre la salud de los bancos y la de las finanzas públicas. |
 
 ## 🧠 Modelo mental
 
@@ -205,6 +206,28 @@ La concentración en deuda soberana crea además el llamado **vínculo soberano-
 pública se deteriora, los bancos que la tienen en su balance se deterioran con ella, y como el Estado
 es el garante último del sistema bancario, el problema se retroalimenta.
 
+### Riesgo macrofinanciero · Banca y finanzas públicas: el círculo en dos direcciones
+
+La deuda pública no evoluciona solo con el presupuesto. Un rescate o una garantía ejecutada la aumenta de golpe, y
+los bancos suelen tener bonos del mismo Estado que los respalda.
+
+```text
+Δd ≈ [(r − g) / (1 + g)] × d − pb + sf
+
+d deuda/producto · r tasa real · g crecimiento real
+pb superávit primario · sf rescates, garantías y valoración
+```
+
+**Paso a paso.** Con `d = 60`, `r = 6 %`, `g = 2 %` y `pb = 0,5`: el término de tasa y crecimiento es 2,35 y la deuda
+sube **1,85 puntos**. Si además el Estado inyecta 4 puntos a la banca (`sf = 4`), sube **5,85**.
+
+**Cómo se interpreta.** El superávit que estabiliza la deuda es 2,35. Cuanto mayor es `r − g`, más caro es no
+tenerlo. **Cuándo se usa:** para evaluar el espacio fiscal que respaldaría a la banca en una crisis.
+**Errores:** mezclar tasa nominal con crecimiento real; olvidar los pasivos contingentes. **Límite:** es una
+identidad contable; no fija el nivel de deuda a partir del cual un país deja de pagar.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo estima el efecto de un paquete fiscal sobre el producto y sobre las tasas. Conviene seguir las dos direcciones: el efecto neto sobre un banco depende de cuál domine.
@@ -336,6 +359,7 @@ Los síntomas de la tabla describen juicios equivocados sobre la política fisca
 3. Escribe la condición de estabilización de la deuda e interprétala.
 4. ¿Qué es el vínculo soberano-bancario y por qué preocupa?
 5. Un paquete fiscal expansivo: nombra dos efectos positivos y dos negativos para un banco.
+6. ¿Por qué una crisis bancaria puede subir la deuda pública sin que cambie el presupuesto ordinario?
 
 ## 📥 Entregable
 
@@ -345,6 +369,7 @@ Guarda en `portfolio/parte-06/clase-09/`:
 - la condición de estabilización de la deuda calculada con datos actuales y su fuente;
 - la estimación del multiplicador de un paquete real con su justificación;
 - la evaluación línea por línea del efecto sobre un banco.
+- la dinámica de deuda con y sin apoyo a la banca, con sus supuestos.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -364,6 +389,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Blanchard, O. y Leigh, D. (2013). "Growth Forecast Errors and Fiscal Multipliers". *American Economic Review*. Evidencia sobre la magnitud de los multiplicadores.
 - Acharya, V., Drechsler, I. y Schnabl, P. (2014). "A Pyrrhic Victory? Bank Bailouts and Sovereign Credit Risk". *Journal of Finance*. Vínculo soberano-bancario.
 - Bank for International Settlements (2023). *Annual Economic Report*, capítulo sobre política fiscal y estabilidad financiera.
+- Reinhart, C. y Rogoff, K. (2011). *From Financial Crash to Debt Crisis*. American Economic Review. Evidencia histórica sobre el aumento de la deuda tras crisis bancarias. <https://doi.org/10.1257/aer.101.5.1676>
 - Verificación local: descarga el informe de finanzas públicas de tu país, su balance estructural y la trayectoria proyectada de deuda sobre PIB.
 
 <!-- gen:footer:start -->

@@ -1,0 +1,58 @@
+# Laboratorio de riesgo macrofinanciero
+
+Aproximaciones educativas, con la biblioteca estándar y sin red, de los métodos de la
+[guía de riesgo macrofinanciero](../../docs/riesgo-macrofinanciero.md).
+
+> ## Aviso
+>
+> Datos **sintéticos**. No estima nada sobre ningún país o banco, no pronostica
+> crisis, no reproduce ningún estudio y no constituye asesoría ni requerimiento
+> regulatorio.
+
+## Uso
+
+Informe reproducible para el comité de riesgos:
+
+```bash
+python apps/macrofinancial_risk_lab/cli.py informe --salida informe.md
+```
+
+Distancia al incumplimiento de Merton:
+
+```bash
+python apps/macrofinancial_risk_lab/cli.py merton --capital 12 --vol 0.4 --deuda 100
+```
+
+Escenarios normal, adverso y extremo:
+
+```bash
+python apps/macrofinancial_risk_lab/cli.py escenarios
+```
+
+Panel con interacción:
+
+```bash
+python apps/macrofinancial_risk_lab/cli.py panel
+```
+
+## Módulos
+
+| Módulo | Qué hace | Simplificación |
+|---|---|---|
+| `datos.py` | Genera y lee el panel | Proceso generador lineal y conocido |
+| `merton.py` | Merton y punto de incumplimiento tipo KMV | Un vencimiento, volatilidad constante |
+| `conjunta.py` | Pérdida conjunta con un factor | Sin red interbancaria ni ventas forzadas |
+| `cuantiles.py` | Regresión cuantílica y GaR | Mínimos cuadrados reponderados |
+| `panel.py` | Efectos fijos y errores agrupados | Sin efectos de tiempo ni *wild bootstrap* |
+| `analisis.py` | Bootstrap en dos etapas y sensibilidad | Pocas repeticiones |
+| `escenarios.py` | Escenarios y canal soberano del Banco Austral | Duración lineal, activos ponderados constantes |
+| `informe.py` | Informe con gráficos de texto | Sin interfaz gráfica |
+
+## Pruebas
+
+```bash
+python -m pytest tests/test_macrofinancial_risk_lab.py -q
+```
+
+Las pruebas `documenta_el_problema` fijan dos trampas: la pérdida esperada no ve la
+correlación, y una interacción no concluyente no se convierte en amplificación.

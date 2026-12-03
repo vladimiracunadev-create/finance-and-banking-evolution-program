@@ -177,7 +177,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 
 | Emisor o editorial | Obras | Con enlace | Partes |
 |---|---:|---:|---|
-| Comité de Supervisión Bancaria de Basilea (BCBS) | 53 | 53 | 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 |
+| Comité de Supervisión Bancaria de Basilea (BCBS) | 54 | 54 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 |
 | Banco de Pagos Internacionales (BIS) | 33 | 32 | 1, 3, 6, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 |
 | Comisión para el Mercado Financiero (CMF, Chile) | 31 | 31 | 17, 20, 21, 22, 23 |
 | Consejo de Estabilidad Financiera (FSB) | 29 | 29 | 3, 4, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 |
@@ -185,34 +185,34 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Organización para la Cooperación y el Desarrollo Económicos (OCDE) | 25 | 16 | 1, 2, 3, 4, 6, 9, 10, 12, 13, 14, 15, 16, 17, 20, 21, 22, 23 |
 | Comité de Pagos e Infraestructuras de Mercado (CPMI) | 23 | 23 | 3, 4, 8, 10, 11, 14, 16, 17, 18, 19, 20, 21, 22, 23 |
 | IFRS Foundation | 22 | 17 | 1, 2, 5, 7, 9, 11, 12, 13, 15, 16, 17, 18, 20 |
-| Wiley | 22 | 16 | 1, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 15, 16 |
+| Wiley | 22 | 18 | 1, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 15, 16 |
 | Autoridad Bancaria Europea (EBA) | 21 | 21 | 4, 9, 10, 11, 12, 13, 14, 15, 16, 17, 22 |
-| McGraw-Hill | 21 | 15 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16 |
+| McGraw-Hill | 21 | 20 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16 |
 | Unión Europea (EUR-Lex) | 20 | 16 | 3, 4, 9, 12, 14, 17, 19, 20, 21, 22, 23 |
 | Organización Internacional de Normalización (ISO) | 17 | 9 | 4, 10, 11, 12, 14, 17, 18, 19, 21 |
 | Fondo Monetario Internacional (FMI) | 16 | 7 | 1, 6, 9, 11, 12, 13, 16, 22 |
 | Organización Internacional de Comisiones de Valores (IOSCO) | 16 | 14 | 3, 4, 8, 13, 14, 15, 19, 20, 21, 22, 23 |
 | NIST (Estados Unidos) | 15 | 13 | 4, 11, 12, 14, 17, 19, 20, 23 |
-| Journal of Finance | 13 | 9 | 3, 6, 8, 9, 11, 13 |
-| Pearson | 13 | 9 | 1, 2, 3, 5, 6, 7, 8, 11, 12, 16 |
+| Journal of Finance | 14 | 10 | 3, 6, 8, 9, 11, 13, 15, 16 |
+| Pearson | 13 | 13 | 1, 2, 3, 5, 6, 7, 8, 11, 12, 16 |
 | Banco Mundial | 12 | 3 | 1, 2, 3, 4, 9, 10, 12, 13, 14, 15, 16, 18 |
 | Consumer Financial Protection Bureau (CFPB) | 12 | 1 | 2, 3, 4, 9, 10, 12, 14 |
 | IETF | 9 | 9 | 17 |
+| American Economic Review | 7 | 4 | 3, 5, 6, 11, 13, 15, 16 |
 | Banco Central de Chile | 7 | 7 | 17, 18, 20, 22 |
 | Biblioteca del Congreso Nacional de Chile | 7 | 7 | 2, 5, 7, 8, 9, 10, 11, 12, 13, 15, 17, 20, 22, 23 |
 | Cámara de Comercio Internacional (ICC) | 7 | 3 | 10, 13, 18 |
 | Financial Analysts Journal | 7 | 4 | 3, 8 |
 | MIT Press | 7 | 3 | 1, 3, 6, 7, 8, 10, 12, 13, 14 |
-| Princeton University Press | 7 | 4 | 2, 4, 6, 10, 12, 14, 15 |
+| Princeton University Press | 7 | 5 | 2, 4, 6, 10, 12, 14, 15 |
 | OpenID Foundation | 6 | 6 | 17 |
-| American Economic Review | 5 | 2 | 3, 5, 6, 13 |
 | IAASB (IFAC) | 5 | 4 | 5, 10, 12 |
 | Journal of Financial Economics | 4 | 3 | 7, 8, 13 |
 | Reserva Federal de los Estados Unidos | 4 | 1 | 1, 2, 3, 7, 9, 11, 14, 16 |
 | Agencia de la Unión Europea para la Ciberseguridad (ENISA) | 3 | 3 | 4, 19 |
 | Banco Central Europeo (BCE) | 3 | 0 | 6, 14, 15 |
 | Cambridge University Press | 3 | 2 | 6, 14 |
-| Cengage | 3 | 1 | 1, 2, 3, 5, 6, 13 |
+| Cengage | 3 | 2 | 1, 2, 3, 5, 6, 13 |
 | Financial Conduct Authority (FCA) | 3 | 2 | 10, 12, 15, 16 |
 | Grupo Wolfsberg | 3 | 3 | 9, 12, 18 |
 | Harvard Business Review | 3 | 0 | 14, 15, 16 |
@@ -223,7 +223,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Review of Financial Studies | 3 | 3 | 2, 8, 14 |
 | Securities and Exchange Commission (SEC) | 3 | 3 | 4, 13, 15 |
 | Unidad de Análisis Financiero (UAF, Chile) | 3 | 3 | 17, 18, 22 |
-| Academic Press | 2 | 1 | 7, 13 |
+| Academic Press | 2 | 2 | 7, 13 |
 | Asociación Internacional de Supervisores de Seguros (IAIS) | 2 | 2 | 2, 3, 17 |
 | Autoridad Europea de Valores y Mercados (ESMA) | 2 | 2 | 15, 22 |
 | Bank of England | 2 | 1 | 11, 14 |
@@ -232,6 +232,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Comisión Europea | 2 | 1 | 4, 22 |
 | Comité Europeo de Protección de Datos (EDPB) | 2 | 2 | 17 |
 | DOJ | 2 | 2 | 12, 22 |
+| Econometrica | 2 | 2 | 8, 11 |
 | Federal Trade Commission (FTC) | 2 | 1 | 4, 6 |
 | Harvard Business School Press | 2 | 0 | 15, 16 |
 | Institute of Internal Auditors (IIA) | 2 | 2 | 9, 11, 12, 15, 16 |
@@ -239,13 +240,14 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Journal of Banking & Finance | 2 | 2 | 6, 13 |
 | Journal of Marketing Research | 2 | 2 | 2 |
 | Journal of Political Economy | 2 | 1 | 1, 2, 11 |
+| NBER | 2 | 1 | 7, 11 |
 | O'Reilly | 2 | 2 | 14, 16 |
 | OWASP Foundation | 2 | 2 | 17, 19 |
 | Review of Economics and Statistics | 2 | 1 | 6, 7 |
-| Routledge | 2 | 0 | 6, 15, 16 |
+| Routledge | 2 | 1 | 6, 15, 16 |
 | SWIFT | 2 | 2 | 18 |
 | Servicio de Impuestos Internos (Chile) | 2 | 2 | 9, 20 |
-| Springer | 2 | 0 | 7, 11 |
+| Springer | 2 | 2 | 7, 11 |
 | UNCITRAL (Naciones Unidas) | 2 | 1 | 3, 13 |
 | 19.ª CIET | 1 | 1 | 6 |
 | ACM SIGACT News | 1 | 0 | 19 |
@@ -260,7 +262,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | BCP | 1 | 1 | 12 |
 | BIS Occasional Paper 10 | 1 | 1 | 10, 15, 16 |
 | BIS Working Papers | 1 | 1 | 6 |
-| Bagehot, W. | 1 | 0 | 6 |
+| Bagehot, W. | 1 | 1 | 6 |
 | Banco Central de Reserva de El Salvador | 1 | 1 | 22 |
 | Banco Central do Brasil | 1 | 1 | 17 |
 | Bank of England Quarterly Bulletin | 1 | 1 | 6 |
@@ -268,6 +270,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Business Horizons | 1 | 1 | 7 |
 | CFP Board | 1 | 1 | 2 |
 | CRC Press | 1 | 1 | 4 |
+| Cameron, A. | 1 | 1 | 11 |
 | Carnegie-Rochester Conference Series | 1 | 1 | 6 |
 | Columbia Business School | 1 | 0 | 8 |
 | Comisión Nacional de Activos Digitales (El Salvador) | 1 | 1 | 22 |
@@ -278,10 +281,9 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Debate | 1 | 0 | 1, 8 |
 | Deloitte | 1 | 0 | 10 |
 | Deusto | 1 | 0 | 8 |
-| Econometrica | 1 | 1 | 8 |
 | Economic Inquiry | 1 | 1 | 2 |
 | Economic Policy | 1 | 1 | 6, 11 |
-| Elsevier | 1 | 0 | 1, 7 |
+| Elsevier | 1 | 1 | 1, 7 |
 | Equator Principles Association | 1 | 1 | 13 |
 | European Journal of Operational Research | 1 | 1 | 15 |
 | European Spreadsheet Risks Interest Group | 1 | 1 | 7 |
@@ -300,7 +302,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Hansard | 1 | 1 | 11 |
 | Harper Business | 1 | 0 | 4 |
 | HarperCollins | 1 | 1 | 2 |
-| Harvard Business Review Press | 1 | 0 | 10 |
+| Harvard Business Review Press | 1 | 1 | 10 |
 | Houghton Mifflin | 1 | 1 | 11 |
 | IEEE Symposium on Security and Privacy | 1 | 1 | 4 |
 | IESE | 1 | 0 | 13 |
@@ -308,17 +310,19 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | ISDA | 1 | 0 | 11 |
 | IT Revolution | 1 | 1 | 14, 16 |
 | ITCS 2017 | 1 | 0 | 14 |
+| International Economic Review | 1 | 1 | 11 |
 | Internet Engineering Task Force | 1 | 1 | 17 |
 | Journal of Applied Corporate Finance | 1 | 1 | 10 |
 | Journal of Economic Perspectives | 1 | 1 | 6 |
 | Journal of Economic Theory | 1 | 1 | 10 |
 | Journal of Financial Intermediation | 1 | 1 | 13 |
 | Journal of Financial Planning | 1 | 0 | 2 |
+| Journal of Financial Stability | 1 | 1 | 8, 11, 12 |
 | Journal of Financial and Quantitative Analysis | 1 | 1 | 8 |
 | Journal of Investment Management | 1 | 0 | 8 |
 | Journal of Legal Studies | 1 | 0 | 6 |
 | Journal of Portfolio Management | 1 | 0 | 8 |
-| Kogan Page | 1 | 0 | 10 |
+| Kogan Page | 1 | 1 | 10 |
 | Little, Brown | 1 | 0 | 16 |
 | Loan Market Association | 1 | 0 | 13 |
 | Macmillan | 1 | 0 | 1, 3 |
@@ -329,7 +333,6 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Merkle, R. | 1 | 0 | 19 |
 | Moody's Investors Service | 1 | 0 | 8 |
 | NBC News | 1 | 1 | 15 |
-| NBER | 1 | 0 | 7 |
 | NBER Working Paper 22476 | 1 | 0 | 14 |
 | NGFS | 1 | 1 | 11, 15 |
 | NIPS 2016 | 1 | 0 | 14 |
@@ -371,21 +374,14 @@ Una fuente pendiente no se borra ni se disimula: se declara. Estas son las razon
 
 | Motivo | Entradas |
 |---|---:|
-| la clase cita la norma sin enlace a la fuente primaria | 99 |
-| la fuente respondió 403 a una consulta automática | 32 |
+| la clase cita la norma sin enlace a la fuente primaria | 100 |
+| la fuente respondió 403 a una consulta automática | 38 |
+| Open Library no devuelve ninguna obra con ese título y autor | 33 |
 | ningún registro de Crossref coincide en título y autores | 27 |
-| Open Library no devuelve ninguna obra con ese título y autor | 27 |
-| Open Library no respondió a la consulta | 20 |
-| Open Library no devuelve ediciones de la obra encontrada | 10 |
-| consultada en un resultado de búsqueda y no leída directamente; contenido contrastado vía prensa y resúmenes (2026-11-12) | 8 |
-| la obra existe en Open Library pero ninguna edición declara ISBN-13 | 2 |
-| no se pudo abrir el enlace desde el equipo que revalidó (red o TLS) | 2 |
-| el sitio del BCP respondió HTTP 403 a la lectura automática; contenido contrastado vía prensa (2026-11-05) | 1 |
-| sin resolver todavía; ejecuta scripts/refresh_sources.py | 1 |
-| bcn.cl respondió HTTP 401 a la lectura automática; texto contrastado en el formato de intercambio de leychile.cl (2026-11-05) | 1 |
-| la clase cita la norma sin enlace a la fuente primaria; texto de la ley no consultado (2026-11-05) | 1 |
+| la obra existe en Open Library pero ninguna edición declara ISBN-13 | 5 |
+| no se pudo abrir el enlace desde el equipo que revalidó (red o TLS) | 3 |
 
-Última revalidación en red: **2026-09-22**. La ejecuta `scripts/refresh_sources.py`, que resuelve ISBN contra Open Library, DOI contra Crossref y consulta cada URL oficial. Esa capa **no bloquea el CI**: si un organismo reorganiza su sitio, el programa no se rompe, se entera.
+Última revalidación en red: **2026-12-03**. La ejecuta `scripts/refresh_sources.py`, que resuelve ISBN contra Open Library, DOI contra Crossref y consulta cada URL oficial. Esa capa **no bloquea el CI**: si un organismo reorganiza su sitio, el programa no se rompe, se entera.
 <!-- gen:registro:end -->
 
 ---

@@ -69,6 +69,7 @@ Los dos primeros términos son las medidas de cartera; los seis siguientes, lo q
 | `concentración sectorial` | Exposición grande a un sector, región o producto. |
 | `índice de Herfindahl` | Suma de los cuadrados de las participaciones. Mide concentración. |
 | `capital económico` | Capital necesario para absorber la pérdida a un nivel de confianza dado. |
+| `distancia al incumplimiento` | Número de desviaciones que separan el valor de los activos del punto de quiebre. |
 
 ## 🧠 Modelo mental
 
@@ -241,6 +242,35 @@ usas (control, dependencia económica) y por qué.
 Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
 
 **Para seguir.** El expediente del caso está en [Ueno Bank Paraguay](../../../case-studies/bank-resolution/ueno-bank-paraguay.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-ueno-bank.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/ueno-bank-matriz-e-itinerario.md). Aquí solo se trabaja la cartera, la vinculación y la concentración.
+
+### Riesgo macrofinanciero · Modelo estructural: Merton y distancia al incumplimiento
+
+Un modelo estructural explica el incumplimiento por el balance: se incumple cuando los activos no alcanzan para la
+deuda. El capital se comporta como una opción de compra sobre los activos (Merton, 1974).
+
+```text
+E = V Φ(d1) − D e^(−rT) Φ(d2)          σ_E E = Φ(d1) σ_V V
+d2 = [ln(V/D) + (r − σ_V²/2) T] / (σ_V √T)      PD neutral al riesgo = Φ(−d2)
+versión simplificada tipo KMV:  punto = deuda corta + 0,5 × deuda larga
+                                DD = (V − punto) / (V × σ_V)
+```
+
+`E` y `σ_E` capital y su volatilidad (observables si cotiza); `V` y `σ_V` activos y su volatilidad (se despejan);
+`D` deuda; `r` tasa; `T` horizonte; `Φ` normal acumulada.
+
+**Paso a paso.** Activos 120, volatilidad 10 %, deuda corta 60 y larga 40: punto 80 y `DD` = 40 / 12 = **3,33**. Con
+`capital = 12`, volatilidad del capital 40 % y deuda 100, el laboratorio despeja `V` y `σ_V`:
+
+```powershell
+python apps/macrofinancial_risk_lab/cli.py merton --capital 12 --vol 0.4 --deuda 100
+```
+
+**Cómo se interpreta.** Más distancia, más holgura. **Cuándo se usa:** emisores cotizados y comparación en el tiempo.
+**Errores:** tratar `Φ(−DD)` como frecuencia observada; olvidar que la correspondencia comercial de KMV es
+propietaria. **Limitaciones en bancos:** depósitos exigibles antes del vencimiento, garantías implícitas y precios
+que se mueven por pánico.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -434,6 +464,7 @@ Los síntomas de la tabla describen carteras que perdieron mucho más de lo mode
 4. ¿Por qué la fórmula IRB subestima el capital de una cartera concentrada?
 5. ¿Qué es la concentración por fuente de repago y por qué es difícil de detectar?
 6. ¿Por qué cuatro empresas del mismo controlador son, a efectos de riesgo, un solo deudor, y qué no permite concluir el caso Ueno sobre la calidad de esos créditos?
+7. ¿Por qué en el modelo de Merton el capital se parece a una opción de compra?
 
 ## 📥 Entregable
 
@@ -444,6 +475,7 @@ Guarda en `portfolio/parte-11/clase-03/`:
 - el capital del segmento con y sin ajuste por correlación;
 - los límites de concentración diseñados con su fundamento.
 - las dos columnas (por nombre y por grupo) de la cartera sintética, con el HHI de cada una y una frase sobre qué decisión cambia la lectura por grupo (caso Ueno, A3).
+- la distancia al incumplimiento de un caso sintético y dos razones por las que no es una frecuencia real.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -463,6 +495,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Basel Committee on Banking Supervision (2014). *Supervisory framework for measuring and controlling large exposures*. BIS. Límites a las grandes exposiciones y definición de grupo conectado.
 - Vasicek, O. (2002). "The Distribution of Loan Portfolio Value". *Risk*, 15(12). Modelo de factor único.
 - Caouette, J., Altman, E., Narayanan, P. y Nimmo, R. (2008). *Managing Credit Risk* (2.ª ed.). Wiley. Capítulos sobre riesgo de cartera.
+- Merton, R. (1974). *On the Pricing of Corporate Debt: The Risk Structure of Interest Rates*. Journal of Finance. Capital como opción sobre los activos y las ecuaciones del modelo estructural. <https://doi.org/10.1111/j.1540-6261.1974.tb03058.x>
+- Gray, D., Merton, R. y Bodie, Z. (2007). *New Framework for Measuring and Managing Macrofinancial Risk and Financial Stability*. NBER. Extensión del enfoque estructural a bancos y soberanos. <https://www.nber.org/papers/w13607>
 - Verificación local: revisa los límites de exposición individual y de grupo económico, y los cargos por concentración del Pilar 2 en tu jurisdicción.
 
 <!-- gen:footer:start -->

@@ -70,6 +70,7 @@ Los dos primeros términos son las capas del riesgo país; los seis siguientes, 
 | `ajuste de valoración por crédito` | Descuento al valor del derivado por el riesgo de la contraparte. |
 | `correlación adversa` | La exposición crece justo cuando la contraparte empeora. |
 | `alerta reputacional de contraparte (counterparty reputational alert)` | Señal pública, no verificada, que obliga a revisar el riesgo de una contraparte sin presumir su culpa. |
+| `concentración soberana` | Peso de la deuda de un Estado en el balance de un banco frente a su capital. |
 
 ## 🧠 Modelo mental
 
@@ -257,6 +258,27 @@ decisión con tres columnas: hecho, declaración y acción proporcional.
 Este bloque ocupa unos diez minutos del tramo de práctica (55–80) y sustituye a uno de los ejercicios del laboratorio, que queda como práctica adicional.
 
 **Para seguir.** El expediente del caso está en [NVIDIA 2026](../../../case-studies/economic-intelligence/nvidia-alegaciones-de-inteligencia-2026.md), con cada dato etiquetado como hecho, declaración, pendiente, interpretación o supuesto; las soluciones, en [la guía de ejercicios](../../../docs/ejercicios-inteligencia-economica.md); el marco conceptual, en [la guía](../../../docs/espionaje-economico-e-inteligencia-financiera.md); y el lugar de esta clase en el recorrido, en la [matriz](../../../docs/inteligencia-economica-matriz-e-itinerario.md). Aquí solo se trabaja el efecto de una alerta sobre el precio del riesgo de contraparte.
+
+### Riesgo macrofinanciero · Riesgo soberano medido por el mercado y su vuelta a la banca
+
+La exposición a un país se suma por canales; su **precio** se observa en spreads y CDS (clase 4 de la Parte 8). La
+novedad aquí es el retorno: si el soberano es el propio, el banco pierde por varios lados a la vez.
+
+```text
+alza de spread → bonos en cartera valen menos → capital y liquidez
+              → financiamiento del banco más caro → crédito se contrae
+              → menos actividad y recaudación → más presión fiscal
+```
+
+**Paso a paso.** Exposición en bonos 60 000, duración 4, alza de 139 pb: **3 336** de pérdida. Si el capital era
+30 740, absorbe casi el 11 %, antes de contar el deterioro de la cartera de crédito.
+
+**Cómo se interpreta.** El límite por país no basta para el soberano propio: se necesita medir concentración frente a
+capital. **Errores:** suponer que el bono soberano es líquido en cualquier escenario; contar dos veces o ninguna la
+cobertura con un CDS vendido por un banco del mismo país (correlación adversa). **Límite:** la contabilidad del bono
+decide cuándo la pérdida llega al capital, pero no si existe pérdida económica.
+
+**Para seguir.** Fundamentos y límites en la [guía de riesgo macrofinanciero](../../../docs/riesgo-macrofinanciero.md); soluciones en los [ejercicios](../../../docs/ejercicios-riesgo-macrofinanciero.md); recorrido en la [matriz](../../../docs/riesgo-macrofinanciero-matriz-e-itinerario.md). Laboratorio: [riesgo macrofinanciero](../../../apps/macrofinancial_risk_lab/README.md); lectura de método: [caso](../../../case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md).
 
 ## 🧮 Ejemplo guiado
 
@@ -462,6 +484,7 @@ Los síntomas de la tabla describen pérdidas con contrapartes garantizadas. La 
 4. ¿Qué es la correlación adversa específica y cómo debe tratarse?
 5. ¿Por qué una garantía puede dejar de serlo en un escenario de riesgo país?
 6. ¿Qué cambia en la pérdida esperada de una contraparte cuando aparece una alerta no verificada, y por qué eso no equivale a presumir culpa?
+7. ¿Por qué un bono soberano propio puede perder valor justo cuando el banco necesita venderlo?
 
 ## 📥 Entregable
 
@@ -472,6 +495,7 @@ Guarda en `portfolio/parte-11/clase-08/`:
 - la exposición agregada a una jurisdicción por todos los canales;
 - la porción sujeta a riesgo de transferencia con su justificación.
 - el registro de una alerta reputacional con hecho, declaración y acción proporcional (caso NVIDIA).
+- el mapa de transmisión de un alza de spread en un banco sintético, con la cifra del canal de bonos.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -491,6 +515,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Gregory, J. (2020). *The xVA Challenge: Counterparty Risk, Funding, Collateral, Capital and Initial Margin* (4.ª ed.). Wiley. Familia de ajustes de valoración y su efecto en el precio.
 - International Monetary Fund (2013). *Sovereign Debt Restructuring — Recent Developments*. IMF Policy Papers. Mecánica y precedentes de una reestructuración soberana.
 - Hull, J. (2018). *Risk Management and Financial Institutions* (5.ª ed.). Wiley. Capítulo sobre riesgo de contraparte.
+- Acharya, V., Drechsler, I. y Schnabl, P. (2014). *A Pyrrhic Victory? Bank Bailouts and Sovereign Credit Risk*. Journal of Finance. Mecanismo de transmisión del riesgo soberano a los balances bancarios. <https://doi.org/10.1111/jofi.12206>
+- Basel Committee on Banking Supervision (2017). *The regulatory treatment of sovereign exposures*. BIS. Tratamiento prudencial de las exposiciones soberanas como asunto en discusión. <https://www.bis.org/bcbs/publ/d425.htm>
 - Verificación local: revisa el tratamiento de exposiciones soberanas, los límites por país y el reconocimiento de acuerdos de compensación en tu jurisdicción.
 
 <!-- gen:footer:start -->
