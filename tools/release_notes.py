@@ -132,10 +132,12 @@ def main() -> int:
         f"finance-and-banking-evolution-program/)** · "
         f"📚 **[Programa completo]({REPO}/blob/main/SYLLABUS.md)** · "
         f"📜 **[Historial de cambios]({REPO}/blob/main/CHANGELOG.md)**",
-        "> Material formativo. No constituye asesoría financiera, tributaria ni "
-        "legal. Las tasas, comisiones, límites y normas citados cambian por país "
-        "y por fecha: cada clase cierra con sus fuentes y con la fecha en que se "
-        "verificaron.",
+        (
+            "> Material formativo. No constituye asesoría financiera, tributaria ni "
+            "legal. Las tasas, comisiones, límites y normas citados cambian por país "
+            "y por fecha: cada clase cierra con sus fuentes y con la fecha en que se "
+            "verificaron."
+        ),
     ]
     print("\n\n".join(piezas))
     return 0

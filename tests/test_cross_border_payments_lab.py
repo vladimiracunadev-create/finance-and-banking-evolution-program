@@ -4,6 +4,7 @@ Cada prueba corresponde a una afirmacion concreta de una clase. Si la prueba
 falla, la clase esta diciendo algo que el codigo no sostiene.
 """
 
+import contextlib
 from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
@@ -442,10 +443,8 @@ def test_el_nombre_se_devuelve_enmascarado(lab):
 def test_el_limite_de_consultas_corta_la_enumeracion(lab):
     with pytest.raises(LimiteExcedido):
         for _ in range(25):
-            try:
+            with contextlib.suppress(NoResuelto):
                 lab.directorio.resolver("+5551234567", "atacante")
-            except NoResuelto:
-                pass
 
 
 def test_la_subasta_elige_el_mejor_tipo():

@@ -9,7 +9,6 @@ No es segura, no es eficiente y no debe usarse para nada real.
 
 from __future__ import annotations
 
-import hashlib
 import time
 from dataclasses import dataclass, field
 

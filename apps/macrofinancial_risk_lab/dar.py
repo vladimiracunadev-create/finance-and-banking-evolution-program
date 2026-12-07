@@ -203,8 +203,10 @@ def informe(filas: list[dict], simulaciones: int = 20_000) -> str:
     tres = condicionales(filas)
     partes = [
         "# Banco Austral (ficticio): informe de deuda en riesgo para el comite",
-        "> Datos SINTETICOS y modelo educativo. No es un pronostico, no reproduce el\n"
-        "> trabajo del FMI y no describe ningun pais ni entidad real.",
+        (
+            "> Datos SINTETICOS y modelo educativo. No es un pronostico, no reproduce el\n"
+            "> trabajo del FMI y no describe ningun pais ni entidad real."
+        ),
         "## 1. Debt-at-Risk a 3 anios (deuda bruta, % del PIB; deuda inicial 60)\n\n"
         "| Escenario | P5 | P25 | P50 | P75 | DaR (P95) | Riesgo al alza P95-P50 |\n"
         "|---|---:|---:|---:|---:|---:|---:|\n"
@@ -240,18 +242,22 @@ def informe(filas: list[dict], simulaciones: int = 20_000) -> str:
                           validar(filas, variables=("deuda_bruta_pib_pct",)))))
         + "\n\nLo esperado es 5 %. Las ventanas se solapan y los paises comparten un factor:\n"
         "las observaciones no son independientes.",
-        "## 7. Que decide el comite\n\n"
-        "| Decision | Activador | Responsable | Que no se concluye |\n|---|---|---|---|\n"
-        "| Limite a la exposicion soberana sobre capital | DaR sobre el apetito aprobado "
-        "| ALCO | Que haya un nivel de deuda de incumplimiento |\n"
-        "| Prueba de refinanciamiento del banco con bonos | Vencimientos soberanos altos "
-        "| Tesoreria | Que el spread suba en una cantidad dada |\n"
-        "| Revisar el modelo | Excedencias lejos del 5 % | Validacion independiente "
-        "| Que un backtest corto lo apruebe |",
-        "## 8. Limitaciones\n\n"
-        "- DaR condiciona en pocas variables y no fija un limite de solvencia.\n"
-        "- Sin t asimetrica, sin combinacion de densidades ni intervalos de los cuantiles.\n"
-        "- DaR no entra mecanicamente en el CET1: requiere supuestos sobre spread y duracion.\n"
-        "- Los escenarios severos pueden quedar fuera del rango observado en el panel.",
+        (
+            "## 7. Que decide el comite\n\n"
+            "| Decision | Activador | Responsable | Que no se concluye |\n|---|---|---|---|\n"
+            "| Limite a la exposicion soberana sobre capital | DaR sobre el apetito aprobado "
+            "| ALCO | Que haya un nivel de deuda de incumplimiento |\n"
+            "| Prueba de refinanciamiento del banco con bonos | Vencimientos soberanos altos "
+            "| Tesoreria | Que el spread suba en una cantidad dada |\n"
+            "| Revisar el modelo | Excedencias lejos del 5 % | Validacion independiente "
+            "| Que un backtest corto lo apruebe |"
+        ),
+        (
+            "## 8. Limitaciones\n\n"
+            "- DaR condiciona en pocas variables y no fija un limite de solvencia.\n"
+            "- Sin t asimetrica, sin combinacion de densidades ni intervalos de los cuantiles.\n"
+            "- DaR no entra mecanicamente en el CET1: requiere supuestos sobre spread y duracion.\n"
+            "- Los escenarios severos pueden quedar fuera del rango observado en el panel."
+        ),
     ]
     return "\n\n".join(p.rstrip() for p in partes) + "\n"

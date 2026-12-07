@@ -22,8 +22,10 @@ def generar(filas: list[dict], simulaciones: int = 20_000, repeticiones: int = 1
     a = r.ajuste
     partes = [
         "# Informe al comite de riesgos: escenarios macrofinancieros",
-        "> Datos SINTETICOS y modelos educativos. No es un pronostico, no describe ningun\n"
-        "> pais ni entidad real y no es un requerimiento regulatorio.",
+        (
+            "> Datos SINTETICOS y modelos educativos. No es un pronostico, no describe ningun\n"
+            "> pais ni entidad real y no es un requerimiento regulatorio."
+        ),
         "## 1. Resumen por escenario\n\n"
         "| Escenario | GaR 5 % | Cambio de spread (pb) | Perdida sistema 99 % | P(2 o mas caen) "
         "| Perdida en bonos | CET1 ano 2 |\n|---|---:|---:|---:|---:|---:|---:|\n"
@@ -58,17 +60,21 @@ def generar(filas: list[dict], simulaciones: int = 20_000, repeticiones: int = 1
         f"{escenarios.spread_de_quiebre(*escenarios.CON_ACCIONES):.0f} pb.\n"
         "- Sin acciones, el escenario adverso ya deja el ratio bajo el requerimiento antes de" + chr(10) +
         "  cualquier alza de spread (clase 15 de la Parte 16).",
-        "## 7. Decisiones que se proponen al comite\n\n"
-        "| Decision | Activador | Responsable | Que no se concluye |\n|---|---|---|---|\n"
-        "| Limite a bonos soberanos como porcentaje del capital | Cartera sobre el limite "
-        "| ALCO | Que el soberano vaya a incumplir |\n"
-        "| Formalizar el aporte de capital | CET1 proyectado bajo el requerimiento | Directorio "
-        "| Que el aporte este asegurado |\n"
-        "| Plan de liquidez sin recompra soberana | Alza de spread observada | Tesoreria "
-        "| Que el mercado secundario siga abierto |",
-        "## 8. Limitaciones\n\n"
-        "- Merton, perdida conjunta, GaR y panel son aproximaciones simplificadas.\n"
-        "- Asociaciones condicionales, no causalidad; hay causalidad inversa banca-soberano.\n"
-        "- Perdida en bonos lineal por duracion; APR constante en la prueba inversa.",
+        (
+            "## 7. Decisiones que se proponen al comite\n\n"
+            "| Decision | Activador | Responsable | Que no se concluye |\n|---|---|---|---|\n"
+            "| Limite a bonos soberanos como porcentaje del capital | Cartera sobre el limite "
+            "| ALCO | Que el soberano vaya a incumplir |\n"
+            "| Formalizar el aporte de capital | CET1 proyectado bajo el requerimiento | Directorio "
+            "| Que el aporte este asegurado |\n"
+            "| Plan de liquidez sin recompra soberana | Alza de spread observada | Tesoreria "
+            "| Que el mercado secundario siga abierto |"
+        ),
+        (
+            "## 8. Limitaciones\n\n"
+            "- Merton, perdida conjunta, GaR y panel son aproximaciones simplificadas.\n"
+            "- Asociaciones condicionales, no causalidad; hay causalidad inversa banca-soberano.\n"
+            "- Perdida en bonos lineal por duracion; APR constante en la prueba inversa."
+        ),
     ]
     return "\n\n".join(p.rstrip() for p in partes) + "\n"

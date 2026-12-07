@@ -27,7 +27,6 @@ from apps.regulatory_perimeter_engine.dossier import (  # noqa: E402
 )
 from apps.regulatory_perimeter_engine.perimeter import (  # noqa: E402
     Entidad,
-    Regimen,
     informe,
 )
 from apps.regulatory_perimeter_engine.qualification import (  # noqa: E402

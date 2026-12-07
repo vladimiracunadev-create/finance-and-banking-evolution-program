@@ -122,10 +122,12 @@ def bloque_pagina(numeros: dict, registro: dict) -> str:
     lineas = [
         "## 🏛️ Los documentos que sostienen cada parte",
         "",
-        "Esta es la tabla que importa: qué documento de qué regulador sostiene qué parte "
-        "del programa, con el enlace a la fuente primaria. Se ordena por cuántas clases se "
-        "apoyan en cada documento, y el 🔁 marca la norma cuya versión vigente puede cambiar "
-        "por enmienda —Basilea, MiCA, las NIIF—, que por eso lleva fecha de revalidación.",
+        (
+            "Esta es la tabla que importa: qué documento de qué regulador sostiene qué parte "
+            "del programa, con el enlace a la fuente primaria. Se ordena por cuántas clases se "
+            "apoyan en cada documento, y el 🔁 marca la norma cuya versión vigente puede cambiar "
+            "por enmienda —Basilea, MiCA, las NIIF—, que por eso lleva fecha de revalidación."
+        ),
         "",
         "| Regulador | Documento | Partes |",
         "|---|---|---|",
@@ -133,9 +135,11 @@ def bloque_pagina(numeros: dict, registro: dict) -> str:
         "",
         "## 📚 Quién responde por cada obra",
         "",
-        "El resto de la bibliografía, agrupada por quién responde por ella. **Con enlace** "
-        "cuenta las obras cuyo localizador —ISBN-13, DOI o URL oficial— está en el registro; "
-        "cuando una fila muestra menos, el hueco es visible a propósito.",
+        (
+            "El resto de la bibliografía, agrupada por quién responde por ella. **Con enlace** "
+            "cuenta las obras cuyo localizador —ISBN-13, DOI o URL oficial— está en el registro; "
+            "cuando una fila muestra menos, el hueco es visible a propósito."
+        ),
         "",
         "| Emisor o editorial | Obras | Con enlace | Partes |",
         "|---|---:|---:|---|",
@@ -143,8 +147,10 @@ def bloque_pagina(numeros: dict, registro: dict) -> str:
         "",
         "## 🕓 Qué queda pendiente y por qué",
         "",
-        "Una fuente pendiente no se borra ni se disimula: se declara. Estas son las "
-        "razones por las que una entrada todavía no tiene localizador comprobado.",
+        (
+            "Una fuente pendiente no se borra ni se disimula: se declara. Estas son las "
+            "razones por las que una entrada todavía no tiene localizador comprobado."
+        ),
         "",
         "| Motivo | Entradas |",
         "|---|---:|",
