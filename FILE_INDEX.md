@@ -5,7 +5,7 @@
 
 **Todo el texto versionado del repositorio, en un listado plano y ordenado.**
 
-[![archivos](https://img.shields.io/badge/archivos-1018-7c5cff?style=flat-square)](FILE_INDEX.md)
+[![archivos](https://img.shields.io/badge/archivos-1024-7c5cff?style=flat-square)](FILE_INDEX.md)
 [![generado por](https://img.shields.io/badge/generado%20por-build__file__index.py-007c83?style=flat-square)](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program/blob/main/tools/build_file_index.py)
 [![se edita](https://img.shields.io/badge/se%20edita-nunca%20a%20mano-8b0000?style=flat-square)](MANIFEST.md)
 
@@ -180,6 +180,9 @@
 - `bloques.json`
 - `case-studies/README.md`
 - `case-studies/bank-resolution/ueno-bank-paraguay.md`
+- `case-studies/behavioral-finance/gamestop-2021.md`
+- `case-studies/behavioral-finance/memecoins-y-burbujas.md`
+- `case-studies/behavioral-finance/promocion-financiera-en-redes.md`
 - `case-studies/blockchain/ataque-a-un-puente.md`
 - `case-studies/blockchain/contrato-defectuoso.md`
 - `case-studies/blockchain/falla-de-oraculo.md`
@@ -262,6 +265,7 @@
 - `docs/custodia-conciliacion-y-gobernanza.md`
 - `docs/economias-virtuales-y-bienes-digitales.md`
 - `docs/ejercicios-crisis-financiera-digital.md`
+- `docs/ejercicios-finanzas-conductuales.md`
 - `docs/ejercicios-inteligencia-economica.md`
 - `docs/ejercicios-ley-21850.md`
 - `docs/ejercicios-riesgo-macrofinanciero.md`
@@ -269,6 +273,7 @@
 - `docs/espionaje-economico-e-inteligencia-financiera.md`
 - `docs/etapa-5-finanzas-digitales.md`
 - `docs/etica-y-limitaciones.md`
+- `docs/finanzas-conductuales-y-comunidades.md`
 - `docs/formulas.md`
 - `docs/fuentes.md`
 - `docs/glosario-finanzas-digitales.md`
@@ -1004,6 +1009,7 @@
 - `tests/test_digital_assets_risk_lab.py`
 - `tests/test_digital_bank_capstone.py`
 - `tests/test_dlt_financial_lab.py`
+- `tests/test_finanzas_conductuales_ejercicios.py`
 - `tests/test_inteligencia_economica_ejercicios.py`
 - `tests/test_ley_21850_ejercicios.py`
 - `tests/test_macrofinancial_risk_lab.py`

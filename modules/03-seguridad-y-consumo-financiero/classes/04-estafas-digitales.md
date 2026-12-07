@@ -190,6 +190,25 @@ El punto 8 merece atención especial: aceptar recibir dinero en tu cuenta y reen
 comisión —presentado como "trabajo de gestión de pagos"— constituye participación en el circuito del
 fraude, con consecuencias legales reales aunque no supieras el origen.
 
+### 6. Recomendaciones en redes: quién paga y quién vende
+
+No toda mala recomendación es una estafa, pero muchas llegan por el mismo canal. Quien
+publica sobre inversiones puede estar educando, opinando, haciendo publicidad pagada o
+vendiendo lo que invita a comprar. Antes de actuar, cuatro preguntas separan los casos.
+
+| Pregunta | Señal de alerta |
+|---|---|
+| ¿Le pagan por hablar de esto? | No lo dice, o lo dice fuera del mensaje |
+| ¿Tiene el activo? ¿Cuándo venderá? | Anima a comprar y no revela su posición |
+| ¿Está inscrito donde la ley lo exige? | «Esto no es asesoría» junto a una recomendación concreta |
+| ¿Muestra todos sus resultados? | Solo capturas de aciertos |
+
+En Chile, la CMF informó en 2024 que el contenido es asesoría de inversión cuando puede
+influir en la decisión y se ofrece con habitualidad, aunque quien publica no se llame asesor;
+lo meramente educativo queda fuera. Verifica la norma vigente. El
+[caso de promoción en redes](../../../case-studies/behavioral-finance/promocion-financiera-en-redes.md) distingue un pago no
+revelado, resuelto por acuerdo, de una acusación de manipulación aún no juzgada en su fondo.
+
 ## 🧮 Ejemplo guiado
 
 **Situación.** A Andrés le ofrecen una "plataforma de trading automatizado" que promete 8 % mensual,
@@ -291,6 +310,7 @@ Los síntomas de la tabla describen el momento en que la estafa se hace evidente
 3. ¿Cuál es la verificación más discriminante antes de transferir y por qué?
 4. Ordena los medios de pago por reversibilidad y explica la consecuencia práctica.
 5. ¿Por qué los primeros participantes cobran de verdad y qué función cumple eso?
+6. ¿Qué cuatro datos pides antes de actuar según una recomendación vista en redes?
 
 ## 📥 Entregable
 
@@ -300,6 +320,7 @@ Guarda en `portfolio/parte-04/clase-04/`:
 - el control de razonabilidad aplicado a tres ofertas reales;
 - la evidencia de verificación en el registro oficial de tres entidades;
 - el procedimiento documentado de denuncia y contracargo con plazos vigentes.
+- las cuatro preguntas aplicadas a una publicación pública de inversión, sin identificar a particulares.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -319,6 +340,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Financial Action Task Force (2023). *Money Laundering Typologies*. GAFI/FATF. Uso de mulas financieras y circuitos de fraude.
 - Europol (2024). *Internet Organised Crime Threat Assessment (IOCTA)*. Europol. Fraude de inversión y estafas románticas.
 - Cialdini, R. (2021). *Influence: The Psychology of Persuasion*. Harper Business. Prueba social y compromiso en esquemas de reclutamiento.
+- Comisión para el Mercado Financiero (2024). *Parámetros bajo los cuales la difusión de contenidos en redes sociales se considera asesoría de inversión*. CMF. Criterio para distinguir educación de asesoría. <https://www.cmfchile.cl/portal/prensa/625/w4-article-82812.html>
 - Verificación local: consulta el registro de entidades autorizadas del supervisor de valores de tu país y sus alertas públicas sobre entidades no inscritas.
 
 <!-- gen:footer:start -->

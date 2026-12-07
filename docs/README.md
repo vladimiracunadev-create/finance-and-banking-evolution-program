@@ -67,7 +67,9 @@ sustituye. El número exacto de partes y clases está en
 | 🌐 **[Riesgo macrofinanciero](riesgo-macrofinanciero.md)** | Fragilidad bancaria, riesgo de cola, spread soberano, modelos estructurales, fórmulas, límites y glosario |
 | 🧭 **[Riesgo macrofinanciero: matriz e itinerario](riesgo-macrofinanciero-matriz-e-itinerario.md)** | Brechas encontradas y reparto en 12 clases existentes |
 | 🧮 **[Ejercicios y evaluación: riesgo macrofinanciero](ejercicios-riesgo-macrofinanciero.md)** | Dos ejemplos guiados, doce ejercicios resueltos, actividad de comité y rúbrica |
-| 🗃️ **[Biblioteca de casos](../case-studies/README.md)** | Cuarenta casos con hechos, actores, decisiones, regulación, controles y preguntas |
+| 🧠 **[Finanzas conductuales y comunidades financieras](finanzas-conductuales-y-comunidades.md)** | Auditoría, mecanismos con evidencia y límites, roles frente a etiquetas culturales y promoción en redes |
+| 🧮 **[Ejercicios: finanzas conductuales](ejercicios-finanzas-conductuales.md)** | Diez ejercicios resueltos con datos sintéticos y rúbrica |
+| 🗃️ **[Biblioteca de casos](../case-studies/README.md)** | Cuarenta y tres casos con hechos, actores, decisiones, regulación, controles y preguntas |
 
 ## Para todos
 

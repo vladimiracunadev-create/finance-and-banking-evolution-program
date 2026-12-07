@@ -1,6 +1,6 @@
 # Biblioteca de casos
 
-Cuarenta casos para trabajar en clase, en laboratorio o en evaluación. Todos
+Cuarenta y tres casos para trabajar en clase, en laboratorio o en evaluación. Todos
 comparten la misma estructura de diez bloques y la misma disciplina: **los hechos
 van separados de las decisiones, y las decisiones separadas de las lecciones.**
 
@@ -63,6 +63,7 @@ no permite concluir.
 | [`bank-resolution/`](bank-resolution/) | 1 | 3, 5, 11, 12, 15 y 16 |
 | [`sovereign-risk/`](sovereign-risk/) | 1 | 6, 8, 11, 12, 15 y 16 |
 | [`economic-intelligence/`](economic-intelligence/) | 2 | 4, 11, 12, 13, 15 y 22 |
+| [`behavioral-finance/`](behavioral-finance/) | 3 | 4, 8, 11, 12, 20 y 22 |
 | [`cyber-incidents/`](cyber-incidents/) | 1 | 22 |
 | [`chile/`](chile/) | 3 | 5, 7, 8, 9, 10, 11, 12, 13, 15, 17 y 22 |
 | [`european-union/`](european-union/) | 1 | 22 |

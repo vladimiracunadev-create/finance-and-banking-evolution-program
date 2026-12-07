@@ -26,6 +26,13 @@ versionado sigue [SemVer](https://semver.org/lang/es/).
 
 ### ✨ Añadido
 
+- **Finanzas conductuales e influencia de comunidades financieras** integradas en
+  7 clases existentes (4·4, 6·1, 8·8, 8·11, 8·13, 12·8 y 20·13), sin añadir ni
+  renumerar clases: [guía](docs/finanzas-conductuales-y-comunidades.md) con
+  auditoría curricular, diez [ejercicios](docs/ejercicios-finanzas-conductuales.md)
+  con prueba, tres casos en `case-studies/behavioral-finance/` y anexos del manual.
+  IOSCO y varios artículos se citan a partir de resúmenes y comunicados, no del
+  texto completo.
 - **Refinanciamiento soberano año tras año**: motor por instrumentos
   (`refinanciamiento.py`, órdenes `refinanciar` y `spread`), sección 14 de la guía,
   ejercicios R1 a R8 y ampliación de 6 clases existentes. Spreads, acceso y quita son

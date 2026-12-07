@@ -195,6 +195,34 @@ La regla práctica: **todo indicador que se convierte en meta deja de ser un bue
 comportamiento se ajusta a la medición. En banca, esto explica por qué los incentivos comerciales se
 regulan y se acompañan de indicadores de calidad (Parte 12, clase 2).
 
+### 6. Cuando la decisión se desvía: perspectivas e identidad
+
+Todo lo anterior dice cómo **conviene** decidir. La economía conductual estudia cómo se
+decide, y el hallazgo que abre el campo es que las desviaciones no son ruido: tienen
+dirección. La **teoría de las perspectivas** (Kahneman y Tversky) propone que se valoran
+cambios respecto de un punto de referencia y no la riqueza final, y que una pérdida pesa
+más que una ganancia igual.
+
+```text
+v(x) = x^0,88            si x ≥ 0   (x: cambio respecto de la referencia)
+v(x) = −2,25·(−x)^0,88   si x < 0   (2,25: coeficiente de aversión a la pérdida)
+
+apuesta 50/50: +120 o −100
+valor esperado en dinero:  +10
+valor subjetivo:           0,5·v(120) + 0,5·v(−100) ≈ −31  → se rechaza
+```
+
+Los parámetros son estimaciones medianas de un experimento de 1992, no constantes de cada
+persona, y aquí se omite la ponderación de probabilidades. Sirven para entender por qué el
+punto de referencia —el precio al que se compró— termina gobernando decisiones que deberían
+mirar solo hacia adelante.
+
+La **economía de la identidad** (Akerlof y Kranton) suma otra pieza: actuar contra las
+normas del grupo con el que uno se identifica tiene un costo propio. Abandonar un proyecto,
+una cartera o un activo que se defendió en público puede costar reconocimiento además de
+dinero, y eso agrava el costo hundido. Evidencia y límites en la
+[guía transversal](../../../docs/finanzas-conductuales-y-comunidades.md).
+
 ## 🧮 Ejemplo guiado
 
 **Situación.** Una pyme evalúa si acepta un pedido especial. Datos:
@@ -307,6 +335,7 @@ La tabla se usa buscando el síntoma. En esta clase casi todos indican una decis
 3. Un pedido a precio inferior al costo medio, ¿debe rechazarse siempre? Justifica.
 4. ¿Qué mide la pendiente de la frontera de posibilidades de producción?
 5. Da un ejemplo de incentivo financiero con efecto no previsto y explica el mecanismo.
+6. ¿Por qué una apuesta de valor esperado positivo puede rechazarse y qué supuestos tiene ese cálculo?
 
 ## 📥 Entregable
 
@@ -316,6 +345,7 @@ Guarda en `portfolio/parte-06/clase-01/`:
 - tres casos propios de falacia del costo hundido con la decisión corregida;
 - el caso de pedido especial resuelto con sus tres capas de análisis;
 - el análisis de un esquema de incentivos con dos efectos no previstos predichos.
+- la valoración de una decisión propia con su punto de referencia identificado y el límite del modelo (ejercicio F1).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -335,6 +365,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Krugman, P. y Wells, R. (2021). *Economics* (6.ª ed.). Worth. Capítulo 1: costo de oportunidad y análisis marginal.
 - Thaler, R. (2015). *Misbehaving: The Making of Behavioral Economics*. Norton. Evidencia sobre la falacia del costo hundido.
 - Gneezy, U. y Rustichini, A. (2000). "A Fine Is a Price". *Journal of Legal Studies*, 29(1). Efecto no previsto de un incentivo monetario.
+- Kahneman, D. y Tversky, A. (1979). "Prospect Theory: An Analysis of Decision under Risk". *Econometrica*, 47(2). Punto de referencia y asimetría entre pérdidas y ganancias. <https://doi.org/10.2307/1914185>
+- Akerlof, G. y Kranton, R. (2000). "Economics and Identity". *Quarterly Journal of Economics*, 115(3). Utilidad asociada a la identidad social. <https://doi.org/10.1162/003355300554881>
 - Verificación local: contrasta el costo de oportunidad del capital con la tasa de captación vigente publicada por el banco central de tu país.
 
 <!-- gen:footer:start -->

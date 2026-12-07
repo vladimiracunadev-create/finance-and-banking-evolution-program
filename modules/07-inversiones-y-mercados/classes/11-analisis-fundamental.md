@@ -229,6 +229,29 @@ Contramedidas concretas:
 · revisar valoraciones pasadas y medir el error sistemático propio
 ```
 
+### 6. Precio, valor y utilidad; burbujas y narrativas
+
+Tres cosas distintas suelen decirse con la misma palabra. El **precio** es lo que se paga
+hoy; la **valoración** es una estimación apoyada en flujos y supuestos; la **utilidad
+económica** es para qué sirve el bien a quien lo usa. Algo puede ser útil y estar caro, o
+cotizar alto sin uso ni flujo alguno.
+
+Cuando se compra por encima de la estimación contando con revender más caro, el argumento
+se llama **teoría del comprador más tonto**, y se puede poner en números.
+
+```text
+precio 50 · valor estimado 20 · posible reventa a 75
+p·75 + (1 − p)·20 = 50  →  p = 54,5 %
+```
+
+La compra solo tiene sentido si la probabilidad de hallar ese comprador supera 54,5 %, y esa
+probabilidad no sale de ningún estado financiero. Las **narrativas** (Shiller) influyen en
+ella: un relato atrae compras, el alza parece confirmar el relato y atrae más. Esa
+retroalimentación puede inflar una **burbuja**, pero reconocerla exige un valor de referencia
+discutible y no dice cuándo termina; incluso episodios célebres se disputan (Garber, 1990).
+La técnica útil ya está en esta clase: despejar qué crecimiento supone el precio y preguntar
+si es plausible. Ver el [caso de memecoins y burbujas](../../../case-studies/behavioral-finance/memecoins-y-burbujas.md).
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo recorre las cinco capas sobre una empresa y llega a un rango de valor. Conviene fijarse en el margen de seguridad: es lo que separa una valoración de una decisión.
@@ -431,6 +454,7 @@ Los síntomas de la tabla describen valoraciones que no se sostuvieron. Las caus
 3. ¿Qué haces si la valoración por flujos y por múltiplos difieren un 20 %?
 4. ¿Cómo determinas qué supone el precio de mercado?
 5. ¿Qué contramedidas reducen el sesgo de confirmación en un análisis?
+6. ¿Qué probabilidad de reventa necesita quien compra a 50 algo que estima en 20, y de dónde la saca?
 
 ## 📥 Entregable
 
@@ -440,6 +464,7 @@ Guarda en `portfolio/parte-08/clase-11/`:
 - el ROIC descompuesto de cinco años y su diferencial contra el WACC;
 - las dos valoraciones conciliadas con el rango de valor y sus supuestos;
 - la tesis contraria escrita, lo que supone el precio actual y los gatillos de revisión.
+- para un activo elegido, la separación escrita entre precio, valor estimado, utilidad y narrativa dominante (ejercicio F6).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -459,6 +484,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Penman, S. (2013). *Financial Statement Analysis and Security Valuation* (5.ª ed.). McGraw-Hill. Análisis de calidad del resultado.
 - Greenwald, B. et al. (2001). *Competition Demystified*. Portfolio. Identificación de ventajas competitivas sostenibles.
 - Mauboussin, M. y Callahan, D. (2020). *Expectations Investing* (edición revisada). Columbia Business School. Qué supone el precio de mercado.
+- Shiller, R. (2017). "Narrative Economics". *American Economic Review*, 107(4). Relación entre relatos contagiosos y decisiones económicas. <https://doi.org/10.1257/aer.107.4.967>
+- Garber, P. (1990). "Famous First Bubbles". *Journal of Economic Perspectives*, 4(2). Revisión crítica de burbujas célebres. <https://doi.org/10.1257/jep.4.2.35>
 - Verificación local: usa memorias anuales y estados financieros publicados en el registro del supervisor de valores de tu país, con su fecha.
 
 <!-- gen:footer:start -->

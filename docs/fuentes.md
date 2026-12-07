@@ -179,7 +179,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 |---|---:|---:|---|
 | Comité de Supervisión Bancaria de Basilea (BCBS) | 54 | 54 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 |
 | Banco de Pagos Internacionales (BIS) | 33 | 32 | 1, 3, 6, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 |
-| Comisión para el Mercado Financiero (CMF, Chile) | 31 | 31 | 17, 20, 21, 22, 23 |
+| Comisión para el Mercado Financiero (CMF, Chile) | 33 | 33 | 4, 12, 17, 20, 21, 22, 23 |
 | Consejo de Estabilidad Financiera (FSB) | 29 | 29 | 3, 4, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 |
 | Grupo de Acción Financiera Internacional (GAFI/FATF) | 25 | 16 | 4, 9, 10, 12, 14, 16, 17, 18, 19, 20, 22, 23 |
 | Organización para la Cooperación y el Desarrollo Económicos (OCDE) | 25 | 16 | 1, 2, 3, 4, 6, 9, 10, 12, 13, 14, 15, 16, 17, 20, 21, 22, 23 |
@@ -190,15 +190,15 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | McGraw-Hill | 21 | 20 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16 |
 | Unión Europea (EUR-Lex) | 20 | 16 | 3, 4, 9, 12, 14, 17, 19, 20, 21, 22, 23 |
 | Fondo Monetario Internacional (FMI) | 19 | 10 | 1, 6, 8, 9, 11, 12, 13, 16, 22 |
+| Organización Internacional de Comisiones de Valores (IOSCO) | 17 | 15 | 3, 4, 8, 12, 13, 14, 15, 19, 20, 21, 22, 23 |
 | Organización Internacional de Normalización (ISO) | 17 | 9 | 4, 10, 11, 12, 14, 17, 18, 19, 21 |
-| Organización Internacional de Comisiones de Valores (IOSCO) | 16 | 14 | 3, 4, 8, 13, 14, 15, 19, 20, 21, 22, 23 |
+| Journal of Finance | 15 | 12 | 3, 6, 8, 9, 11, 13, 15, 16 |
 | NIST (Estados Unidos) | 15 | 13 | 4, 11, 12, 14, 17, 19, 20, 23 |
-| Journal of Finance | 14 | 10 | 3, 6, 8, 9, 11, 13, 15, 16 |
 | Pearson | 13 | 13 | 1, 2, 3, 5, 6, 7, 8, 11, 12, 16 |
 | Banco Mundial | 12 | 3 | 1, 2, 3, 4, 9, 10, 12, 13, 14, 15, 16, 18 |
 | Consumer Financial Protection Bureau (CFPB) | 12 | 1 | 2, 3, 4, 9, 10, 12, 14 |
 | IETF | 9 | 9 | 17 |
-| American Economic Review | 7 | 4 | 3, 5, 6, 11, 13, 15, 16 |
+| American Economic Review | 8 | 5 | 3, 5, 6, 8, 11, 13, 15, 16 |
 | Banco Central de Chile | 7 | 7 | 17, 18, 20, 22 |
 | Biblioteca del Congreso Nacional de Chile | 7 | 7 | 2, 5, 7, 8, 9, 10, 11, 12, 13, 15, 17, 20, 22, 23 |
 | Cámara de Comercio Internacional (ICC) | 7 | 3 | 10, 13, 18 |
@@ -207,6 +207,7 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Princeton University Press | 7 | 5 | 2, 4, 6, 10, 12, 14, 15 |
 | OpenID Foundation | 6 | 6 | 17 |
 | IAASB (IFAC) | 5 | 4 | 5, 10, 12 |
+| Quarterly Journal of Economics | 5 | 5 | 2, 3, 6, 8, 10 |
 | Journal of Financial Economics | 4 | 3 | 7, 8, 13 |
 | Reserva Federal de los Estados Unidos | 4 | 1 | 1, 2, 3, 7, 9, 11, 14, 16 |
 | Agencia de la Unión Europea para la Ciberseguridad (ENISA) | 3 | 3 | 4, 19 |
@@ -216,10 +217,10 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Financial Conduct Authority (FCA) | 3 | 2 | 10, 12, 15, 16 |
 | Grupo Wolfsberg | 3 | 3 | 9, 12, 18 |
 | Harvard Business Review | 3 | 0 | 14, 15, 16 |
+| Journal of Political Economy | 3 | 2 | 1, 2, 8, 11 |
 | Naciones Unidas | 3 | 2 | 4, 12, 18 |
 | Norton | 3 | 2 | 6, 8 |
 | Oxford University Press | 3 | 2 | 7, 8, 9, 16 |
-| Quarterly Journal of Economics | 3 | 3 | 2, 3, 6, 10 |
 | Review of Financial Studies | 3 | 3 | 2, 8, 14 |
 | Securities and Exchange Commission (SEC) | 3 | 3 | 4, 13, 15 |
 | Unidad de Análisis Financiero (UAF, Chile) | 3 | 3 | 17, 18, 22 |
@@ -232,14 +233,14 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | Comisión Europea | 2 | 1 | 4, 22 |
 | Comité Europeo de Protección de Datos (EDPB) | 2 | 2 | 17 |
 | DOJ | 2 | 2 | 12, 22 |
-| Econometrica | 2 | 2 | 8, 11 |
+| Econometrica | 2 | 2 | 6, 8, 11 |
 | Federal Trade Commission (FTC) | 2 | 1 | 4, 6 |
 | Harvard Business School Press | 2 | 0 | 15, 16 |
 | Institute of Internal Auditors (IIA) | 2 | 2 | 9, 11, 12, 15, 16 |
 | International Capital Market Association | 2 | 2 | 1, 7, 15 |
 | Journal of Banking & Finance | 2 | 2 | 6, 13 |
+| Journal of Economic Perspectives | 2 | 2 | 6, 8 |
 | Journal of Marketing Research | 2 | 2 | 2 |
-| Journal of Political Economy | 2 | 1 | 1, 2, 11 |
 | NBER | 2 | 1 | 7, 11 |
 | O'Reilly | 2 | 2 | 14, 16 |
 | OWASP Foundation | 2 | 2 | 17, 19 |
@@ -313,7 +314,6 @@ El resto de la bibliografía, agrupada por quién responde por ella. **Con enlac
 | International Economic Review | 1 | 1 | 11 |
 | Internet Engineering Task Force | 1 | 1 | 17 |
 | Journal of Applied Corporate Finance | 1 | 1 | 10 |
-| Journal of Economic Perspectives | 1 | 1 | 6 |
 | Journal of Economic Theory | 1 | 1 | 10 |
 | Journal of Financial Intermediation | 1 | 1 | 13 |
 | Journal of Financial Planning | 1 | 0 | 2 |
@@ -381,7 +381,7 @@ Una fuente pendiente no se borra ni se disimula: se declara. Estas son las razon
 | la obra existe en Open Library pero ninguna edición declara ISBN-13 | 5 |
 | no se pudo abrir el enlace desde el equipo que revalidó (red o TLS) | 2 |
 
-Última revalidación en red: **2026-12-03**. La ejecuta `scripts/refresh_sources.py`, que resuelve ISBN contra Open Library, DOI contra Crossref y consulta cada URL oficial. Esa capa **no bloquea el CI**: si un organismo reorganiza su sitio, el programa no se rompe, se entera.
+Última revalidación en red: **2026-12-07**. La ejecuta `scripts/refresh_sources.py`, que resuelve ISBN contra Open Library, DOI contra Crossref y consulta cada URL oficial. Esa capa **no bloquea el CI**: si un organismo reorganiza su sitio, el programa no se rompe, se entera.
 <!-- gen:registro:end -->
 
 ---

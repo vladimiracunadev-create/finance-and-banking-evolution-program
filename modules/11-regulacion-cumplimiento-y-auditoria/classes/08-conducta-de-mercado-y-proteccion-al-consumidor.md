@@ -224,6 +224,25 @@ PRUEBA DE UN SISTEMA DE INCENTIVOS
   con independencia de lo que diga el código de conducta
 ```
 
+### 6. Promoción digital: la responsabilidad no se subcontrata
+
+Un banco que paga a un creador de contenido, ofrece premios por referidos o diseña su
+aplicación para que se opere más está vendiendo, y le aplican las mismas preguntas de esta
+clase: mercado objetivo, información clara e incentivos. IOSCO publicó en 2025 su informe
+sobre *finfluencers*, junto a otros sobre copia de operaciones y prácticas de interacción
+digital, y la CMF modificó en 2024 la NCG 502 con reglas para quienes asesoran por redes,
+distinguiendo cuentas sobre y bajo 100.000 seguidores.
+
+| Riesgo | Control verificable |
+|---|---|
+| Pago no revelado | Cláusula de revelación y revisión previa de piezas |
+| Promesa de rentabilidad | Prohibición de cifras sin periodo, riesgo y costos |
+| Referidos que premian volumen | Métrica ligada a idoneidad y reclamos |
+| Notificaciones que empujan a operar | Prueba del efecto sobre el resultado del cliente |
+
+La prueba es la de siempre: si el ingreso sube cuando al cliente le va peor, el diseño está
+mal. Material de apoyo en la [guía transversal](../../../docs/finanzas-conductuales-y-comunidades.md).
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo evalúa la idoneidad de un producto para un cliente concreto. Conviene fijarse en la conclusión negativa: registrar por qué no se vendió es tan importante como registrar por qué sí.
@@ -446,6 +465,7 @@ Los síntomas de la tabla describen casos de venta indebida. Las causas son merc
 3. ¿Qué indica una siniestralidad del 6 % en un seguro de desgravamen?
 4. ¿Cuál es la prueba de si un sistema de incentivos es defectuoso?
 5. ¿Por qué el mercado objetivo debe definirse también de forma negativa?
+6. ¿Qué debe controlar un banco que contrata a un creador de contenido para ofrecer una inversión?
 
 ## 📥 Entregable
 
@@ -455,6 +475,7 @@ Guarda en `portfolio/parte-12/clase-08/`:
 - las cinco evaluaciones de idoneidad y conveniencia;
 - el análisis de siniestralidad con su diagnóstico;
 - el esquema de incentivos rediseñado con la prueba aplicada.
+- una política de una página para promoción con creadores, con revelación, aprobación previa y registro.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -475,6 +496,8 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - European Banking Authority (2015). *Guidelines on product oversight and governance arrangements*. EBA. Gobierno del producto y definición del mercado objetivo. <https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/consumer-protection/guidelines-product-oversight-and-governance-arrangements-retail-banking-products>
 - Financial Stability Board (2009). *Principles for Sound Compensation Practices*. FSB. Vínculo entre incentivos de venta y riesgo de conducta.
 - Consumer Financial Protection Bureau. *Consumer Complaint Database*. CFPB. Evidencia de reclamos usada para detectar problemas de conducta.
+- IOSCO (2025). *Finfluencers. Final Report*. IOSCO. Riesgos, respuestas supervisoras y buenas prácticas sobre promoción en redes. <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD795.pdf>
+- Comisión para el Mercado Financiero (2024). *Normativa que perfecciona la regulación de los prestadores de servicios financieros de la Ley Fintec*. CMF. Reglas para asesoría de inversión en redes sociales. <https://www.cmfchile.cl/portal/prensa/625/w4-article-88109.html>
 - Verificación local: revisa las obligaciones de información precontractual, las reglas sobre venta atada y los derechos de retracto de tu normativa de protección al consumidor financiero.
 
 <!-- gen:footer:start -->

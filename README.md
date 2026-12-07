@@ -77,7 +77,7 @@ No es una colección de apuntes ni de tablas sueltas. Cada clase es un archivo c
 
 | 📘 Clases | 📗 Fuentes citadas | 🧪 Laboratorios | 📝 Evaluaciones | 🎓 Proyectos | 📖 Términos |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **356** | <!-- gen:fuentes-citas:start -->**1 803**<!-- gen:fuentes-citas:end --> | **152** | **46** | **23** | **2 254** |
+| **356** | <!-- gen:fuentes-citas:start -->**1 814**<!-- gen:fuentes-citas:end --> | **152** | **46** | **23** | **2 254** |
 
 </div>
 
@@ -434,7 +434,7 @@ pytest -q && npx markdownlint-cli2 "**/*.md"
 
 - 📚 un currículo **secuencial y completo** de 356 clases, de la aritmética a la dirección bancaria;
 - 🧮 un curso con **cálculo real**: cada clase resuelve un caso numérico paso a paso y 13 aplicaciones ejecutables sostienen 152 laboratorios;
-- 📗 material con **bibliografía verificable**: <!-- gen:fuentes-obras:start -->**733** obras registradas<!-- gen:fuentes-obras:end -->, cada una con su localizador, y cada norma con su fecha de verificación;
+- 📗 material con **bibliografía verificable**: <!-- gen:fuentes-obras:start -->**742** obras registradas<!-- gen:fuentes-obras:end -->, cada una con su localizador, y cada norma con su fecha de verificación;
 - 🏦 un puente **cliente ↔ banco**: la misma clase sirve a quien lee su estado de cuenta y a quien decide ese cobro;
 - 🌐 material **abierto y offline-friendly** (manual PDF de más de 3 500 páginas + portal en Pages), en español.
 

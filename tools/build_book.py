@@ -127,6 +127,12 @@ ANEXOS = (
     ("riesgo-macro-ejercicios", "docs/ejercicios-riesgo-macrofinanciero.md"),
     ("riesgo-macro-caso",
      "case-studies/sovereign-risk/fragilidad-riesgo-de-cola-y-spread-en-emergentes.md"),
+    ("conductual", "docs/finanzas-conductuales-y-comunidades.md"),
+    ("conductual-ejercicios", "docs/ejercicios-finanzas-conductuales.md"),
+    ("conductual-gamestop", "case-studies/behavioral-finance/gamestop-2021.md"),
+    ("conductual-redes",
+     "case-studies/behavioral-finance/promocion-financiera-en-redes.md"),
+    ("conductual-memecoins", "case-studies/behavioral-finance/memecoins-y-burbujas.md"),
 )
 
 

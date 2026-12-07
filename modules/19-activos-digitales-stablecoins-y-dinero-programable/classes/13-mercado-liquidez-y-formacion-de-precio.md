@@ -262,6 +262,25 @@ el importe del seller es un payable, no margen propio. Que una store procese el
 pago no permite asumir el mismo merchant of record, impuesto o contrato en toda
 jurisdicción.
 
+### 7. Capitalización, concentración y salida: el caso de las memecoins
+
+La atención puede producir un precio muy alto con muy poco dinero detrás. En un mercado
+automático de producto constante la cuenta es directa.
+
+```text
+fondo: 1.000 fichas y 100.000 USD (x·y = k) · oferta total 1.000.000
+precio 100 → «capitalización» de 100 millones
+vender 500 fichas «valoradas» en 50.000 entrega 100.000 − k/1.500 = 33.333
+```
+
+La capitalización multiplica el último precio por fichas que no podrían venderse a ese
+precio. Si además pocas direcciones concentran la oferta, su salida es el riesgo dominante:
+un reparto de 40 %, 20 %, 10 % y 300 tenedores de 0,1 % da un índice de Herfindahl-Hirschman
+de 2.103 puntos, con la advertencia de que una dirección no es una persona. La difusión en
+redes añade riesgo de conducta: ver
+[memecoins y burbujas](../../../case-studies/behavioral-finance/memecoins-y-burbujas.md) y los ejercicios F8 y F9 de la
+[guía](../../../docs/ejercicios-finanzas-conductuales.md).
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo mide las cuatro dimensiones de un mercado y calcula el impacto de una venta. El volumen publicado no predice el impacto.
@@ -502,6 +521,7 @@ Los síntomas de la tabla describen ventas ejecutadas muy por debajo del precio.
 4. En el ejemplo, ¿por qué las dos métricas dan conclusiones opuestas?
 5. ¿Cómo se calibra un límite de posición y con qué frecuencia?
 6. ¿Qué cambia cuando el marketplace habilita payout en dinero al seller?
+7. ¿Por qué una capitalización de 100 millones puede convivir con 100.000 USD disponibles para salir?
 
 ## 📥 Entregable
 
@@ -511,6 +531,7 @@ Guarda en `portfolio/parte-20/clase-13/`:
 - el cálculo del impacto de golpe y escalonado, con el riesgo del tiempo;
 - el límite de posición derivado y su justificación;
 - la lista de señales de volumen inflado que revisarías.
+- el cálculo de lo recibido al vender y del índice de concentración (ejercicios F8 y F9).
 
 ## 🔗 Referencias cruzadas
 

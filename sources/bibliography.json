@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-12-03",
+  "verified_on": "2026-12-07",
   "policy": "Toda afirmación del programa se apoya en una entrada de este registro. Ninguna entrada se acepta sin localizador verificable: ISBN-13 para libros, DOI para artículos y URL oficial con fecha de acceso para normas y documentación. Lo que no se pudo resolver queda como pendiente, con el motivo escrito; no se borra. El ISBN-13 identifica la obra tal como la resuelve Open Library: se prefiere la edición del año citado y, cuando esa edición no declara ISBN, se registra el de otra edición de la misma obra, por lo que el campo published sigue siendo el año que cita la clase.",
   "entries": [
     {
@@ -126,6 +126,26 @@
       "accessed": "2026-08-19"
     },
     {
+      "id": "a-simple-model-of-herd-behavior-1992",
+      "type": "paper",
+      "authors": [
+        "Banerjee, A."
+      ],
+      "title": "A Simple Model of Herd Behavior",
+      "published": "1992",
+      "authority": "Quarterly Journal of Economics",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.2307/2118364",
+      "used_in": [
+        "modules/07-inversiones-y-mercados/classes/13-costos-impuestos-y-sesgos.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "doi": "10.2307/2118364",
+      "locator": "https://doi.org/10.2307/2118364",
+      "accessed": "2026-12-07"
+    },
+    {
       "id": "a-strategy-for-resolving-europe-s-problem-loans-2015",
       "type": "standard",
       "authors": [
@@ -141,6 +161,28 @@
       ],
       "status": "pendiente",
       "pending_reason": "la clase cita la norma sin enlace a la fuente primaria"
+    },
+    {
+      "id": "a-theory-of-fads-fashion-custom-and-cultural-change-as-informational-cascade-1992",
+      "type": "paper",
+      "authors": [
+        "Bikhchandani, S.",
+        "Hirshleifer, D.",
+        "Welch, I."
+      ],
+      "title": "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",
+      "published": "1992",
+      "authority": "Journal of Political Economy",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1086/261849",
+      "used_in": [
+        "modules/07-inversiones-y-mercados/classes/13-costos-impuestos-y-sesgos.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "doi": "10.1086/261849",
+      "locator": "https://doi.org/10.1086/261849",
+      "accessed": "2026-12-07"
     },
     {
       "id": "ability-to-repay-and-qualified-mortgage-rule",
@@ -804,6 +846,29 @@
       "doi": "10.2139/ssrn.219495",
       "locator": "https://doi.org/10.2139/ssrn.219495",
       "accessed": "2026-08-19"
+    },
+    {
+      "id": "attention-induced-trading-and-returns-evidence-from-robinhood-users-2022",
+      "type": "paper",
+      "authors": [
+        "Barber, B.",
+        "Huang, X.",
+        "Odean, T.",
+        "Schwarz, C."
+      ],
+      "title": "Attention-Induced Trading and Returns: Evidence from Robinhood Users",
+      "published": "2022",
+      "authority": "Journal of Finance",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1111/jofi.13183",
+      "used_in": [
+        "modules/07-inversiones-y-mercados/classes/13-costos-impuestos-y-sesgos.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "doi": "10.1111/jofi.13183",
+      "locator": "https://doi.org/10.1111/jofi.13183",
+      "accessed": "2026-12-07"
     },
     {
       "id": "auto-finance-data-and-research-2020",
@@ -3326,6 +3391,27 @@
       "accessed": "2026-08-19"
     },
     {
+      "id": "economics-and-identity-2000",
+      "type": "paper",
+      "authors": [
+        "Akerlof, G.",
+        "Kranton, R."
+      ],
+      "title": "Economics and Identity",
+      "published": "2000",
+      "authority": "Quarterly Journal of Economics",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1162/003355300554881",
+      "used_in": [
+        "modules/05-economia-y-sistema-financiero/classes/01-escasez-y-decisiones.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "doi": "10.1162/003355300554881",
+      "locator": "https://doi.org/10.1162/003355300554881",
+      "accessed": "2026-12-07"
+    },
+    {
       "id": "effective-approaches-to-fundamental-principles",
       "type": "standard",
       "authors": [
@@ -3832,6 +3918,26 @@
       "http_status": 200
     },
     {
+      "id": "famous-first-bubbles-1990",
+      "type": "paper",
+      "authors": [
+        "Garber, P."
+      ],
+      "title": "Famous First Bubbles",
+      "published": "1990",
+      "authority": "Journal of Economic Perspectives",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1257/jep.4.2.35",
+      "used_in": [
+        "modules/07-inversiones-y-mercados/classes/11-analisis-fundamental.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "doi": "10.1257/jep.4.2.35",
+      "locator": "https://doi.org/10.1257/jep.4.2.35",
+      "accessed": "2026-12-07"
+    },
+    {
       "id": "fapi-2-0-grant-management-for-oauth-2-0",
       "type": "standard",
       "authors": [
@@ -4304,6 +4410,27 @@
       ],
       "status": "pendiente",
       "pending_reason": "la obra existe en Open Library pero ninguna edición declara ISBN-13"
+    },
+    {
+      "id": "finfluencers-final-report-2025",
+      "type": "standard",
+      "authors": [
+        "IOSCO"
+      ],
+      "title": "Finfluencers. Final Report",
+      "published": "2025",
+      "publisher": "IOSCO",
+      "authority": "Organización Internacional de Comisiones de Valores (IOSCO)",
+      "amendable": false,
+      "cited_url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD795.pdf",
+      "used_in": [
+        "modules/11-regulacion-cumplimiento-y-auditoria/classes/08-conducta-de-mercado-y-proteccion-al-consumidor.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "locator": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD795.pdf",
+      "accessed": "2026-12-07",
+      "http_status": 200
     },
     {
       "id": "fintech-and-market-structure-in-financial-services-2019",
@@ -8178,6 +8305,26 @@
       "http_status": 403
     },
     {
+      "id": "narrative-economics-2017",
+      "type": "paper",
+      "authors": [
+        "Shiller, R."
+      ],
+      "title": "Narrative Economics",
+      "published": "2017",
+      "authority": "American Economic Review",
+      "amendable": false,
+      "cited_url": "https://doi.org/10.1257/aer.107.4.967",
+      "used_in": [
+        "modules/07-inversiones-y-mercados/classes/11-analisis-fundamental.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "doi": "10.1257/aer.107.4.967",
+      "locator": "https://doi.org/10.1257/aer.107.4.967",
+      "accessed": "2026-12-07"
+    },
+    {
       "id": "new-developments-in-large-value-payment-systems-2005",
       "type": "standard",
       "authors": [
@@ -8997,6 +9144,27 @@
       "http_status": 200
     },
     {
+      "id": "normativa-que-perfecciona-la-regulacion-de-los-prestadores-de-servicios-fina-2024",
+      "type": "standard",
+      "authors": [
+        "Comisión para el Mercado Financiero"
+      ],
+      "title": "Normativa que perfecciona la regulación de los prestadores de servicios financieros de la Ley Fintec",
+      "published": "2024",
+      "publisher": "CMF",
+      "authority": "Comisión para el Mercado Financiero (CMF, Chile)",
+      "amendable": false,
+      "cited_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-88109.html",
+      "used_in": [
+        "modules/11-regulacion-cumplimiento-y-auditoria/classes/08-conducta-de-mercado-y-proteccion-al-consumidor.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "locator": "https://www.cmfchile.cl/portal/prensa/625/w4-article-88109.html",
+      "accessed": "2026-12-07",
+      "http_status": 200
+    },
+    {
       "id": "normativa-sobre-autorizacion-de-entidades-y-planes-de-negocio",
       "type": "standard",
       "authors": [
@@ -9494,12 +9662,15 @@
       "published": "1997",
       "authority": "Journal of Finance",
       "amendable": false,
+      "cited_url": "https://doi.org/10.1111/j.1540-6261.1997.tb03808.x",
       "used_in": [
         "modules/02-productos-y-servicios-financieros/classes/11-fondos-y-ahorro-previsional.md",
-        "modules/07-inversiones-y-mercados/classes/05-fondos-mutuos.md"
+        "modules/07-inversiones-y-mercados/classes/05-fondos-mutuos.md",
+        "modules/07-inversiones-y-mercados/classes/08-riesgo-y-rentabilidad.md"
       ],
       "status": "pendiente",
-      "pending_reason": "ningún registro de Crossref coincide en título y autores"
+      "pending_reason": "ningún registro de Crossref coincide en título y autores",
+      "locator": "https://doi.org/10.1111/j.1540-6261.1997.tb03808.x"
     },
     {
       "id": "on-the-pricing-of-corporate-debt-the-risk-structure-of-interest-rates-1974",
@@ -9785,6 +9956,27 @@
       "http_status": 200
     },
     {
+      "id": "parametros-bajo-los-cuales-la-difusion-de-contenidos-en-redes-sociales-se-co-2024",
+      "type": "standard",
+      "authors": [
+        "Comisión para el Mercado Financiero"
+      ],
+      "title": "Parámetros bajo los cuales la difusión de contenidos en redes sociales se considera asesoría de inversión",
+      "published": "2024",
+      "publisher": "CMF",
+      "authority": "Comisión para el Mercado Financiero (CMF, Chile)",
+      "amendable": false,
+      "cited_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-82812.html",
+      "used_in": [
+        "modules/03-seguridad-y-consumo-financiero/classes/04-estafas-digitales.md"
+      ],
+      "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
+      "locator": "https://www.cmfchile.cl/portal/prensa/625/w4-article-82812.html",
+      "accessed": "2026-12-07",
+      "http_status": 200
+    },
+    {
       "id": "passkeys-passwordless-authentication-specifications-2023",
       "type": "reference",
       "authors": [
@@ -9912,9 +10104,10 @@
         "modules/10-gestion-integral-de-riesgos/classes/12-riesgo-de-modelo.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://ideas.repec.org/p/imf/imfwpa/2026-110.html",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "pensar-rapido-pensar-despacio-2011",
@@ -11108,7 +11301,9 @@
       "published": "1979",
       "authority": "Econometrica",
       "amendable": false,
+      "cited_url": "https://doi.org/10.2307/1914185",
       "used_in": [
+        "modules/05-economia-y-sistema-financiero/classes/01-escasez-y-decisiones.md",
         "modules/07-inversiones-y-mercados/classes/01-objetivos-y-perfil-de-riesgo.md"
       ],
       "status": "verificada",
@@ -12983,9 +13178,10 @@
         "modules/15-proyecto-banco-virtual/classes/17-simulacion-de-una-crisis.md"
       ],
       "status": "verificada",
+      "pending_reason": "sin resolver todavía; ejecuta scripts/refresh_sources.py",
       "locator": "https://doi.org/10.5089/9798400216862.007",
-      "http_status": 200,
-      "accessed": "2026-12-03"
+      "accessed": "2026-12-03",
+      "http_status": 200
     },
     {
       "id": "standard-definitions-for-techniques-of-supply-chain-finance-2016",

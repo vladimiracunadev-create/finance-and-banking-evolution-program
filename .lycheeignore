@@ -21,6 +21,15 @@
 ^https://www\.asamblea\.gob\.sv/
 ^https://www\.wolfsberg-principles\.com/
 
+# DOI de publicaciones del FMI: redirigen a elibrary.imf.org, que responde 403 o
+# 405 a los agentes automaticos. El DOI se verifica contra Crossref.
+^https://doi\.org/10\.5089/
+
+# Medio y organismo que responden en navegador y fallan solo desde el corredor
+# de CI (error de protocolo HTTP/2 y tiempo de espera).
+^https://www\.usnews\.com/
+^https://www\.sernac\.cl/
+
 # Documento vigente de la CMF que responde en navegador y buscadores, pero
 # cuyo CDN devuelve 404 a los agentes automaticos.
 ^https://www\.cmfchile\.cl/portal/principal/613/articles-52559_recurso_1\.pdf$

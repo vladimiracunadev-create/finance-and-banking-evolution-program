@@ -243,6 +243,32 @@ dispone que **no constituye renta** (artículo 8, número 4) **[H]**.
 decidir por impuestos. **Riesgo de interpretación:** la exención se refiere al artículo 107 y a sus condiciones; no cubre cualquier instrumento, y el
 tratamiento de las pérdidas también cambió. Ver [expediente](../../../case-studies/chile/ley-21850-reconstruccion-nacional.md) y ejercicio B3 de la [guía](../../../docs/ejercicios-ley-21850.md).
 
+### 6. De la persona al grupo: lo que la lista de sesgos no explica
+
+La tabla de sesgos describe a un inversionista solo. Buena parte de las decisiones se toman
+mirando a otros, y conviene saber qué respalda cada mecanismo antes de invocarlo.
+
+| Mecanismo | Cómo se ve en una cartera | Qué no permite concluir |
+|---|---|---|
+| Ilusión de control (Langer) | Creer que vigilar la pantalla mejora el resultado | La evidencia original es de juegos de azar |
+| Razonamiento motivado (Kunda) | Exigir pruebas solo a lo que contradice la posición | Convicción no siempre es motivación |
+| Costo hundido (Arkes y Blumer) | Comprar más «para no perder lo puesto» | Persistir puede tener razones nuevas |
+| Manada (Banerjee) | Comprar porque otros compran | Órdenes parecidas no prueban imitación |
+| Atención (Barber y otros) | Comprar lo que está en portada | Medido en una plataforma y periodo |
+| Identidad (Akerlof y Kranton) | No vender para no abandonar al grupo | No es un diagnóstico de nadie |
+
+La manada puede ser **racional** y aun así equivocarse. En una **cascada informativa**, cada
+persona ve las decisiones anteriores y termina ignorando su propia señal. Con señales
+correctas el 70 % de las veces y la regla simple del ejercicio F7, la probabilidad de que todo
+el grupo siga la opción equivocada es 15,5 %, y mil seguidores no aportan mil señales. El
+miedo a quedarse fuera (*FOMO*) no se trata aquí como un constructo medido: se descompone en
+atención, arrepentimiento anticipado y prueba social, que sí admiten contramedidas.
+
+La contramedida sigue siendo mecánica: tamaño máximo por posición, plazo de espera antes de
+comprar algo visto en redes y tesis escrita con la condición de salida. Evidencia, límites y
+la distinción entre roles y etiquetas culturales en la [guía transversal](../../../docs/finanzas-conductuales-y-comunidades.md);
+casos en [GameStop](../../../case-studies/behavioral-finance/gamestop-2021.md).
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo calcula el costo total de una cartera y estima la brecha del inversionista. Conviene sumar las tres fuentes: por separado ninguna parece grande.
@@ -393,6 +419,7 @@ Los síntomas de la tabla describen carteras que rinden menos que sus instrument
 4. ¿Por qué el comportamiento tributariamente óptimo es contrario a la aversión a la pérdida?
 5. ¿Qué distingue una contramedida mecánica de una intención?
 6. ¿Qué rendimiento neto obtiene un inversionista antes y después de la exención y qué condiciones debe verificar?
+7. ¿Por qué mil personas que siguen una cascada informativa no equivalen a mil opiniones?
 
 ## 📥 Entregable
 
@@ -403,6 +430,7 @@ Guarda en `portfolio/parte-08/clase-13/`:
 - tu rendimiento efectivo calculado y tu brecha contra el índice;
 - las contramedidas mecánicas diseñadas para tus tres sesgos principales.
 - el cálculo del rendimiento neto con y sin exención para una operación de tu cartera simulada (Ley 21.850, ejercicio B3).
+- una regla escrita de espera y de tamaño máximo para decisiones originadas en redes, con la conducta que corrige.
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -422,6 +450,9 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Thaler, R. (2015). *Misbehaving: The Making of Behavioral Economics*. Norton. Contabilidad mental y su efecto en decisiones financieras.
 - Dalbar. *Quantitative Analysis of Investor Behavior* (informe anual). Medición de la brecha del inversionista.
 - Bogle, J. (2017). *The Little Book of Common Sense Investing*. Wiley. Efecto acumulado de costos e impuestos.
+- Banerjee, A. (1992). "A Simple Model of Herd Behavior". *Quarterly Journal of Economics*, 107(3). Modelo de imitación secuencial. <https://doi.org/10.2307/2118364>
+- Bikhchandani, S., Hirshleifer, D. y Welch, I. (1992). "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades". *Journal of Political Economy*, 100(5). Cascadas informativas. <https://doi.org/10.1086/261849>
+- Barber, B., Huang, X., Odean, T. y Schwarz, C. (2022). "Attention-Induced Trading and Returns: Evidence from Robinhood Users". *Journal of Finance*, 77(6). Compra inducida por atención y sus retornos. <https://doi.org/10.1111/jofi.13183>
 - Verificación local: revisa el régimen tributario aplicable a ganancias de capital, dividendos e intereses en tu país, y sus obligaciones de declaración.
 - Biblioteca del Congreso Nacional (2026). *Ley 21.850, para la reconstrucción nacional y el desarrollo económico y social* (publicada el 17 de octubre de 2026; vigencia escalonada hasta 2029). <https://www.bcn.cl/leychile/navegar?idNorma=1229250>. Fecha de verificación: 2026-11-05. Las instrucciones del SII que la ley ordena no se confirmaron como dictadas a esa fecha.
 

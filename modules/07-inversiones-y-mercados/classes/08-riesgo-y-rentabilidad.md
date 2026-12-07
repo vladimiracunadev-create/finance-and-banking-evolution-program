@@ -268,6 +268,28 @@ en el último siglo
 Consecuencia práctica: **las medidas basadas en desviación estándar subestiman el riesgo de pérdidas
 extremas**. Complementarlas con caída máxima y con pruebas de estrés es obligatorio.
 
+### 6. Rentabilidad publicitada y rentabilidad observada
+
+Las medidas anteriores suponen una serie completa. La cifra que circula en publicidad o en
+redes casi nunca lo es: se elige el activo, la ventana o la cuenta después de conocer el
+resultado. El ejemplo muestra cuatro formas de decir la verdad y engañar.
+
+```text
+precios: 100 → 180 → 360 → 90 → 135        retornos: +80 %, +100 %, −75 %, +50 %
+
+media aritmética de los retornos     38,75 %
+media geométrica (1,35^(1/4) − 1)     7,8 %    ← lo que creció el dinero por periodo
+caída máxima (1 − 90/360)            75 %      ← exige +300 % para recuperarse
+quien compró 1 unidad a 100 y 10 a 360 pierde 73 %, aunque el activo cierre en 135
+```
+
+La diferencia entre las dos medias crece con la volatilidad, y la última línea muestra que
+el rendimiento del activo no es el de quien lo compró. Falta además el denominador: si de
+100 lanzamientos sobreviven 10 que ganan 200 % y los 90 desaparecidos perdieron 80 %, la
+población perdió 52 %. Es el **sesgo de supervivencia**. Antes de aceptar una cifra, pide
+número total de casos, ventana, costos, caída máxima y referencia
+([ejercicios F2 a F5 y F10](../../../docs/ejercicios-finanzas-conductuales.md)).
+
 ## 🧮 Ejemplo guiado
 
 El ejemplo calcula la beta y el ratio de Sharpe de dos activos y los ordena. El orden por rentabilidad y el orden ajustado por riesgo son distintos, y ese es el punto.
@@ -423,6 +445,7 @@ Los síntomas de la tabla describen comparaciones que ignoran el riesgo. Las cau
 3. Calcula el retorno esperado de un activo con β 1,25, tasa libre 4 % y prima de mercado 6 %.
 4. ¿Qué pregunta responde el ratio de Sharpe y cuál el de Treynor?
 5. ¿Por qué cinco años de datos no bastan para distinguir habilidad de suerte?
+6. ¿Por qué una rentabilidad media de 38,75 % puede convivir con un crecimiento de 7,8 % por periodo?
 
 ## 📥 Entregable
 
@@ -432,6 +455,7 @@ Guarda en `portfolio/parte-08/clase-08/`:
 - la beta estimada y su estabilidad en subperiodos;
 - las cinco medidas ajustadas por riesgo de tres carteras con sus ordenaciones comparadas;
 - la evaluación de significancia estadística del alfa de un gestor.
+- la auditoría de una afirmación real de rentabilidad, sin datos personales, con el denominador y lo que falta (ejercicio F10).
 
 <!-- gen:etica:start -->
 ## 🔐 Seguridad, ética y límites
@@ -451,6 +475,7 @@ afecte a otra persona, registra los supuestos y quién los aprobó.
 - Sortino, F. y Van der Meer, R. (1991). "Downside Risk". *Journal of Portfolio Management*. Medición del riesgo de caída.
 - Taleb, N. (2007). *The Black Swan*. Random House. Límites de la desviación estándar ante eventos extremos.
 - Fama, E. y French, K. (2010). "Luck versus Skill in the Cross-Section of Mutual Fund Returns". *Journal of Finance*. Significancia estadística del alfa.
+- Carhart, M. (1997). "On Persistence in Mutual Fund Performance". *Journal of Finance*, 52(1). Medición de persistencia con muestra libre de sesgo de supervivencia. <https://doi.org/10.1111/j.1540-6261.1997.tb03808.x>
 - Verificación local: usa índices accionarios y series de tasa libre de riesgo publicados por la bolsa y el banco central de tu país.
 
 <!-- gen:footer:start -->
